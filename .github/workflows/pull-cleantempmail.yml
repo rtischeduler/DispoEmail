@@ -1,11 +1,11 @@
-name: pull-dispoemail
+name: pull-cleantempmail
 on:
   workflow_dispatch:
     inputs:
       start_url:
         description: Page to start pulling from
         required: true
-        default: https://dispoemail.org
+        default: https://cleantempmail.com
       out_dir:
         description: Folder in the repo for the results
         required: true
