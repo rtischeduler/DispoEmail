@@ -1,1 +1,14 @@
-
+/api	https://cleantempmail.com https://cleantempmail.com/ https://cleantempmail.com/#organization
+/api/api-key/usage	https://cleantempmail.com/api https://cleantempmail.com/de/api https://cleantempmail.com/api#api-plans
+/api/billing/checkout	https://cleantempmail.com/api https://cleantempmail.com/de/api https://cleantempmail.com/api#api-plans
+/api/billing/plans	https://cleantempmail.com/api https://cleantempmail.com/de/api https://cleantempmail.com/api#api-plans
+/api/billing/purchase-status	https://cleantempmail.com/api https://cleantempmail.com/de/api https://cleantempmail.com/api#api-plans
+/api/browser-session	https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/browser-session.js
+/api/domains?limit=	https://cleantempmail.com/domains https://cleantempmail.com/de/domains https://cleantempmail.com/nl/domains
+/api/domains?limit=2000	https://cleantempmail.com/static/js/app.js
+/api/domains?limit=2000&offset=${domains.length}	https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/app.js
+/api/domains/request	https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/app.js https://cleantempmail.com/static/js/app.js
+/api/email/${id}	https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/app.js https://cleantempmail.com/static/js/app.js
+/api/generate-email	https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/app.js https://cleantempmail.com/static/js/app.js
+/api/statistics/top-	https://cleantempmail.com/statistics https://cleantempmail.com/de/statistics https://cleantempmail.com/nl/statistics
+/api/stats	https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/app.js https://cleantempmail.com/static/js/app.js

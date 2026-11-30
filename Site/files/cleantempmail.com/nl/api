@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+
+<head>
+    
+<meta charset="UTF-8">
+<script>
+(function(){var t='corporate';try{var saved=localStorage.getItem('cleantempmail_theme');if(saved==='dark'||saved==='business')t='business'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Temp Mail API: prijzen en API-sleutels met eenmalige betaling | CleanTempMail</title>
+<meta name="description" content="Koop een Temp Mail API-sleutel met een vast aanvraagquotum. Automatiseer tests van e-mailverificatie en controles van inboxen en bijlagen. Eenmalige betaling, geen abonnement.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="CleanTempMail-team">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanTempMail">
+<meta property="og:locale" content="nl">
+<meta property="og:url" content="https://cleantempmail.com/nl/api">
+<meta property="og:title" content="Temp Mail API: prijzen en API-sleutels met eenmalige betaling | CleanTempMail">
+<meta property="og:description" content="Koop een Temp Mail API-sleutel met een vast aanvraagquotum. Automatiseer tests van e-mailverificatie en controles van inboxen en bijlagen. Eenmalige betaling, geen abonnement.">
+<meta property="og:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta property="og:image:alt" content="CleanTempMail temporary email service">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://cleantempmail.com/nl/api">
+<meta name="twitter:title" content="Temp Mail API: prijzen en API-sleutels met eenmalige betaling | CleanTempMail">
+<meta name="twitter:description" content="Koop een Temp Mail API-sleutel met een vast aanvraagquotum. Automatiseer tests van e-mailverificatie en controles van inboxen en bijlagen. Eenmalige betaling, geen abonnement.">
+<meta name="twitter:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta name="twitter:image:alt" content="CleanTempMail temporary email service">
+
+<link rel="canonical" href="https://cleantempmail.com/nl/api">
+<link rel="alternate" type="text/markdown" href="https://cleantempmail.com/llms-full.txt">
+<link rel="stylesheet" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/css/ui.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/apple-touch-icon.png">
+
+
+
+<link rel="alternate" hreflang="de" href="https://cleantempmail.com/de/api" />
+
+<link rel="alternate" hreflang="en" href="https://cleantempmail.com/api" />
+
+<link rel="alternate" hreflang="es" href="https://cleantempmail.com/es/api" />
+
+<link rel="alternate" hreflang="fr" href="https://cleantempmail.com/fr/api" />
+
+<link rel="alternate" hreflang="id" href="https://cleantempmail.com/id/api" />
+
+<link rel="alternate" hreflang="nl" href="https://cleantempmail.com/nl/api" />
+
+<link rel="alternate" hreflang="pt" href="https://cleantempmail.com/pt/api" />
+
+<link rel="alternate" hreflang="ru" href="https://cleantempmail.com/ru/api" />
+
+<link rel="alternate" hreflang="x-default" href="https://cleantempmail.com/api" />
+
+
+
+    <meta name="referrer" content="no-referrer">
+    <script type="application/ld+json">{"@context":"https://schema.org","@id":"https://cleantempmail.com/nl/api#api-service","@type":["Service","WebAPI"],"description":"Koop een Temp Mail API-sleutel met een vast aanvraagquotum. Automatiseer tests van e-mailverificatie en controles van inboxen en bijlagen. Eenmalige betaling, geen abonnement.","documentation":"https://cleantempmail.com/nl/api","hasOfferCatalog":{"@type":"OfferCatalog","itemListElement":[{"@type":"Offer","description":"Starter — 10.000 API-aanvragen. Geen daglimiet. Eenmalig tegoed · geen abonnement","itemOffered":{"@type":"Service","description":"Starter — 10.000 API-aanvragen. Geen daglimiet. Eenmalig tegoed · geen abonnement","name":"Starter — 10.000 API-aanvragen"},"name":"Starter — 10.000 API-aanvragen","price":"3.00","priceCurrency":"USD","url":"https://cleantempmail.com/nl/api#api-plan-starter"},{"@type":"Offer","description":"Growth — 50.000 API-aanvragen. Geen daglimiet. Eenmalig tegoed · geen abonnement","itemOffered":{"@type":"Service","description":"Growth — 50.000 API-aanvragen. Geen daglimiet. Eenmalig tegoed · geen abonnement","name":"Growth — 50.000 API-aanvragen"},"name":"Growth — 50.000 API-aanvragen","price":"12.00","priceCurrency":"USD","url":"https://cleantempmail.com/nl/api#api-plan-growth"},{"@type":"Offer","description":"Pro — 200.000 API-aanvragen. Geen daglimiet. Eenmalig tegoed · geen abonnement","itemOffered":{"@type":"Service","description":"Pro — 200.000 API-aanvragen. Geen daglimiet. Eenmalig tegoed · geen abonnement","name":"Pro — 200.000 API-aanvragen"},"name":"Pro — 200.000 API-aanvragen","price":"39.00","priceCurrency":"USD","url":"https://cleantempmail.com/nl/api#api-plan-pro"},{"@type":"Offer","description":"Business — 1.000.000 API-aanvragen. Geen daglimiet. Eenmalig tegoed · geen abonnement","itemOffered":{"@type":"Service","description":"Business — 1.000.000 API-aanvragen. Geen daglimiet. Eenmalig tegoed · geen abonnement","name":"Business — 1.000.000 API-aanvragen"},"name":"Business — 1.000.000 API-aanvragen","price":"149.00","priceCurrency":"USD","url":"https://cleantempmail.com/nl/api#api-plan-business"}],"name":"API-sleutel met eenmalige betaling kopen"},"name":"Temp Mail API: prijzen en API-sleutels met eenmalige betaling","provider":{"@type":"Organization","name":"CleanTempMail","url":"https://cleantempmail.com"},"termsOfService":"https://cleantempmail.com/nl/terms","url":"https://cleantempmail.com/nl/api"}</script>
+</head>
+
+<body class="ct-page-shell api-page">
+    
+
+<nav class="navbar ct-navbar">
+    <div class="ct-navbar-start">
+        <a href="/nl/" class="logo gap-2 text-base-content">
+            <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="32" height="32" alt="CleanTempMail Logo" class="size-8">
+            <span>CleanTempMail</span>
+        </a>
+    </div>
+    <div class="ct-navbar-center nav-links">
+        <a href="/nl/statistics" class="ct-btn ct-btn-ghost ct-btn-sm">Gegevens</a>
+        <a href="/nl/api" class="ct-btn ct-btn-ghost ct-btn-sm">API</a>
+        <a href="/nl/domains" class="ct-btn ct-btn-ghost ct-btn-sm">Domeinen</a>
+        <a href="/nl/news" class="ct-btn ct-btn-ghost ct-btn-sm">Nieuws</a>
+        <a href="/nl/blog" class="ct-btn ct-btn-ghost ct-btn-sm">Blog (artikelen)</a>
+        <a href="/nl/apps" class="app-center-link ct-btn ct-btn-ghost ct-btn-sm">Appcentrum</a>
+    </div>
+    <div class="ct-navbar-end nav-actions">
+        <div class="lang-dropdown">
+            <button type="button" class="lang-dropbtn ct-btn ct-btn-outline ct-btn-sm" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+                <span id="langIcon">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.546-3.131 1.567-4.374M12 21L12 3" />
+                    </svg>
+                </span>
+                <span id="langText">EN</span>
+                <span class="arrow">▼</span>
+            </button>
+            <div class="lang-dropdown-content" id="langMenu" role="menu"></div>
+        </div>
+        <button class="theme-toggle ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="toggleTheme()" title="Wisselen tussen lichte en donkere weergave" aria-label="Wisselen tussen lichte en donkere weergave">
+            <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mobile-menu-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Menu openen" aria-expanded="false">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        </button>
+    </div>
+</nav>
+
+
+<div class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
+
+
+<div class="mobile-menu">
+    <div class="mobile-menu-header">
+        <div class="mobile-menu-title">Menu</div>
+        <button class="mobile-menu-close ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Menu sluiten">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+    </div>
+    <div class="mobile-nav-links">
+        <a href="/nl/">Home</a>
+        <a href="/nl/statistics">Gegevens</a>
+        <a href="/nl/api">API</a>
+        <a href="/nl/domains">Domeinen</a>
+        <a href="/nl/help">Helpcentrum</a>
+        <a href="/nl/news">Nieuws</a>
+        <a href="/nl/blog">Blog (artikelen)</a>
+        <a href="/nl/apps">Appcentrum</a>
+        <div class="mobile-lang-menu">
+            <div class="mobile-lang-title">Taal</div>
+            <div class="mobile-lang-grid" id="mobileLangMenu"></div>
+        </div>
+    </div>
+</div>
+
+
+    <header class="api-hero ct-page-hero">
+        <div class="api-hero-copy">
+            <span class="api-hero-kicker">Betaalbare API voor tijdelijke e-mail</span>
+            <h1 class="ct-display-title">Temp Mail API-sleutels voor geautomatiseerde e-mailtests</h1>
+            <p class="ct-lead">Genereer tijdelijke e-mailadressen, ontvang berichten en download bijlagen via een REST-API. Koop je eigen API-sleutel met een vast aanvraagquotum voor QA- en CI/CD-processen. Betaal eenmalig, zonder abonnement.</p>
+        </div>
+        <div class="api-hero-actions">
+            <a href="#api-plans" class="ct-btn ct-btn-primary">API-sleutel met eenmalige betaling kopen</a>
+            <a href="#api-reference" class="ct-btn ct-btn-outline">API Documentatie</a>
+            <a href="#api-quota" class="api-hero-quota-link">Tegoed controleren <span aria-hidden="true">↓</span></a>
+        </div>
+    </header>
+
+    <main class="api-container api-commerce-container ct-page-width public-page-content">
+        <section id="api-purchase-result" class="api-purchase-result ct-content-card is-hidden" aria-live="polite">
+            <div class="api-purchase-icon" aria-hidden="true">
+                <svg class="api-purchase-icon-pending" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>
+                <svg class="api-purchase-icon-success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8 12 2.5 2.5L16 9"/></svg>
+                <svg class="api-purchase-icon-error" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5M12 16h.01"/></svg>
+            </div>
+            <div class="api-purchase-copy">
+                <p class="api-section-eyebrow" id="api-purchase-eyebrow">Eenmalig tegoed · geen abonnement</p>
+                <h2 id="api-purchase-title">Betaling wordt verwerkt</h2>
+                <p id="api-purchase-description">Stripe bevestigt uw betaling. Deze pagina wordt automatisch bijgewerkt.</p>
+                <div id="api-purchase-key-wrap" class="api-issued-key is-hidden">
+                    <span>Uw API-sleutel</span>
+                    <div class="api-issued-key-row">
+                        <code dir="ltr" id="api-purchase-key"></code>
+                        <button type="button" id="api-purchase-copy-btn" class="ct-btn ct-btn-primary ct-btn-sm">API-sleutel kopiëren</button>
+                    </div>
+                    <p class="api-security-note">Sla deze sleutel nu op. De privéherstellink blijft 90 dagen beschikbaar, maar de sleutel kan niet opnieuw worden gegenereerd.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="api-plans" class="content-card ct-content-card api-store-card">
+            <div class="api-commerce-heading">
+                <div>
+                    <p class="api-section-eyebrow">Betaalbare API voor tijdelijke e-mail</p>
+                    <h2>Prijzen van de Temp Mail API</h2>
+                    <p>Koop een nieuwe API-sleutel met een vast aantal aanvragen. Elke sleutel is onafhankelijk, wordt nooit automatisch verlengd en kan niet worden opgewaardeerd.</p>
+                </div>
+                <span class="api-one-time-badge">Eenmalig tegoed · geen abonnement</span>
+            </div>
+            <div id="api-plans-state" class="api-inline-state is-hidden" role="status">API-pakketten laden…</div>
+            <div id="api-plans-grid" class="api-plans-grid" aria-live="polite">
+                
+                <article id="api-plan-starter" class="api-plan-card is-featured">
+                    <div class="api-plan-top">
+                        <h3>Starter</h3>
+                        <span class="api-plan-featured">Populair</span>
+                    </div>
+                    <div class="api-plan-price" dir="ltr">USD 3,00</div>
+                    <div class="api-plan-quota"><strong>10.000</strong><span>API-aanvragen</span></div>
+                    <p class="api-plan-daily">Geen daglimiet</p>
+                    <button type="button" data-api-plan-id="starter" class="ct-btn ct-btn-primary api-plan-button">Deze sleutel kopen</button>
+                </article>
+                
+                <article id="api-plan-growth" class="api-plan-card is-featured">
+                    <div class="api-plan-top">
+                        <h3>Growth</h3>
+                        <span class="api-plan-featured">Populair</span>
+                    </div>
+                    <div class="api-plan-price" dir="ltr">USD 12,00</div>
+                    <div class="api-plan-quota"><strong>50.000</strong><span>API-aanvragen</span></div>
+                    <p class="api-plan-daily">Geen daglimiet</p>
+                    <button type="button" data-api-plan-id="growth" class="ct-btn ct-btn-primary api-plan-button">Deze sleutel kopen</button>
+                </article>
+                
+                <article id="api-plan-pro" class="api-plan-card is-featured">
+                    <div class="api-plan-top">
+                        <h3>Pro</h3>
+                        <span class="api-plan-featured">Populair</span>
+                    </div>
+                    <div class="api-plan-price" dir="ltr">USD 39,00</div>
+                    <div class="api-plan-quota"><strong>200.000</strong><span>API-aanvragen</span></div>
+                    <p class="api-plan-daily">Geen daglimiet</p>
+                    <button type="button" data-api-plan-id="pro" class="ct-btn ct-btn-primary api-plan-button">Deze sleutel kopen</button>
+                </article>
+                
+                <article id="api-plan-business" class="api-plan-card is-featured">
+                    <div class="api-plan-top">
+                        <h3>Business</h3>
+                        <span class="api-plan-featured">Populair</span>
+                    </div>
+                    <div class="api-plan-price" dir="ltr">USD 149,00</div>
+                    <div class="api-plan-quota"><strong>1.000.000</strong><span>API-aanvragen</span></div>
+                    <p class="api-plan-daily">Geen daglimiet</p>
+                    <button type="button" data-api-plan-id="business" class="ct-btn ct-btn-primary api-plan-button">Deze sleutel kopen</button>
+                </article>
+                
+            </div>
+            <noscript><p class="api-inline-state">Schakel JavaScript in om een sleutel te kopen of het resterende quotum te bekijken.</p></noscript>
+            <div class="api-purchase-notes">
+            <p class="api-usage-warning" role="note">Tegoed: elke geauthenticeerde aanvraag aan een beschermde API verbruikt direct 1 aanvraag. Adressen genereren, een postvak controleren, ook als het leeg is, berichten lezen, bijlagen downloaden, e-mails verwijderen of wissen en statistieken opvragen tellen allemaal mee. Elke herhaalde controle telt afzonderlijk. Het resterende tegoed controleren en aankoopgerelateerde verzoeken verbruiken geen tegoed.</p>
+            <p class="api-stripe-note">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M7 11V8a5 5 0 0 1 10 0v3" />
+                    <rect x="4" y="11" width="16" height="10" rx="2" />
+                </svg>
+                Stripe verwerkt de betaling veilig.
+            </p>
+            <p class="api-refund-note" role="note">Terugbetalingen: API-sleutels zijn digitale producten met eenmalige betaling die direct na betaling worden uitgegeven. Na uitgifte worden aankopen doorgaans niet terugbetaald, behalve wanneer de wet dit vereist of een vastgestelde technische fout de levering verhindert.</p>
+            </div>
+        </section>
+
+        <section id="api-quota" class="content-card ct-content-card api-quota-card">
+            <div class="api-commerce-heading api-quota-heading">
+                <div>
+                    <p class="api-section-eyebrow">Uw API-sleutel</p>
+                    <h2>Tegoed van API-sleutel controleren</h2>
+                    <p id="api-quota-description">Voer de volledige API-sleutel in. Deze wordt via de header X-API-Key verzonden en nooit in de URL geplaatst.</p>
+                </div>
+            </div>
+            <form id="api-quota-form" class="api-quota-form" novalidate>
+                <label for="api-quota-key">Uw API-sleutel</label>
+                <div class="api-quota-input-row">
+                    <input id="api-quota-key" dir="ltr" class="ct-input ct-input-bordered" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Voer uw volledige API-sleutel in" aria-describedby="api-quota-description" required>
+                    <button type="button" id="api-quota-reveal" class="ct-btn ct-btn-ghost api-utility-button" aria-label="API-sleutel tonen of verbergen" aria-controls="api-quota-key" aria-pressed="false">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" />
+                            <circle cx="12" cy="12" r="2.5" />
+                        </svg>
+                    </button>
+                    <button id="api-quota-submit" class="ct-btn ct-btn-primary" type="submit">Tegoed controleren</button>
+                </div>
+            </form>
+            <div id="api-quota-message" class="api-inline-state is-hidden" role="status"></div>
+            <div id="api-quota-result" class="api-quota-result is-hidden" aria-live="polite">
+                <div class="api-quota-result-head">
+                    <code id="api-quota-masked-key"></code>
+                    <span id="api-quota-status" class="api-status-pill"></span>
+                </div>
+                <div class="api-quota-stats">
+                    <div>
+                        <span>Resterend</span>
+                        <strong id="api-quota-remaining">—</strong>
+                    </div>
+                    <div>
+                        <span>Totaal gebruikt</span>
+                        <strong id="api-quota-used">—</strong>
+                    </div>
+                    <div>
+                        <span>Vandaag</span>
+                        <strong id="api-quota-today">—</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="api-evaluation-grid">
+        <section class="content-card ct-content-card api-use-cases" aria-labelledby="api-use-cases-title">
+            <h2 id="api-use-cases-title">Voeg e-mailcontroles toe aan je werkproces</h2>
+            <div class="api-use-case-grid">
+                <article><h3>Registratie- en verificatietests</h3><p>Maak een tijdelijk adres om je eigen applicatie te testen. Lees verificatieberichten en haal links of codes uit je testinbox.</p></article>
+                <article><h3>CI/CD en regressietests</h3><p>Gebruik HTTP-aanvragen en JSON-antwoorden in je testscripts om de bezorging van e-mails te controleren bij releases en regressietests.</p></article>
+                <article><h3>E-mails en bijlagen controleren</h3><p>Bekijk de inhoud van berichten en download bijlagen om de transactionele e-mails van je applicatie te testen.</p></article>
+            </div>
+        </section>
+
+        <section id="api-buying-questions" class="content-card ct-content-card api-buyer-faq" aria-labelledby="api-buyer-faq-title">
+            <h2 id="api-buyer-faq-title">Vragen over prijzen en het kopen van API-sleutels</h2>
+            <details><summary>Kan ik de API uitproberen voordat ik koop?</summary><p>ct-test is een gedeelde sleutel met beperkt tegoed om voorbeelden uit te proberen. Gebruik en resterend tegoed worden door iedereen gedeeld en zijn via het tegoedendpoint op te vragen. Gebruik een gekochte sleutel voor productie.</p><a class="content-read-link" href="#api-quickstart">Snel aan de slag</a></details>
+            <details><summary>Is dit een abonnement?</summary><p>Koop een nieuwe API-sleutel met een vast aantal aanvragen. Elke sleutel is onafhankelijk, wordt nooit automatisch verlengd en kan niet worden opgewaardeerd.</p></details>
+            <details><summary>Welke aanvragen verbruiken mijn quotum?</summary><p>Een beschermde aanvraag verbruikt direct na authenticatie van de sleutel 1 aanvraag. Lege postvakken, herhaalde controles en verwerkingsfouten zoals een ongeldige parameter of ontbrekend bericht tellen ook mee. De openbare domeinlijst, tegoedcontrole en factureringsendpoints verbruiken geen tegoed.</p></details>
+            <details><summary>Hoe ontvang ik mijn API-sleutel na betaling?</summary><p>Zodra Stripe de betaling bevestigt, verschijnt je nieuwe API-sleutel op de aankooppagina. Bewaar deze veilig. Je kunt de sleutel 90 dagen lang via je privélink herstellen.</p></details>
+            <details><summary>Kan ik mijn geld terugkrijgen?</summary><p>Terugbetalingen: API-sleutels zijn digitale producten met eenmalige betaling die direct na betaling worden uitgegeven. Na uitgifte worden aankopen doorgaans niet terugbetaald, behalve wanneer de wet dit vereist of een vastgestelde technische fout de levering verhindert.</p></details>
+            <a href="#api-plans" class="ct-btn ct-btn-primary">API-sleutel met eenmalige betaling kopen</a>
+        </section>
+        </div>
+
+        <section id="api-reference" class="content-card ct-content-card api-reference-card">
+            <div class="api-reference-heading">
+                <p class="api-section-eyebrow">API Documentatie</p>
+                <div class="api-reference-title-row">
+                    <h2>API Documentatie</h2>
+                    <button id="api-copy-docs-button" type="button" class="ct-btn ct-btn-ghost api-utility-button api-copy-docs-button">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <rect x="8" y="8" width="11" height="11" rx="2" />
+                            <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" />
+                        </svg>
+                        <span>Volledige documentatie kopiëren</span>
+                    </button>
+                </div>
+                
+                <div class="api-reference-resources">
+                    <a class="api-guide-link" href="/guides">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v15M12 5C9 3 5 3 2 4v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Z"/></svg>
+                        <span>Handleidingen voor ontwikkelaars</span>
+                        <span aria-hidden="true" class="api-guide-arrow">→</span>
+                    </a>
+                    <div class="api-ai-links" dir="ltr">
+                        <span class="api-ai-badge">AI</span>
+                        <a href="/llms.txt">llms.txt</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="/llms-full.txt">llms-full.txt</a>
+                        <span>(Markdown)</span>
+                    </div>
+                </div>
+                <p>Volledige referentie voor adressen genereren, berichten ontvangen, bijlagen downloaden, postvakken beheren, statistieken en tegoed opvragen. Kopieer de voorbeelden en pas ze aan met uw API-sleutel en de ontvangen ID’s.</p>
+            </div>
+
+            <div class="api-meta-grid">
+                <div class="meta-pill">
+                    <span class="pill-label">Testkey</span>
+                    <code dir="ltr">ct-test</code>
+                </div>
+                <div class="meta-pill">
+                    <span class="pill-label">Basis-URL</span>
+                    <code dir="ltr">https://cleantempmail.com/api</code>
+                </div>
+            </div>
+
+            <div class="api-doc-layout">
+            <nav class="api-doc-nav" aria-label="Onderdelen van de API-documentatie">
+                <a class="api-doc-section-link" href="#api-quickstart">Snel aan de slag</a>
+                <a class="api-doc-section-link" href="#api-authentication">Authenticatie en tegoed</a>
+                <a class="api-doc-section-link" href="#api-endpoints">Alle endpoints</a>
+                <div class="api-endpoint-links">
+                    <a href="#api-subdomains">Openbare subdomeinen gebruiken</a>
+                    <a href="#api-list-domains">Actieve openbare domeinen tonen</a>
+                    <a href="#api-generate-email">Tijdelijk e-mailadres genereren</a>
+                    <a href="#api-list-emails">Berichten in een postvak tonen</a>
+                    <a href="#api-get-email">Eén volledig bericht ophalen</a>
+                    <a href="#api-download-attachment">Bijlage downloaden</a>
+                    <a href="#api-delete-email">Eén bericht verwijderen</a>
+                    <a href="#api-clear-emails">Postvak leegmaken</a>
+                    <a href="#api-statistics">Statistiek-endpoints</a>
+                    <a href="#api-check-quota">Tegoed van API-sleutel controleren</a>
+                </div>
+                <a class="api-doc-section-link" href="#api-errors">Fouten</a>
+            </nav>
+
+            <div class="api-doc-main">
+            <section id="api-quickstart" class="api-doc-section">
+                <p class="api-section-eyebrow">01 · Snel aan de slag</p>
+                <h3>Snelstart</h3>
+                <p class="api-doc-lead">Een postvak registreren is niet nodig. Haal gratis actieve domeinen op, stel lokaal een geldig adres samen of gebruik de optionele generator. Vraag daarna het adres op en verwerk de ontvangen berichten. Voorbeelden van aanvragen en antwoorden staan in de endpointreferentie hieronder.</p>
+                <div class="api-workflow-grid">
+                    <article class="api-workflow-step">
+                        <span>1</span>
+                        <div>
+                            <h4>Actieve domeinen ophalen</h4>
+                            <p>Roep /api/domains aan zonder sleutel. Deze openbare functie verbruikt geen tegoed.</p>
+                        </div>
+                    </article>
+                    <article class="api-workflow-step">
+                        <span>2</span>
+                        <div>
+                            <h4>Samenstellen of genereren</h4>
+                            <p>Stel gratis lokaal een geldig adres prefix@active-domain samen of gebruik 1 aanvraag voor de optionele generator.</p>
+                        </div>
+                    </article>
+                    <article class="api-workflow-step">
+                        <span>3</span>
+                        <div>
+                            <h4>Postvak controleren</h4>
+                            <p>Geef het volledige adres door aan /api/emails. Een lege lijst is een geslaagd antwoord, geen fout.</p>
+                        </div>
+                    </article>
+                    <article class="api-workflow-step">
+                        <span>4</span>
+                        <div>
+                            <h4>Lezen of downloaden</h4>
+                            <p>Gebruik emails[].id om een bericht op te halen en attachments[].id om een bestand te downloaden.</p>
+                        </div>
+                    </article>
+                </div>
+                <p class="api-doc-note api-doc-next-link"><a href="#api-generate-email">Lokaal samenstellen vergelijken met de optionele generator →</a></p>
+            </section>
+
+            <section id="api-subdomains" class="api-doc-section">
+                <h3>Openbare subdomeinen gebruiken</h3>
+                <p class="api-doc-lead">Raadpleeg de openbare catalogus: subdomains bevat het basisdomein (domain), ondersteuning voor wildcard-MX (wildcard) en ingestelde subdomeinen (children).</p>
+                <pre dir="ltr" class="code-block"><code dir="ltr">curl 'https://cleantempmail.com/api/domains?offset=0&amp;limit=1000'</code></pre>
+                <pre dir="ltr" class="code-block"><code dir="ltr">{"subdomains":[
+  {"domain":"example.com","wildcard":true,"children":["mail.example.com"]},
+  {"domain":"example.org","wildcard":false,"children":["inbox.example.org"]}
+]}</code></pre>
+                <p class="api-doc-copy">wildcard=true staat een voorvoegsel zoals mail.example.com toe; kies anders een naam uit children. Geldige MX-records zijn vereist; bestaande DNS-records kunnen de wildcard overschrijven.</p>
+                <p class="api-doc-copy">Bij POST /api/generate-email is domain het volledige subdomein en prefix de naam vóór @. Vervang example.com door een geschikt openbaar domein uit de catalogus.</p>
+                <pre dir="ltr" class="code-block"><code dir="ltr">curl -X POST 'https://cleantempmail.com/api/generate-email' \
+  -H 'X-API-Key: YOUR_API_KEY' \
+  -H 'Content-Type: application/json' \
+  --data '{"prefix":"demo","domain":"mail.example.com"}'
+
+curl 'https://cleantempmail.com/api/<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="36535b575f5a4509535b575f5a0b52535b59765b575f5a18534e575b465a531855595b">[email&#160;protected]</a>' \
+  -H 'X-API-Key: YOUR_API_KEY'</code></pre>
+                <p class="api-doc-copy">Gebruik het volledige e-mailadres om berichten te lezen of te verwijderen. Zonder domain wordt alleen een willekeurig basisdomein gekozen. Zelfstandige subdomeinen blijven bruikbaar met hun volledige naam.</p>
+                <p class="api-doc-note">API-sleutels ondersteunen alleen openbare domeinen. Privédomeinen en GPTMail-ledendomeinen, inclusief subdomeinen, zijn uitgesloten.</p>
+            </section>
+
+            <section id="api-authentication" class="api-doc-section">
+                <p class="api-section-eyebrow">02 · Authenticatie en tegoed</p>
+                <h3>Authenticatie</h3>
+                <p class="api-doc-lead">Verstuur uw sleutel in de aanvraagheader X-API-Key. Bewaar betaalde sleutels op uw server; toon ze niet in browsercode, openbare repository’s, URL-parameters of logboeken.</p>
+                <pre dir="ltr" class="code-block"><code dir="ltr">X-API-Key: YOUR_API_KEY</code></pre>
+                <div class="api-callout is-info">
+                    <strong>Gedeelde testsleutel</strong>
+                    <p>ct-test is een gedeelde sleutel met beperkt tegoed om voorbeelden uit te proberen. Gebruik en resterend tegoed worden door iedereen gedeeld en zijn via het tegoedendpoint op te vragen. Gebruik een gekochte sleutel voor productie.</p>
+                </div>
+                <div class="api-callout is-danger">
+                    <strong>Wanneer tegoed wordt verbruikt</strong>
+                    <p>Een beschermde aanvraag verbruikt direct na authenticatie van de sleutel 1 aanvraag. Lege postvakken, herhaalde controles en verwerkingsfouten zoals een ongeldige parameter of ontbrekend bericht tellen ook mee. De openbare domeinlijst, tegoedcontrole en factureringsendpoints verbruiken geen tegoed.</p>
+                </div>
+
+                <h4>JSON-antwoordstructuur</h4>
+                <p class="api-doc-copy">JSON-endpoints geven success met data of error terug. Geauthenticeerde beschermde endpoints bevatten ook het bijgewerkte usage-object. Bijlagedownloads leveren binaire gegevens in plaats van deze JSON-structuur.</p>
+                <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": { "...": "endpoint-specific data" },
+  "usage": {
+    "daily_limit": 100,
+    "used_today": 7,
+    "remaining_today": 93,
+    "total_limit": 1000,
+    "total_used": 42,
+    "remaining_total": 958
+  }
+}</code></pre>
+                <p class="api-doc-note">Bij tegoedvelden betekenen een limiet van 0 en een resterende waarde van -1 onbeperkt. Een gekochte sleutel met eenmalige betaling heeft normaal een positieve total_limit.</p>
+            </section>
+
+            <section id="api-endpoints" class="api-doc-section">
+                <p class="api-section-eyebrow">03 · Alle endpoints</p>
+                <h3>Belangrijkste endpoints</h3>
+                <p class="api-doc-lead">Endpoints zijn gegroepeerd per bewerking. Het label geeft aan of geslaagde authenticatie tegoed verbruikt.</p>
+
+                <article id="api-list-domains" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/domains</code>
+                        <span class="api-cost is-free">Geen API-sleutel · geen tegoed</span>
+                    </div>
+                    <h4>Actieve openbare domeinen tonen</h4>
+                    <p>Geeft de domeinen terug die beschikbaar zijn om adressen te genereren. Deze openbare functie vereist geen API-sleutel en verbruikt geen tegoed. Privédomeinen van GPTMail zijn uitgesloten.</p>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table">
+                            <thead><tr><th>Parameter</th><th>Verplicht</th><th>Beschrijving</th></tr></thead>
+                            <tbody>
+                                <tr><td><code dir="ltr">q</code></td><td>Optioneel</td><td>Filter op een deel van de domeinnaam, zonder onderscheid tussen hoofdletters en kleine letters.</td></tr>
+                                <tr><td><code dir="ltr">offset</code></td><td>Optioneel</td><td>Aantal overeenkomende domeinen om over te slaan. Standaard: 0.</td></tr>
+                                <tr><td><code dir="ltr">limit</code></td><td>Optioneel</td><td>Aantal terug te geven domeinen. Standaard: 1000; maximaal: 2000.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS "https://cleantempmail.com/api/domains?limit=100"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": {
+    "domains": ["domain-one.example", "domain-two.example"],
+    "total": 1832,
+    "offset": 0,
+    "limit": 100
+  }
+}</code></pre>
+                </article>
+
+                <article id="api-generate-email" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <span class="api-method is-post">POST</span>
+                        <code dir="ltr">/api/generate-email</code>
+                        <span class="api-cost">API-sleutel · 1 aanvraag</span>
+                    </div>
+                    <h4>Tijdelijk e-mailadres genereren</h4>
+                    <p>GET maakt een adres met een gegenereerd voorvoegsel en een willekeurig actief domein. POST laat u optioneel het voorvoegsel, domein of beide kiezen. Het uiteindelijke adres staat altijd in data.email.</p>
+                    <div class="api-callout is-info">
+                        <strong>Genereren is optioneel: bespaar tegoed door lokaal samen te stellen</strong>
+                        <p>Dit endpoint is niet nodig om e-mail te ontvangen. Haal een actief domein op via /api/domains en combineer het lokaal met een geldig voorvoegsel, zoals <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5c2d3d712e293271686e1c3833313d3532713332397239243d312c3039">[email&#160;protected]</a>. Ontvangen berichten zijn normaal opvraagbaar; lokaal samenstellen verbruikt geen tegoed. Gebruik /api/generate-email alleen om het adres door de dienst te laten kiezen of controleren; elke aanroep verbruikt 1 aanvraag.</p>
+                    </div>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table">
+                            <thead><tr><th>JSON-veld</th><th>Verplicht</th><th>Beschrijving</th></tr></thead>
+                            <tbody>
+                                <tr><td><code dir="ltr">prefix</code></td><td>Optioneel</td><td>Postvaknaam vóór @. Letters, cijfers, punten, underscores en koppeltekens zijn toegestaan binnen de ingestelde lengte.</td></tr>
+                                <tr><td><code dir="ltr">domain</code></td><td>Optioneel</td><td>Een exact actief domein uit /api/domains. Zonder opgave kiest de dienst er willekeurig één.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="api-example-block">
+                        <div class="api-example-label">Willekeurig adres genereren</div>
+                        <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS \
+  -H "X-API-Key: ct-test" \
+  "https://cleantempmail.com/api/generate-email"</code></pre>
+                    </div>
+                    <div class="api-example-block">
+                        <div class="api-example-label">Adres genereren met eigen voorvoegsel en domein</div>
+                        <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X POST \
+  -H "X-API-Key: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  --data '{"prefix":"qa.user","domain":"your-active-domain.com"}' \
+  "https://cleantempmail.com/api/generate-email"</code></pre>
+                    </div>
+                    <p class="api-doc-note">Als het gevraagde domein niet meer actief is, geeft de API HTTP 409 terug in plaats van ongemerkt een ander domein te kiezen.</p>
+                </article>
+
+                <article id="api-list-emails" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/emails?email={address}</code>
+                        <span class="api-cost">API-sleutel · 1 aanvraag</span>
+                    </div>
+                    <h4>Berichten in een postvak tonen</h4>
+                    <p>Geeft maximaal de 500 nieuwste berichten van één openbaar CleanTempMail-adres terug. Een nieuw of leeg postvak geeft emails: [] en count: 0 terug.</p>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table">
+                            <thead><tr><th>Parameter</th><th>Verplicht</th><th>Beschrijving</th></tr></thead>
+                            <tbody><tr><td><code dir="ltr">email</code></td><td>Ja</td><td>Volledig postvakadres inclusief domein. Pas URL-codering toe op deze waarde.</td></tr></tbody>
+                        </table>
+                    </div>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -G \
+  -H "X-API-Key: YOUR_API_KEY" \
+  --data-urlencode "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="eb8e868a8287d68a878e939886829f83dfd9ab8a889f829d8ec68f84868a8285c58e938a869b878e">[email&#160;protected]</a>" \
+  "https://cleantempmail.com/api/emails"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": {
+    "emails": [
+      {
+        "id": "66c123example",
+        "email_address": "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a1c0cdc4d9d2ccc8d5c99593e1c0c2d5c8d7c48cc5ceccc0c8cf8fc4d9c0ccd1cdc4">[email&#160;protected]</a>",
+        "from_address": "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5625333832332416332e373b263a337835393b">[email&#160;protected]</a>",
+        "subject": "Your verification code",
+        "content": "Your code is 123456",
+        "html_content": "&lt;p&gt;Your code is &lt;b&gt;123456&lt;/b&gt;&lt;/p&gt;",
+        "has_html": true,
+        "attachments": [
+          {
+            "id": "attachment-id",
+            "filename": "receipt.pdf",
+            "content_type": "application/pdf",
+            "size": 48231
+          }
+        ],
+        "timestamp": 1787702400,
+        "raw_size": 51984,
+        "created_at": "2026-08-25T12:00:00Z"
+      }
+    ],
+    "count": 1
+  },
+  "usage": { "daily_limit": 100, "used_today": 2, "remaining_today": 98, "total_limit": 1000, "total_used": 2, "remaining_total": 998 }
+}</code></pre>
+                    <div class="api-callout is-info"><p>Elke herhaalde controle verbruikt 1 aanvraag, ook zonder nieuwe e-mail. Begin met ongeveer één aanvraag per 10 seconden en vergroot de tussenpozen waar mogelijk; vermijd intensieve controlelussen.</p></div>
+                </article>
+
+                <article id="api-get-email" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/email/{id}</code>
+                        <span class="api-cost">API-sleutel · 1 aanvraag</span>
+                    </div>
+                    <h4>Eén volledig bericht ophalen</h4>
+                    <p>Gebruikt de id uit /api/emails om tekst/HTML, headers, tijdstempels en bijlagemetadata op te halen. Binaire bijlagegegevens zijn niet opgenomen in JSON.</p>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/email/66c123example"</code></pre>
+                    <h5>Belangrijke e-mailvelden</h5>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table">
+                            <thead><tr><th>JSON-veld</th><th>Beschrijving</th></tr></thead>
+                            <tbody>
+                                <tr><td><code dir="ltr">id</code></td><td>Bericht-ID voor de endpoints voor lezen, bijlagen en verwijderen.</td></tr>
+                                <tr><td><code dir="ltr">email_address</code></td><td>Adres van het postvak dat het bericht ontving.</td></tr>
+                                <tr><td><code dir="ltr">from_address</code></td><td>Uitgelezen afzenderadres.</td></tr>
+                                <tr><td><code dir="ltr">subject</code></td><td>Uitgelezen berichtonderwerp.</td></tr>
+                                <tr><td><code dir="ltr">content</code> / <code dir="ltr">html_content</code></td><td>Platte tekst en opgeschoonde/weergeefbare HTML. Controleer has_html voordat u HTML de voorkeur geeft.</td></tr>
+                                <tr><td><code dir="ltr">attachments[]</code></td><td>Bijlagemetadata: id, filename, content_type, size en optioneel content_id. Binaire gegevens worden afzonderlijk gedownload.</td></tr>
+                                <tr><td><code dir="ltr">timestamp</code> / <code dir="ltr">created_at</code></td><td>Unix-tijdstempel en aanmaaktijd volgens ISO 8601.</td></tr>
+                                <tr><td><code dir="ltr">raw_content</code> / <code dir="ltr">headers</code> / <code dir="ltr">raw_size</code></td><td>Opgeslagen oorspronkelijke bericht-/headergegevens en de oorspronkelijke berichtgrootte in bytes.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+
+                <article id="api-download-attachment" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/email/{id}/attachment/{attachmentID}</code>
+                        <span class="api-cost">API-sleutel · 1 aanvraag</span>
+                    </div>
+                    <h4>Bijlage downloaden</h4>
+                    <p>Download één bijlage als binair bestand. Gebruik de bericht-id en attachments[].id uit GET /api/email/{id}. Elke download verbruikt 1 API-aanvraag.</p>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -fL -OJ \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/email/66c123example/attachment/attachment-id"</code></pre>
+                    <p class="api-doc-note">De antwoordinhoud is het bestand zelf. De server stelt Content-Type, Content-Length en Content-Disposition in. curl -OJ slaat de veilige bestandsnaam van de server op. Bijlagefouten worden als platte tekst teruggegeven.</p>
+                </article>
+
+                <article id="api-delete-email" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-delete">DELETE</span>
+                        <code dir="ltr">/api/email/{id}</code>
+                        <span class="api-cost">API-sleutel · 1 aanvraag</span>
+                    </div>
+                    <h4>Eén bericht verwijderen</h4>
+                    <p>Verwijdert het bericht met de opgegeven id permanent. Haal de ID eerst op via /api/emails. Dit kan niet ongedaan worden gemaakt.</p>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X DELETE \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/email/66c123example"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{"success":true,"data":{"message":"Email deleted"},"usage":{"daily_limit":100,"used_today":4,"remaining_today":96,"total_limit":1000,"total_used":4,"remaining_total":996}}</code></pre>
+                </article>
+
+                <article id="api-clear-emails" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-delete">DELETE</span>
+                        <code dir="ltr">/api/emails/clear?email={address}</code>
+                        <span class="api-cost">API-sleutel · 1 aanvraag</span>
+                    </div>
+                    <h4>Postvak leegmaken</h4>
+                    <p>Verwijdert alle opgeslagen berichten van het opgegeven openbare postvak permanent en geeft het verwijderde aantal terug. Dit kan niet ongedaan worden gemaakt.</p>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X DELETE -G \
+  -H "X-API-Key: YOUR_API_KEY" \
+  --data-urlencode "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="acc9c1cdc5c091cdc0c9d4dfc1c5d8c4989eeccdcfd8c5dac981c8c3c1cdc5c282c9d4cdc1dcc0c9">[email&#160;protected]</a>" \
+  "https://cleantempmail.com/api/emails/clear"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{"success":true,"data":{"message":"Deleted 3 emails","count":3},"usage":{"daily_limit":100,"used_today":5,"remaining_today":95,"total_limit":1000,"total_used":5,"remaining_total":995}}</code></pre>
+                </article>
+
+                <article id="api-statistics" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/stats · /api/statistics/*</code>
+                        <span class="api-cost">API-sleutel · 1 per endpoint</span>
+                    </div>
+                    <h4>Statistiek-endpoints</h4>
+                    <p>Geeft gecachte openbare dienststatistieken terug. Elk pad is een afzonderlijke beschermde aanvraag en verbruikt 1 aanvraag. E-mail van privédomeinen is uitgesloten van openbare statistieken.</p>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table api-path-table">
+                            <thead><tr><th>Pad</th><th>Beschrijving</th></tr></thead>
+                            <tbody>
+                                <tr><td><code dir="ltr">/api/stats</code></td><td>Totalen: alle e-mails, vandaag, afgelopen 24 uur, unieke onderwerpen en actieve domeinen.</td></tr>
+                                <tr><td><code dir="ltr">/api/statistics/24h</code></td><td>Lijst met UTC-uurvakken met hour en count.</td></tr>
+                                <tr><td><code dir="ltr">/api/statistics/top-subjects</code></td><td>De 10 meest voorkomende openbare berichtonderwerpen met count.</td></tr>
+                                <tr><td><code dir="ltr">/api/statistics/top-domains</code></td><td>De 10 meest voorkomende openbare ontvangerdomeinen met count.</td></tr>
+                                <tr><td><code dir="ltr">/api/statistics/top-senders</code></td><td>De 10 meest voorkomende afzenders met count.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/stats"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": {
+    "total_emails": 1250000,
+    "today_emails": 32000,
+    "emails_24h": 41000,
+    "unique_subjects": 8600,
+    "active_domains": 1832
+  },
+  "usage": { "daily_limit": 100, "used_today": 6, "remaining_today": 94, "total_limit": 1000, "total_used": 6, "remaining_total": 994 }
+}</code></pre>
+                </article>
+
+                <article id="api-check-quota" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-post">POST</span>
+                        <code dir="ltr">/api/api-key/usage</code>
+                        <span class="api-cost is-free">Geen API-sleutel · geen tegoed</span>
+                    </div>
+                    <h4>Tegoed van API-sleutel controleren</h4>
+                    <p>Geeft status en gebruik terug voor gekochte, handmatig aangemaakte, opgebruikte of gedeelde testsleutels, zonder tegoed te verbruiken. Verstuur de sleutel bij voorkeur in X-API-Key, of in het JSON-veld api_key.</p>
+                    <div class="api-example-block">
+                        <div class="api-example-label">Aanbevolen: verstuur de sleutel in een header</div>
+                        <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X POST \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/api-key/usage"</code></pre>
+                    </div>
+                    <div class="api-example-block">
+                        <div class="api-example-label">Ook ondersteund: verstuur de sleutel in JSON</div>
+                        <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X POST \
+  -H "Content-Type: application/json" \
+  --data '{"api_key":"ct-test"}' \
+  "https://cleantempmail.com/api/api-key/usage"</code></pre>
+                    </div>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": {
+    "masked_key": "••••••••wxyz",
+    "status": "active",
+    "is_active": true,
+    "daily_limit": 100,
+    "used_today": 6,
+    "remaining_today": 94,
+    "total_limit": 1000,
+    "total_used": 6,
+    "remaining_total": 994
+  }
+}</code></pre>
+                    <p class="api-doc-note">status is active, exhausted of inactive. Opgebruikte gekochte sleutels blijven opvraagbaar. De volledige sleutel en Stripe-/klantmetadata worden nooit teruggegeven.</p>
+                </article>
+            </section>
+
+            <section id="api-errors" class="api-doc-section">
+                <p class="api-section-eyebrow">04 · Fouten</p>
+                <h3>HTTP-fouten en herstel</h3>
+                <p class="api-doc-lead">JSON-endpoints geven normaal success: false en een fouttekst terug. Het bijlage-endpoint geeft bij fouten platte tekst terug. Controleer altijd de HTTP-status voordat u gegevens verwerkt.</p>
+                <div class="api-table-wrap">
+                    <table class="api-param-table api-error-table">
+                        <thead><tr><th>HTTP</th><th>Betekenis</th><th>Aanbevolen actie</th></tr></thead>
+                        <tbody>
+                            <tr><td><code dir="ltr">400</code></td><td>Ontbrekende of ongeldige invoer, zoals een ontbrekende email-parameter of ongeldig voorvoegsel.</td><td>Corrigeer de aanvraag voordat u opnieuw probeert.</td></tr>
+                            <tr><td><code dir="ltr">401</code></td><td>API-sleutel ontbreekt, is ongeldig of niet meer actief.</td><td>Controleer X-API-Key of koop/gebruik een andere actieve sleutel.</td></tr>
+                            <tr><td><code dir="ltr">403</code></td><td>Het gevraagde postvak hoort bij een privédomein van GPTMail.</td><td>Benader privépostvakken van GPTMail niet via deze API.</td></tr>
+                            <tr><td><code dir="ltr">404</code></td><td>Bericht- of bijlage-ID is niet gevonden of verlopen.</td><td>Vernieuw de postvaklijst en stop met opnieuw proberen met verouderde ID’s.</td></tr>
+                            <tr><td><code dir="ltr">409</code></td><td>Het uitdrukkelijk gekozen domein voor adresgenerering is niet beschikbaar.</td><td>Haal /api/domains op en kies bewust een actief domein.</td></tr>
+                            <tr><td><code dir="ltr">429</code></td><td>Het dag- of totaaltegoed is opgebruikt.</td><td>Wacht op de dagelijkse reset of gebruik een nieuw gekochte sleutel; eenmalig gekochte sleutels zijn niet op te waarderen.</td></tr>
+                            <tr><td><code dir="ltr">503</code></td><td>Postvakroutering wordt gesynchroniseerd of er is geen actief domein beschikbaar.</td><td>Houd rekening met Retry-After indien aanwezig en vergroot de tussenpozen bij nieuwe pogingen.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": false,
+  "error": "Email not found",
+  "usage": {
+    "daily_limit": 100,
+    "used_today": 7,
+    "remaining_today": 93,
+    "total_limit": 1000,
+    "total_used": 7,
+    "remaining_total": 993
+  }
+}</code></pre>
+            </section>
+
+            </div>
+            </div>
+        </section>
+    </main>
+
+    
+<footer class="footer">
+    <div class="footer-shell">
+        <div class="footer-main">
+            <a href="/nl/" class="footer-brand" aria-label="CleanTempMail · Home">
+                <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="26" height="26" alt="" aria-hidden="true">
+                <span>CleanTempMail</span>
+            </a>
+
+            <nav class="footer-links" aria-label="Voettekstnavigatie">
+                <a href="/nl/api" class="footer-link">API-prijzen</a>
+                <a href="/nl/help" class="footer-link">Helpcentrum</a>
+                <a href="/nl/about" class="footer-link">Over Ons</a>
+                <a href="/nl/contact" class="footer-link">Contacteer ons</a>
+                <a href="/nl/terms" class="footer-link">Voorwaarden &amp; Privacy</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/cleantempmail" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="GitHub" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://apps.apple.com/app/cleantempmail/id6804115132" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="iOS-app · App Store" aria-label="iOS-app · App Store">
+                    <svg class="platform-app-store-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6.4 17.5 13.2 5.7M10.8 5.7l6.8 11.8M5.4 14.5h13.2" />
+                    </svg>
+                </a>
+                <a href="https://chrome.google.com/webstore/detail/ckdnbgkaiffdkkgfplbbicegcbakimdg" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Chrome-extensie" aria-label="Chrome-extensie">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-3.952 6.848a12.014 12.014 0 0 0 9.752-5.666A11.986 11.986 0 0 0 24 12c0-.262-.015-.522-.035-.78H15.18a5.398 5.398 0 0 1 .093 1.416zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">&copy; 2026 CleanTempMail. Alle rechten voorbehouden.</div>
+            <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc"
+                data-businessunit-id="6938b689fde29e408a4d6345" data-style-height="52px" data-style-width="160px"
+                data-token="4fb4556a-9479-4897-a786-e44fb06d1dbc">
+                <a href="https://www.trustpilot.com/review/cleantempmail.com" target="_blank" rel="noopener">Trustpilot</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/main.js"></script>
+
+    <script>
+        (() => {
+            const copy = {"APIAttachmentBinaryNote":"De antwoordinhoud is het bestand zelf. De server stelt Content-Type, Content-Length en Content-Disposition in. curl -OJ slaat de veilige bestandsnaam van de server op. Bijlagefouten worden als platte tekst teruggegeven.","APIAttachmentExampleHint":"Haal {id} en {attachmentID} uit het antwoord voor één bericht en sla de door de server verstrekte bestandsnaam op.","APIAttachmentTitle":"Bijlage downloaden","APIAuthDesc":"Verstuur de API-sleutel in de aanvraagheader `X-API-Key`.","APIAuthFullDesc":"Verstuur uw sleutel in de aanvraagheader X-API-Key. Bewaar betaalde sleutels op uw server; toon ze niet in browsercode, openbare repository’s, URL-parameters of logboeken.","APIAuthTitle":"Authenticatie","APIBaseURLLabel":"Basis-URL","APIBuyerFAQDeliveryA":"Zodra Stripe de betaling bevestigt, verschijnt je nieuwe API-sleutel op de aankooppagina. Bewaar deze veilig. Je kunt de sleutel 90 dagen lang via je privélink herstellen.","APIBuyerFAQDeliveryQ":"Hoe ontvang ik mijn API-sleutel na betaling?","APIBuyerFAQPlanQ":"Is dit een abonnement?","APIBuyerFAQQuotaQ":"Welke aanvragen verbruiken mijn quotum?","APIBuyerFAQRefundQ":"Kan ik mijn geld terugkrijgen?","APIBuyerFAQTestQ":"Kan ik de API uitproberen voordat ik koop?","APIBuyerFAQTitle":"Vragen over prijzen en het kopen van API-sleutels","APICancelled":"Betaling geannuleerd. Er is niets afgeschreven.","APICheckoutFailed":"Afrekenen kon niet worden geopend. Probeer het opnieuw.","APICheckoutOpening":"Veilig afrekenen wordt geopend…","APIClearDesc":"Verwijdert alle opgeslagen berichten van het opgegeven openbare postvak permanent en geeft het verwijderde aantal terug. Dit kan niet ongedaan worden gemaakt.","APIClearTitle":"Postvak leegmaken","APIContactText":"Voor hogere quota of enterprise SLA, neem contact met ons op via","APICopyDocs":"Volledige documentatie kopiëren","APICopyDocsCopied":"Documentatie gekopieerd","APICopyDocsFailed":"Kopiëren mislukt","APIDeleteDesc":"Verwijdert het bericht met de opgegeven id permanent. Haal de ID eerst op via /api/emails. Dit kan niet ongedaan worden gemaakt.","APIDeleteTitle":"Eén bericht verwijderen","APIDescription":"Beschrijving","APIDocNavAuth":"Authenticatie en tegoed","APIDocNavEndpoints":"Alle endpoints","APIDocNavErrors":"Fouten","APIDocNavQuickstart":"Snel aan de slag","APIDocSections":"Onderdelen van de API-documentatie","APIDomainsDesc":"Geeft de domeinen terug die beschikbaar zijn om adressen te genereren. Deze openbare functie vereist geen API-sleutel en verbruikt geen tegoed. Privédomeinen van GPTMail zijn uitgesloten.","APIDomainsTitle":"Actieve openbare domeinen tonen","APIEmailFieldsTitle":"Belangrijke e-mailvelden","APIEndpointAttachment":"Download één bijlage als binair bestand. Gebruik de bericht-id en attachments[].id uit GET /api/email/{id}. Elke download verbruikt 1 API-aanvraag.","APIEndpointClear":"Verwijder alle e-mails voor een adres.","APIEndpointDelete":"Verwijder één e-mail op ID.","APIEndpointEmails":"Toon de laatste 500 e-mails voor een adres: ?email=user@domain.com","APIEndpointGenerate":"Genereer een tijdelijke e-mail (POST-body ondersteunt {\"prefix\":\"custom\",\"domain\":\"example.com\"}).","APIEndpointGetEmail":"Haal één e-mail op via ID.","APIEndpointsIntro":"Endpoints zijn gegroepeerd per bewerking. Het label geeft aan of geslaagde authenticatie tegoed verbruikt.","APIEndpointsTitle":"Belangrijkste endpoints","APIError400":"Ontbrekende of ongeldige invoer, zoals een ontbrekende email-parameter of ongeldig voorvoegsel.","APIError401":"API-sleutel ontbreekt, is ongeldig of niet meer actief.","APIError403":"Het gevraagde postvak hoort bij een privédomein van GPTMail.","APIError404":"Bericht- of bijlage-ID is niet gevonden of verlopen.","APIError409":"Het uitdrukkelijk gekozen domein voor adresgenerering is niet beschikbaar.","APIError429":"Het dag- of totaaltegoed is opgebruikt.","APIError503":"Postvakroutering wordt gesynchroniseerd of er is geen actief domein beschikbaar.","APIErrorAction400":"Corrigeer de aanvraag voordat u opnieuw probeert.","APIErrorAction401":"Controleer X-API-Key of koop/gebruik een andere actieve sleutel.","APIErrorAction403":"Benader privépostvakken van GPTMail niet via deze API.","APIErrorAction404":"Vernieuw de postvaklijst en stop met opnieuw proberen met verouderde ID’s.","APIErrorAction409":"Haal /api/domains op en kies bewust een actief domein.","APIErrorAction429":"Wacht op de dagelijkse reset of gebruik een nieuw gekochte sleutel; eenmalig gekochte sleutels zijn niet op te waarderen.","APIErrorAction503":"Houd rekening met Retry-After indien aanwezig en vergroot de tussenpozen bij nieuwe pogingen.","APIErrorsDesc":"JSON-endpoints geven normaal success: false en een fouttekst terug. Het bijlage-endpoint geeft bij fouten platte tekst terug. Controleer altijd de HTTP-status voordat u gegevens verwerkt.","APIErrorsTitle":"HTTP-fouten en herstel","APIExampleGenerateCustom":"Adres genereren met eigen voorvoegsel en domein","APIExampleGenerateRandom":"Willekeurig adres genereren","APIExampleGenerateResponse":"Voorbeeldantwoord","APIExamplesTitle":"Voorbeelden","APIFieldAttachments":"Bijlagemetadata: id, filename, content_type, size en optioneel content_id. Binaire gegevens worden afzonderlijk gedownload.","APIFieldContent":"Platte tekst en opgeschoonde/weergeefbare HTML. Controleer has_html voordat u HTML de voorkeur geeft.","APIFieldID":"Bericht-ID voor de endpoints voor lezen, bijlagen en verwijderen.","APIFieldRaw":"Opgeslagen oorspronkelijke bericht-/headergegevens en de oorspronkelijke berichtgrootte in bytes.","APIFieldRecipient":"Adres van het postvak dat het bericht ontving.","APIFieldSender":"Uitgelezen afzenderadres.","APIFieldSubject":"Uitgelezen berichtonderwerp.","APIFieldTime":"Unix-tijdstempel en aanmaaktijd volgens ISO 8601.","APIGenerateConflictNote":"Als het gevraagde domein niet meer actief is, geeft de API HTTP 409 terug in plaats van ongemerkt een ander domein te kiezen.","APIGenerateDesc":"GET maakt een adres met een gegenereerd voorvoegsel en een willekeurig actief domein. POST laat u optioneel het voorvoegsel, domein of beide kiezen. Het uiteindelijke adres staat altijd in data.email.","APIGenerateOptionalNotice":"Dit endpoint is niet nodig om e-mail te ontvangen. Haal een actief domein op via /api/domains en combineer het lokaal met een geldig voorvoegsel, zoals qa-run-42@domain-one.example. Ontvangen berichten zijn normaal opvraagbaar; lokaal samenstellen verbruikt geen tegoed. Gebruik /api/generate-email alleen om het adres door de dienst te laten kiezen of controleren; elke aanroep verbruikt 1 aanvraag.","APIGenerateOptionalTitle":"Genereren is optioneel: bespaar tegoed door lokaal samen te stellen","APIGenerateTitle":"Tijdelijk e-mailadres genereren","APIGetEmailDesc":"Gebruikt de id uit /api/emails om tekst/HTML, headers, tijdstempels en bijlagemetadata op te halen. Binaire bijlagegegevens zijn niet opgenomen in JSON.","APIGetEmailTitle":"Eén volledig bericht ophalen","APIHeroTitle":"Temp Mail API-sleutels voor geautomatiseerde e-mailtests","APIHomeDesc":"Test registratie-e-mails, verificatieprocessen en bijlagen met je eigen API-sleutel. Kies een vast aanvraagquotum en betaal eenmalig, zonder abonnement.","APIHomeTitle":"Automatiseer e-mailtests met de Temp Mail API","APIInboxDesc":"Geeft maximaal de 500 nieuwste berichten van één openbaar CleanTempMail-adres terug. Een nieuw of leeg postvak geeft emails: [] en count: 0 terug.","APIInboxTitle":"Berichten in een postvak tonen","APIIntro":"Genereer tijdelijke e-mailadressen, ontvang berichten en download bijlagen via een REST-API. Koop je eigen API-sleutel met een vast aanvraagquotum voor QA- en CI/CD-processen. Betaal eenmalig, zonder abonnement.","APIJSONField":"JSON-veld","APIKeyLabel":"Uw API-sleutel","APIMeaning":"Betekenis","APINoQuotaBadge":"Geen API-sleutel · geen tegoed","APINoScript":"Schakel JavaScript in om een sleutel te kopen of het resterende quotum te bekijken.","APIOneQuotaBadge":"API-sleutel · 1 aanvraag","APIOneQuotaEachBadge":"API-sleutel · 1 per endpoint","APIOneTimeBadge":"Eenmalig tegoed · geen abonnement","APIOptional":"Optioneel","APIParamDomain":"Een exact actief domein uit /api/domains. Zonder opgave kiest de dienst er willekeurig één.","APIParamDomainQuery":"Filter op een deel van de domeinnaam, zonder onderscheid tussen hoofdletters en kleine letters.","APIParamEmail":"Volledig postvakadres inclusief domein. Pas URL-codering toe op deze waarde.","APIParamLimit":"Aantal terug te geven domeinen. Standaard: 1000; maximaal: 2000.","APIParamOffset":"Aantal overeenkomende domeinen om over te slaan. Standaard: 0.","APIParamPrefix":"Postvaknaam vóór @. Letters, cijfers, punten, underscores en koppeltekens zijn toegestaan binnen de ingestelde lengte.","APIParameter":"Parameter","APIPath":"Pad","APIPlanBuy":"Deze sleutel kopen","APIPlanDailyLimit":"%s aanvragen per dag","APIPlanDailyUnlimited":"Geen daglimiet","APIPlanFeatured":"Populair","APIPlanRequests":"API-aanvragen","APIPlansLoading":"API-pakketten laden…","APIPlansUnavailable":"API-sleutels kopen is tijdelijk niet mogelijk. Probeer het later opnieuw.","APIPollingNotice":"Elke herhaalde controle verbruikt 1 aanvraag, ook zonder nieuwe e-mail. Begin met ongeveer één aanvraag per 10 seconden en vergroot de tussenpozen waar mogelijk; vermijd intensieve controlelussen.","APIPricingTitle":"Prijzen van de Temp Mail API","APIPurchaseCopied":"API-sleutel gekopieerd","APIPurchaseCopy":"API-sleutel kopiëren","APIPurchaseFailed":"De betaling is niet voltooid. Er is geen API-sleutel uitgegeven.","APIPurchasePendingDesc":"Stripe bevestigt uw betaling. Deze pagina wordt automatisch bijgewerkt.","APIPurchasePendingTitle":"Betaling wordt verwerkt","APIPurchaseSaveWarning":"Sla deze sleutel nu op. De privéherstellink blijft 90 dagen beschikbaar, maar de sleutel kan niet opnieuw worden gegenereerd.","APIPurchaseSuccessDesc":"Uw nieuwe API-sleutel met eenmalige betaling is klaar. Het tegoed kan niet worden aangevuld; koop een nieuwe sleutel wanneer het op is.","APIPurchaseSuccessTitle":"Betaling bevestigd","APIQuickstartDesc":"Gebruik de testkey hieronder om direct te testen.","APIQuickstartDomainsDesc":"Roep /api/domains aan zonder sleutel. Deze openbare functie verbruikt geen tegoed.","APIQuickstartDomainsTitle":"Actieve domeinen ophalen","APIQuickstartFullDesc":"Een postvak registreren is niet nodig. Haal gratis actieve domeinen op, stel lokaal een geldig adres samen of gebruik de optionele generator. Vraag daarna het adres op en verwerk de ontvangen berichten. Voorbeelden van aanvragen en antwoorden staan in de endpointreferentie hieronder.","APIQuickstartGenerateDesc":"Stel gratis lokaal een geldig adres prefix@active-domain samen of gebruik 1 aanvraag voor de optionele generator.","APIQuickstartGenerateTitle":"Samenstellen of genereren","APIQuickstartInboxDesc":"Geef het volledige adres door aan /api/emails. Een lege lijst is een geslaagd antwoord, geen fout.","APIQuickstartInboxTitle":"Postvak controleren","APIQuickstartReadDesc":"Gebruik emails[].id om een bericht op te halen en attachments[].id om een bestand te downloaden.","APIQuickstartReadTitle":"Lezen of downloaden","APIQuickstartTitle":"Snelstart","APIQuickstartViewGenerate":"Lokaal samenstellen vergelijken met de optionele generator","APIQuotaCheck":"Tegoed controleren","APIQuotaChecking":"Wordt gecontroleerd…","APIQuotaDesc":"Voer de volledige API-sleutel in. Deze wordt via de header X-API-Key verzonden en nooit in de URL geplaatst.","APIQuotaEndpointDesc":"Geeft status en gebruik terug voor gekochte, handmatig aangemaakte, opgebruikte of gedeelde testsleutels, zonder tegoed te verbruiken. Verstuur de sleutel bij voorkeur in X-API-Key, of in het JSON-veld api_key.","APIQuotaEndpointTitle":"Tegoed van API-sleutel controleren","APIQuotaHeaderExample":"Aanbevolen: verstuur de sleutel in een header","APIQuotaInvalid":"Deze API-sleutel is ongeldig of niet beschikbaar.","APIQuotaJSONExample":"Ook ondersteund: verstuur de sleutel in JSON","APIQuotaPlaceholder":"Voer uw volledige API-sleutel in","APIQuotaRemaining":"Resterend","APIQuotaStatusActive":"Actief","APIQuotaStatusExhausted":"Opgebruikt","APIQuotaStatusInactive":"Inactief","APIQuotaStatusNote":"status is active, exhausted of inactive. Opgebruikte gekochte sleutels blijven opvraagbaar. De volledige sleutel en Stripe-/klantmetadata worden nooit teruggegeven.","APIQuotaTimingNotice":"Een beschermde aanvraag verbruikt direct na authenticatie van de sleutel 1 aanvraag. Lege postvakken, herhaalde controles en verwerkingsfouten zoals een ongeldige parameter of ontbrekend bericht tellen ook mee. De openbare domeinlijst, tegoedcontrole en factureringsendpoints verbruiken geen tegoed.","APIQuotaTimingTitle":"Wanneer tegoed wordt verbruikt","APIQuotaTitle":"Tegoed van API-sleutel controleren","APIQuotaToday":"Vandaag","APIQuotaUnlimited":"Onbeperkt","APIQuotaUsed":"Totaal gebruikt","APIRecommendedAction":"Aanbevolen actie","APIReferenceIntro":"Volledige referentie voor adressen genereren, berichten ontvangen, bijlagen downloaden, postvakken beheren, statistieken en tegoed opvragen. Kopieer de voorbeelden en pas ze aan met uw API-sleutel en de ontvangen ID’s.","APIRefundPolicy":"Terugbetalingen: API-sleutels zijn digitale producten met eenmalige betaling die direct na betaling worden uitgegeven. Na uitgifte worden aankopen doorgaans niet terugbetaald, behalve wanneer de wet dit vereist of een vastgestelde technische fout de levering verhindert.","APIRequired":"Verplicht","APIResponseEnvelopeDesc":"JSON-endpoints geven success met data of error terug. Geauthenticeerde beschermde endpoints bevatten ook het bijgewerkte usage-object. Bijlagedownloads leveren binaire gegevens in plaats van deze JSON-structuur.","APIResponseEnvelopeTitle":"JSON-antwoordstructuur","APISEODescription":"Koop een Temp Mail API-sleutel met een vast aanvraagquotum. Automatiseer tests van e-mailverificatie en controles van inboxen en bijlagen. Eenmalige betaling, geen abonnement.","APISEOTitle":"Temp Mail API: prijzen en API-sleutels met eenmalige betaling","APIStats24h":"Lijst met UTC-uurvakken met hour en count.","APIStatsDesc":"Totale statistieken, 24-uurs verdeling, top onderwerpen/domeinen/afzenders.","APIStatsDomains":"De 10 meest voorkomende openbare ontvangerdomeinen met count.","APIStatsFullDesc":"Geeft gecachte openbare dienststatistieken terug. Elk pad is een afzonderlijke beschermde aanvraag en verbruikt 1 aanvraag. E-mail van privédomeinen is uitgesloten van openbare statistieken.","APIStatsOverview":"Totalen: alle e-mails, vandaag, afgelopen 24 uur, unieke onderwerpen en actieve domeinen.","APIStatsSenders":"De 10 meest voorkomende afzenders met count.","APIStatsSubjects":"De 10 meest voorkomende openbare berichtonderwerpen met count.","APIStatsTitle":"Statistiek-endpoints","APIStoreDesc":"Koop een nieuwe API-sleutel met een vast aantal aanvragen. Elke sleutel is onafhankelijk, wordt nooit automatisch verlengd en kan niet worden opgewaardeerd.","APIStoreEyebrow":"Betaalbare API voor tijdelijke e-mail","APIStoreTitle":"API-sleutel met eenmalige betaling kopen","APIStripeNote":"Stripe verwerkt de betaling veilig.","APISubdomainsAccess":"API-sleutels ondersteunen alleen openbare domeinen. Privédomeinen en GPTMail-ledendomeinen, inclusief subdomeinen, zijn uitgesloten.","APISubdomainsDiscover":"Raadpleeg de openbare catalogus: subdomains bevat het basisdomein (domain), ondersteuning voor wildcard-MX (wildcard) en ingestelde subdomeinen (children).","APISubdomainsGenerate":"Bij POST /api/generate-email is domain het volledige subdomein en prefix de naam vóór @. Vervang example.com door een geschikt openbaar domein uit de catalogus.","APISubdomainsRead":"Gebruik het volledige e-mailadres om berichten te lezen of te verwijderen. Zonder domain wordt alleen een willekeurig basisdomein gekozen. Zelfstandige subdomeinen blijven bruikbaar met hun volledige naam.","APISubdomainsRules":"wildcard=true staat een voorvoegsel zoals mail.example.com toe; kies anders een naam uit children. Geldige MX-records zijn vereist; bestaande DNS-records kunnen de wildcard overschrijven.","APISubdomainsTitle":"Openbare subdomeinen gebruiken","APITestKeyLabel":"Testkey","APITestKeyNotice":"ct-test is een gedeelde sleutel met beperkt tegoed om voorbeelden uit te proberen. Gebruik en resterend tegoed worden door iedereen gedeeld en zijn via het tegoedendpoint op te vragen. Gebruik een gekochte sleutel voor productie.","APITestKeyTitle":"Gedeelde testsleutel","APITitle":"API Documentatie","APIToggleKeyVisibility":"API-sleutel tonen of verbergen","APIUnlimitedValueNote":"Bij tegoedvelden betekenen een limiet van 0 en een resterende waarde van -1 onbeperkt. Een gekochte sleutel met eenmalige betaling heeft normaal een positieve total_limit.","APIUsageChargeNotice":"Tegoed: elke geauthenticeerde aanvraag aan een beschermde API verbruikt direct 1 aanvraag. Adressen genereren, een postvak controleren, ook als het leeg is, berichten lezen, bijlagen downloaden, e-mails verwijderen of wissen en statistieken opvragen tellen allemaal mee. Elke herhaalde controle telt afzonderlijk. Het resterende tegoed controleren en aankoopgerelateerde verzoeken verbruiken geen tegoed.","APIUseCaseAttachmentsDesc":"Bekijk de inhoud van berichten en download bijlagen om de transactionele e-mails van je applicatie te testen.","APIUseCaseAttachmentsTitle":"E-mails en bijlagen controleren","APIUseCaseCIDesc":"Gebruik HTTP-aanvragen en JSON-antwoorden in je testscripts om de bezorging van e-mails te controleren bij releases en regressietests.","APIUseCaseCITitle":"CI/CD en regressietests","APIUseCaseSignupDesc":"Maak een tijdelijk adres om je eigen applicatie te testen. Lees verificatieberichten en haal links of codes uit je testinbox.","APIUseCaseSignupTitle":"Registratie- en verificatietests","APIUseCasesTitle":"Voeg e-mailcontroles toe aan je werkproces","APIYes":"Ja"};
+            const lang = document.documentElement.lang || 'en';
+            const plansState = document.getElementById('api-plans-state');
+            const plansGrid = document.getElementById('api-plans-grid');
+            const purchasePanel = document.getElementById('api-purchase-result');
+            const purchaseTitle = document.getElementById('api-purchase-title');
+            const purchaseDescription = document.getElementById('api-purchase-description');
+            const purchaseKeyWrap = document.getElementById('api-purchase-key-wrap');
+            const purchaseKey = document.getElementById('api-purchase-key');
+            const purchaseCopyButton = document.getElementById('api-purchase-copy-btn');
+            const docsCopyButton = document.getElementById('api-copy-docs-button');
+            const quotaForm = document.getElementById('api-quota-form');
+            const quotaInput = document.getElementById('api-quota-key');
+            const quotaSubmit = document.getElementById('api-quota-submit');
+            const quotaMessage = document.getElementById('api-quota-message');
+            const quotaResult = document.getElementById('api-quota-result');
+
+            const text = (key, fallback = '') => copy[key] || fallback;
+            const formatNumber = value => new Intl.NumberFormat(lang).format(value);
+            const formatPrice = (minorAmount, currency) => {
+                const code = String(currency).toUpperCase();
+                
+                const zeroDecimal = ['BIF', 'CLP', 'DJF', 'GNF', 'JPY', 'KMF', 'KRW', 'MGA', 'PYG', 'RWF', 'VND', 'VUV', 'XAF', 'XOF', 'XPF'];
+                const threeDecimal = ['BHD', 'JOD', 'KWD', 'OMR', 'TND'];
+                const digits = zeroDecimal.includes(code) ? 0 : (threeDecimal.includes(code) ? 3 : 2);
+                const amount = minorAmount / Math.pow(10, digits);
+                try {
+                    return new Intl.NumberFormat(lang, { style: 'currency', currency: code, currencyDisplay: 'code' }).format(amount);
+                } catch (_) {
+                    return `${code} ${amount.toFixed(digits)}`;
+                }
+            };
+
+            async function writeClipboard(value) {
+                if (navigator.clipboard && window.isSecureContext) {
+                    try {
+                        await navigator.clipboard.writeText(value);
+                        return;
+                    } catch (_) {
+                        
+                        
+                    }
+                }
+                const area = document.createElement('textarea');
+                area.value = value;
+                area.setAttribute('readonly', '');
+                area.setAttribute('aria-hidden', 'true');
+                area.style.position = 'fixed';
+                area.style.top = '0';
+                area.style.left = '0';
+                area.style.opacity = '0';
+                const previousFocus = document.activeElement;
+                document.body.appendChild(area);
+                try {
+                    area.select();
+                    if (!document.execCommand('copy')) throw new Error('Copy failed');
+                } finally {
+                    area.remove();
+                    previousFocus?.focus({ preventScroll: true });
+                }
+            }
+
+            const snippetCopyLabels = {
+                copy: "Kopiëren",
+                copied: "Gekopieerd",
+                failed: "Kopiëren mislukt"
+            };
+            document.querySelectorAll('.api-reference-card pre.code-block').forEach(pre => {
+                const shell = document.createElement('div');
+                shell.className = 'api-code-example';
+                const toolbar = document.createElement('div');
+                toolbar.className = 'api-code-toolbar';
+                const feedback = document.createElement('span');
+                feedback.className = 'api-copy-feedback';
+                feedback.setAttribute('role', 'status');
+                feedback.setAttribute('aria-live', 'polite');
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'ct-btn ct-btn-ghost api-utility-button api-code-copy-button';
+                const icon = docsCopyButton.querySelector('svg')?.cloneNode(true);
+                if (icon) button.appendChild(icon);
+                const label = document.createElement('span');
+                label.textContent = snippetCopyLabels.copy;
+                button.appendChild(label);
+                toolbar.append(feedback, button);
+                pre.before(shell);
+                shell.append(toolbar, pre);
+                button.addEventListener('click', async () => {
+                    const restoreFocus = document.activeElement === button;
+                    button.disabled = true;
+                    button.setAttribute('aria-busy', 'true');
+                    feedback.textContent = '';
+                    try {
+                        await writeClipboard(pre.textContent.trim());
+                        feedback.textContent = snippetCopyLabels.copied;
+                        feedback.dataset.state = 'success';
+                    } catch (_) {
+                        feedback.textContent = snippetCopyLabels.failed;
+                        feedback.dataset.state = 'error';
+                    } finally {
+                        button.disabled = false;
+                        button.setAttribute('aria-busy', 'false');
+                        if (restoreFocus && document.activeElement === document.body) button.focus({ preventScroll: true });
+                    }
+                });
+            });
+
+            function tableToMarkdown(table) {
+                const rows = Array.from(table.rows).map(row =>
+                    Array.from(row.cells).map(cell => cell.innerText.trim().replace(/\s+/g, ' ').replace(/\|/g, '\\|'))
+                );
+                if (!rows.length) return '';
+                const width = Math.max(...rows.map(row => row.length));
+                const normalize = row => Array.from({ length: width }, (_, index) => row[index] || '');
+                const output = [`| ${normalize(rows[0]).join(' | ')} |`, `| ${Array(width).fill('---').join(' | ')} |`];
+                rows.slice(1).forEach(row => output.push(`| ${normalize(row).join(' | ')} |`));
+                return output.join('\n');
+            }
+
+            function buildDocsMarkdown() {
+                const root = document.querySelector('.api-reference-card');
+                if (!root) return '';
+                const parts = [];
+                root.querySelectorAll('h2, h3, h4, h5, p, pre, table, .meta-pill, .api-endpoint-head').forEach(node => {
+                    if (node.closest('.api-doc-nav') || node.classList.contains('api-section-eyebrow')) return;
+                    const value = node.innerText.trim();
+                    if (!value) return;
+                    if (node.matches('h2')) parts.push(`# ${value}`);
+                    else if (node.matches('h3')) parts.push(`## ${value}`);
+                    else if (node.matches('h4')) parts.push(`### ${value}`);
+                    else if (node.matches('h5')) parts.push(`#### ${value}`);
+                    else if (node.matches('pre')) parts.push(`\`\`\`\n${node.textContent.trim()}\n\`\`\``);
+                    else if (node.matches('table')) parts.push(tableToMarkdown(node));
+                    else if (node.classList.contains('meta-pill')) {
+                        const label = node.querySelector('.pill-label')?.innerText.trim() || '';
+                        const code = node.querySelector('code')?.innerText.trim() || '';
+                        parts.push(`**${label}:** \`${code}\``);
+                    } else if (node.classList.contains('api-endpoint-head')) {
+                        parts.push(`**${value.replace(/\s+/g, ' ')}**`);
+                    } else {
+                        parts.push(value);
+                    }
+                });
+                return parts.join('\n\n').replace(/\n{3,}/g, '\n\n').trim();
+            }
+
+            function setPlansMessage(message, kind = '') {
+                plansState.textContent = message;
+                plansState.className = `api-inline-state ${kind}`.trim();
+            }
+
+            function createPlanCard(plan) {
+                const card = document.createElement('article');
+                card.className = `api-plan-card${plan.featured ? ' is-featured' : ''}`;
+                card.id = `api-plan-${plan.id}`;
+                const top = document.createElement('div');
+                top.className = 'api-plan-top';
+                const name = document.createElement('h3');
+                name.textContent = plan.name;
+                top.appendChild(name);
+                if (plan.featured) {
+                    const featured = document.createElement('span');
+                    featured.className = 'api-plan-featured';
+                    featured.textContent = text('APIPlanFeatured', 'Popular');
+                    top.appendChild(featured);
+                }
+                card.appendChild(top);
+                const price = document.createElement('div');
+                price.className = 'api-plan-price';
+                price.dir = 'ltr';
+                price.textContent = formatPrice(plan.unit_amount, plan.currency);
+                card.appendChild(price);
+                const quota = document.createElement('div');
+                quota.className = 'api-plan-quota';
+                const quotaValue = document.createElement('strong');
+                quotaValue.textContent = formatNumber(plan.quota);
+                const quotaLabel = document.createElement('span');
+                quotaLabel.textContent = text('APIPlanRequests', 'API requests');
+                quota.append(quotaValue, quotaLabel);
+                card.appendChild(quota);
+                const daily = document.createElement('p');
+                daily.className = 'api-plan-daily';
+                daily.textContent = plan.daily_limit > 0
+                    ? text('APIPlanDailyLimit', '%s requests per day').replace('%s', formatNumber(plan.daily_limit))
+                    : text('APIPlanDailyUnlimited', 'No daily cap');
+                card.appendChild(daily);
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = `ct-btn ${plan.featured ? 'ct-btn-primary' : 'ct-btn-outline'} api-plan-button`;
+                button.textContent = text('APIPlanBuy', 'Buy this key');
+                button.dataset.apiPlanId = plan.id;
+                card.appendChild(button);
+                return card;
+            }
+
+            plansGrid.addEventListener('click', event => {
+                const button = event.target.closest('button[data-api-plan-id]');
+                if (button && plansGrid.contains(button)) startCheckout(button.dataset.apiPlanId, button);
+            });
+
+            async function loadPlans() {
+                try {
+                    const response = await fetch('/api/billing/plans', { headers: { Accept: 'application/json' } });
+                    const payload = await response.json();
+                    const plans = payload && payload.success && payload.data ? payload.data.plans : [];
+                    if (!response.ok || !payload.success || !payload.data.enabled || !Array.isArray(plans) || plans.length === 0) {
+                        setPlansMessage(text('APIPlansUnavailable'), 'is-muted');
+                        return;
+                    }
+                    plansState.classList.add('is-hidden');
+                    plansGrid.replaceChildren(...plans.map(createPlanCard));
+                } catch (_) {
+                    setPlansMessage(text('APIPlansUnavailable'), 'is-error');
+                }
+            }
+
+            async function startCheckout(planID, button) {
+                const original = button.textContent;
+                button.disabled = true;
+                button.textContent = text('APICheckoutOpening', 'Opening secure checkout…');
+                try {
+                    const response = await fetch('/api/billing/checkout', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                        body: JSON.stringify({ plan_id: planID, lang })
+                    });
+                    const payload = await response.json();
+                    if (!response.ok || !payload.success || !payload.data.checkout_url) {
+                        throw new Error(text('APICheckoutFailed'));
+                    }
+                    window.location.assign(payload.data.checkout_url);
+                } catch (error) {
+                    setPlansMessage(text('APICheckoutFailed'), 'is-error');
+                    button.disabled = false;
+                    button.textContent = original;
+                }
+            }
+
+            function showPurchasePanel(state, data = {}) {
+                purchasePanel.classList.remove('is-hidden', 'is-success', 'is-error');
+                purchaseKeyWrap.classList.add('is-hidden');
+                if (state === 'fulfilled') {
+                    purchasePanel.classList.add('is-success');
+                    purchaseTitle.textContent = text('APIPurchaseSuccessTitle');
+                    purchaseDescription.textContent = text('APIPurchaseSuccessDesc');
+                    purchaseKey.textContent = data.api_key || '';
+                    purchaseKeyWrap.classList.remove('is-hidden');
+                } else if (state === 'failed' || state === 'expired') {
+                    purchasePanel.classList.add('is-error');
+                    purchaseTitle.textContent = text('APIPurchaseFailed');
+                    purchaseDescription.textContent = text('APIPurchaseFailed');
+                } else if (state === 'cancelled') {
+                    purchasePanel.classList.add('is-error');
+                    purchaseTitle.textContent = text('APICancelled');
+                    purchaseDescription.textContent = text('APICancelled');
+                } else {
+                    purchaseTitle.textContent = text('APIPurchasePendingTitle');
+                    purchaseDescription.textContent = text('APIPurchasePendingDesc');
+                }
+                purchasePanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+
+            async function checkPurchase(token, attempt = 0) {
+                showPurchasePanel('pending');
+                try {
+                    const response = await fetch('/api/billing/purchase-status', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                        body: JSON.stringify({ token })
+                    });
+                    const payload = await response.json();
+                    if (!response.ok || !payload.success) throw new Error(payload.error || 'Purchase lookup failed');
+                    const state = payload.data.status;
+                    showPurchasePanel(state, payload.data);
+                    if (state === 'pending' && attempt < 60) {
+                        window.setTimeout(() => checkPurchase(token, attempt + 1), 2000);
+                    }
+                } catch (_) {
+                    if (attempt < 10) {
+                        window.setTimeout(() => checkPurchase(token, attempt + 1), 2500);
+                    } else {
+                        showPurchasePanel('failed');
+                    }
+                }
+            }
+
+            purchaseCopyButton.addEventListener('click', async () => {
+                const value = purchaseKey.textContent;
+                if (!value) return;
+                try {
+                    await writeClipboard(value);
+                    purchaseCopyButton.textContent = text('APIPurchaseCopied');
+                } catch (_) {
+                    purchaseCopyButton.textContent = text('APICopyDocsFailed', 'Copy failed');
+                }
+            });
+
+            docsCopyButton.addEventListener('click', async () => {
+                const label = docsCopyButton.querySelector('span');
+                try {
+                    const documentation = buildDocsMarkdown();
+                    if (documentation.length < 1000 || !documentation.includes('https://cleantempmail.com/api')) {
+                        throw new Error('Documentation export is incomplete');
+                    }
+                    await writeClipboard(documentation);
+                    label.textContent = text('APICopyDocsCopied', 'Documentation copied');
+                } catch (_) {
+                    label.textContent = text('APICopyDocsFailed', 'Copy failed');
+                }
+            });
+
+            document.getElementById('api-quota-reveal').addEventListener('click', event => {
+                const reveal = quotaInput.type === 'password';
+                quotaInput.type = reveal ? 'text' : 'password';
+                event.currentTarget.setAttribute('aria-pressed', reveal ? 'true' : 'false');
+            });
+
+            function quotaValue(value) {
+                return value < 0 ? text('APIQuotaUnlimited', 'Unlimited') : formatNumber(value);
+            }
+
+            quotaForm.addEventListener('submit', async event => {
+                event.preventDefault();
+                const apiKey = quotaInput.value.trim();
+                if (!apiKey) return quotaInput.focus();
+                quotaSubmit.disabled = true;
+                quotaSubmit.textContent = text('APIQuotaChecking', 'Checking…');
+                quotaMessage.classList.add('is-hidden');
+                quotaResult.classList.add('is-hidden');
+                try {
+                    const response = await fetch('/api/api-key/usage', {
+                        method: 'POST',
+                        headers: { 'X-API-Key': apiKey, Accept: 'application/json' }
+                    });
+                    const payload = await response.json();
+                    if (!response.ok || !payload.success) throw new Error(text('APIQuotaInvalid'));
+                    const data = payload.data;
+                    document.getElementById('api-quota-masked-key').textContent = data.masked_key;
+                    const status = document.getElementById('api-quota-status');
+                    status.dataset.status = data.status;
+                    status.textContent = data.status === 'active'
+                        ? text('APIQuotaStatusActive')
+                        : data.status === 'exhausted'
+                            ? text('APIQuotaStatusExhausted')
+                            : text('APIQuotaStatusInactive');
+                    document.getElementById('api-quota-remaining').textContent = quotaValue(data.remaining_total);
+                    document.getElementById('api-quota-used').textContent = formatNumber(data.total_used);
+                    const dailyLimit = data.daily_limit === 0
+                        ? text('APIQuotaUnlimited', 'Unlimited')
+                        : formatNumber(data.daily_limit);
+                    document.getElementById('api-quota-today').textContent = `${formatNumber(data.used_today)} / ${dailyLimit}`;
+                    quotaResult.classList.remove('is-hidden');
+                } catch (error) {
+                    quotaMessage.textContent = text('APIQuotaInvalid');
+                    quotaMessage.className = 'api-inline-state is-error';
+                } finally {
+                    quotaSubmit.disabled = false;
+                    quotaSubmit.textContent = text('APIQuotaCheck');
+                }
+            });
+
+            const fragment = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+            const recoveryToken = fragment.get('purchase');
+            if (recoveryToken) {
+                document.querySelector('meta[name="robots"]')?.setAttribute('content', 'noindex, nofollow');
+                checkPurchase(recoveryToken);
+            }
+            else if (window.location.hash === '#purchase-cancelled') showPurchasePanel('cancelled');
+            if (!plansGrid.querySelector('[data-api-plan-id]')) loadPlans();
+        })();
+    </script>
+</body>
+
+</html>

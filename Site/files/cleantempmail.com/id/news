@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+
+<head>
+    
+<meta charset="UTF-8">
+<script>
+(function(){var t='corporate';try{var saved=localStorage.getItem('cleantempmail_theme');if(saved==='dark'||saved==='business')t='business'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Berita Terbaru | CleanTempMail</title>
+<meta name="description" content="Pembaruan, fitur, dan pengumuman dari CleanTempMail.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Tim CleanTempMail">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanTempMail">
+<meta property="og:locale" content="id">
+<meta property="og:url" content="https://cleantempmail.com/id/news">
+<meta property="og:title" content="Berita Terbaru | CleanTempMail">
+<meta property="og:description" content="Pembaruan, fitur, dan pengumuman dari CleanTempMail.">
+<meta property="og:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta property="og:image:alt" content="CleanTempMail temporary email service">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://cleantempmail.com/id/news">
+<meta name="twitter:title" content="Berita Terbaru | CleanTempMail">
+<meta name="twitter:description" content="Pembaruan, fitur, dan pengumuman dari CleanTempMail.">
+<meta name="twitter:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta name="twitter:image:alt" content="CleanTempMail temporary email service">
+
+<link rel="canonical" href="https://cleantempmail.com/id/news">
+
+<link rel="stylesheet" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/css/ui.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/apple-touch-icon.png">
+
+
+
+<link rel="alternate" hreflang="de" href="https://cleantempmail.com/de/news" />
+
+<link rel="alternate" hreflang="en" href="https://cleantempmail.com/news" />
+
+<link rel="alternate" hreflang="es" href="https://cleantempmail.com/es/news" />
+
+<link rel="alternate" hreflang="fr" href="https://cleantempmail.com/fr/news" />
+
+<link rel="alternate" hreflang="id" href="https://cleantempmail.com/id/news" />
+
+<link rel="alternate" hreflang="nl" href="https://cleantempmail.com/nl/news" />
+
+<link rel="alternate" hreflang="pt" href="https://cleantempmail.com/pt/news" />
+
+<link rel="alternate" hreflang="ru" href="https://cleantempmail.com/ru/news" />
+
+<link rel="alternate" hreflang="x-default" href="https://cleantempmail.com/news" />
+
+
+
+</head>
+
+<body class="ct-page-shell ct-content-page page-news">
+    
+
+<nav class="navbar ct-navbar">
+    <div class="ct-navbar-start">
+        <a href="/id/" class="logo gap-2 text-base-content">
+            <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="32" height="32" alt="CleanTempMail Logo" class="size-8">
+            <span>CleanTempMail</span>
+        </a>
+    </div>
+    <div class="ct-navbar-center nav-links">
+        <a href="/id/statistics" class="ct-btn ct-btn-ghost ct-btn-sm">Statistik</a>
+        <a href="/id/api" class="ct-btn ct-btn-ghost ct-btn-sm">API</a>
+        <a href="/id/domains" class="ct-btn ct-btn-ghost ct-btn-sm">Domain</a>
+        <a href="/id/news" class="ct-btn ct-btn-ghost ct-btn-sm">Berita</a>
+        <a href="/id/blog" class="ct-btn ct-btn-ghost ct-btn-sm">Blog (artikel)</a>
+        <a href="/id/apps" class="app-center-link ct-btn ct-btn-ghost ct-btn-sm">Pusat aplikasi</a>
+    </div>
+    <div class="ct-navbar-end nav-actions">
+        <div class="lang-dropdown">
+            <button type="button" class="lang-dropbtn ct-btn ct-btn-outline ct-btn-sm" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+                <span id="langIcon">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.546-3.131 1.567-4.374M12 21L12 3" />
+                    </svg>
+                </span>
+                <span id="langText">EN</span>
+                <span class="arrow">▼</span>
+            </button>
+            <div class="lang-dropdown-content" id="langMenu" role="menu"></div>
+        </div>
+        <button class="theme-toggle ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="toggleTheme()" title="Beralih tampilan terang atau gelap" aria-label="Beralih tampilan terang atau gelap">
+            <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mobile-menu-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Buka menu" aria-expanded="false">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        </button>
+    </div>
+</nav>
+
+
+<div class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
+
+
+<div class="mobile-menu">
+    <div class="mobile-menu-header">
+        <div class="mobile-menu-title">Menu</div>
+        <button class="mobile-menu-close ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Tutup menu">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+    </div>
+    <div class="mobile-nav-links">
+        <a href="/id/">Beranda</a>
+        <a href="/id/statistics">Statistik</a>
+        <a href="/id/api">API</a>
+        <a href="/id/domains">Domain</a>
+        <a href="/id/help">Bantuan</a>
+        <a href="/id/news">Berita</a>
+        <a href="/id/blog">Blog (artikel)</a>
+        <a href="/id/apps">Pusat aplikasi</a>
+        <div class="mobile-lang-menu">
+            <div class="mobile-lang-title">Bahasa</div>
+            <div class="mobile-lang-grid" id="mobileLangMenu"></div>
+        </div>
+    </div>
+</div>
+
+
+    <main class="content-list-page ct-page-width">
+        <header class="editorial-header">
+            <div class="ct-kicker ct-badge ct-badge-primary ct-badge-outline">CleanTempMail</div>
+            <h1 class="ct-display-title">Berita Terbaru</h1>
+            <p class="ct-lead">Pembaruan, fitur, dan pengumuman dari CleanTempMail.</p>
+        </header>
+
+        
+        <section class="content-card-grid ct-article-index news-card-grid" aria-label="Berita Terbaru">
+            
+            <article class="content-list-card">
+                <div class="content-card-meta">
+                    <time datetime="2026-05-18">2026-05-18</time>
+                </div>
+                <div class="content-list-copy">
+                    <h2><a href="/id/news/cleantempmail-has-been-approved-for-google-adsense">CleanTempMail Telah Disetujui untuk Google AdSense</a></h2>
+                    <p>CleanTempMail telah disetujui untuk Google AdSense. Berikut adalah alasan kami membuat keputusan ini dan apa artinya bagi pengguna.</p>
+                    <a href="/id/news/cleantempmail-has-been-approved-for-google-adsense" class="content-read-link">
+                        <span>Baca selengkapnya →</span>
+                    </a>
+                </div>
+            </article>
+            
+            <article class="content-list-card">
+                <div class="content-card-meta">
+                    <time datetime="2025-12-26">2025-12-26</time>
+                </div>
+                <div class="content-list-copy">
+                    <h2><a href="/id/news/introducing-privacy-toolkit-random-name-generator-expanded-faq">Toolkit Privasi: Nama Acak, Pembuatan Kata Sandi, dan Bantuan</a></h2>
+                    <p>Gunakan alat beranda untuk data contoh dan tugas email sementara, dengan batas yang jelas pada privasi identitas dan pemulihan akun.</p>
+                    <a href="/id/news/introducing-privacy-toolkit-random-name-generator-expanded-faq" class="content-read-link">
+                        <span>Baca selengkapnya →</span>
+                    </a>
+                </div>
+            </article>
+            
+            <article class="content-list-card">
+                <div class="content-card-meta">
+                    <time datetime="2025-12-25">2025-12-25</time>
+                </div>
+                <div class="content-list-copy">
+                    <h2><a href="/id/news/as-privacy-tools-bloat-in-2026-cleantempmail-bets-on-minimalism-and-speed">Prioritas Desain CleanTempMail: Kotak Masuk yang Jelas dan Lebih Sedikit Langkah Manual</a></h2>
+                    <p>Catatan produk tentang kegunaan kotak masuk, pembaruan otomatis, dan batasan klaim kinerja.</p>
+                    <a href="/id/news/as-privacy-tools-bloat-in-2026-cleantempmail-bets-on-minimalism-and-speed" class="content-read-link">
+                        <span>Baca selengkapnya →</span>
+                    </a>
+                </div>
+            </article>
+            
+            <article class="content-list-card">
+                <div class="content-card-meta">
+                    <time datetime="2025-12-05">2025-12-05</time>
+                </div>
+                <div class="content-list-copy">
+                    <h2><a href="/id/news/efficiency-unlocked-cleantempmail-releases-official-chrome-extension-for-instant-privacy">Ekstensi Chrome CleanTempMail: Email Sementara dari Toolbar</a></h2>
+                    <p>Akses alamat sementara dan alur kerja kotak masuk Anda dari peramban, sambil meninjau izin serta kebutuhan pemulihan akun.</p>
+                    <a href="/id/news/efficiency-unlocked-cleantempmail-releases-official-chrome-extension-for-instant-privacy" class="content-read-link">
+                        <span>Baca selengkapnya →</span>
+                    </a>
+                </div>
+            </article>
+            
+            <article class="content-list-card">
+                <div class="content-card-meta">
+                    <time datetime="2025-11-27">2025-11-27</time>
+                </div>
+                <div class="content-list-copy">
+                    <h2><a href="/id/news/major-expansion-cleantempmailcom-adds-300-new-domains-to-its-anti-blacklist-arsenal">Pilihan Domain yang Diperluas di CleanTempMail</a></h2>
+                    <p>Apa yang ditawarkan oleh pilihan domain lebih banyak, dan mengapa mereka tidak menjamin penerimaan, anonimitas, atau akses permanen.</p>
+                    <a href="/id/news/major-expansion-cleantempmailcom-adds-300-new-domains-to-its-anti-blacklist-arsenal" class="content-read-link">
+                        <span>Baca selengkapnya →</span>
+                    </a>
+                </div>
+            </article>
+            
+            <article class="content-list-card">
+                <div class="content-card-meta">
+                    <time datetime="2025-11-21">2025-11-21</time>
+                </div>
+                <div class="content-list-copy">
+                    <h2><a href="/id/news/the-cost-of-trust-why-every-user-needs-a-clean-disposable-email-service-to-fight-pii-theft">Mengurangi Paparan Email Tanpa Membesar-besarkan Perlindungan Privasi</a></h2>
+                    <p>Alamat sementara dapat membatasi pengungkapan kotak surat utama Anda, tetapi bukan pertahanan lengkap terhadap pencurian identitas.</p>
+                    <a href="/id/news/the-cost-of-trust-why-every-user-needs-a-clean-disposable-email-service-to-fight-pii-theft" class="content-read-link">
+                        <span>Baca selengkapnya →</span>
+                    </a>
+                </div>
+            </article>
+            
+        </section>
+        
+    </main>
+
+    
+<footer class="footer">
+    <div class="footer-shell">
+        <div class="footer-main">
+            <a href="/id/" class="footer-brand" aria-label="CleanTempMail · Beranda">
+                <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="26" height="26" alt="" aria-hidden="true">
+                <span>CleanTempMail</span>
+            </a>
+
+            <nav class="footer-links" aria-label="Navigasi kaki halaman">
+                <a href="/id/api" class="footer-link">Harga API</a>
+                <a href="/id/help" class="footer-link">Bantuan</a>
+                <a href="/id/about" class="footer-link">Tentang</a>
+                <a href="/id/contact" class="footer-link">Kontak</a>
+                <a href="/id/terms" class="footer-link">Ketentuan</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/cleantempmail" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="GitHub" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://apps.apple.com/app/cleantempmail/id6804115132" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Aplikasi iOS · App Store" aria-label="Aplikasi iOS · App Store">
+                    <svg class="platform-app-store-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6.4 17.5 13.2 5.7M10.8 5.7l6.8 11.8M5.4 14.5h13.2" />
+                    </svg>
+                </a>
+                <a href="https://chrome.google.com/webstore/detail/ckdnbgkaiffdkkgfplbbicegcbakimdg" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Ekstensi Chrome" aria-label="Ekstensi Chrome">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-3.952 6.848a12.014 12.014 0 0 0 9.752-5.666A11.986 11.986 0 0 0 24 12c0-.262-.015-.522-.035-.78H15.18a5.398 5.398 0 0 1 .093 1.416zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">&copy; 2026 CleanTempMail. Hak cipta dilindungi.</div>
+            <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc"
+                data-businessunit-id="6938b689fde29e408a4d6345" data-style-height="52px" data-style-width="160px"
+                data-token="4fb4556a-9479-4897-a786-e44fb06d1dbc">
+                <a href="https://www.trustpilot.com/review/cleantempmail.com" target="_blank" rel="noopener">Trustpilot</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+<script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/main.js"></script>
+
+</body>
+
+</html>

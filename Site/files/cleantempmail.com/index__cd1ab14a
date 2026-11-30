@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    
+<meta charset="UTF-8">
+<script>
+(function(){var t='corporate';try{var saved=localStorage.getItem('cleantempmail_theme');if(saved==='dark'||saved==='business')t='business'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Clean Temp Mail - Free Temporary Email | CleanTempMail</title>
+<meta name="description" content="Create a free temporary email instantly with hundreds of active domains. No sign-up required—keep your real inbox clean, reduce spam, and switch addresses anytime.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="CleanTempMail Team">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanTempMail">
+<meta property="og:locale" content="en">
+<meta property="og:url" content="https://cleantempmail.com/">
+<meta property="og:title" content="Clean Temp Mail - Free Temporary Email | CleanTempMail">
+<meta property="og:description" content="Create a free temporary email instantly with hundreds of active domains. No sign-up required—keep your real inbox clean, reduce spam, and switch addresses anytime.">
+<meta property="og:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta property="og:image:alt" content="CleanTempMail temporary email service">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://cleantempmail.com/">
+<meta name="twitter:title" content="Clean Temp Mail - Free Temporary Email | CleanTempMail">
+<meta name="twitter:description" content="Create a free temporary email instantly with hundreds of active domains. No sign-up required—keep your real inbox clean, reduce spam, and switch addresses anytime.">
+<meta name="twitter:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta name="twitter:image:alt" content="CleanTempMail temporary email service">
+
+<link rel="canonical" href="https://cleantempmail.com/">
+
+<link rel="stylesheet" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/css/ui.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/apple-touch-icon.png">
+
+
+
+<link rel="alternate" hreflang="de" href="https://cleantempmail.com/de/" />
+
+<link rel="alternate" hreflang="en" href="https://cleantempmail.com/" />
+
+<link rel="alternate" hreflang="es" href="https://cleantempmail.com/es/" />
+
+<link rel="alternate" hreflang="fr" href="https://cleantempmail.com/fr/" />
+
+<link rel="alternate" hreflang="id" href="https://cleantempmail.com/id/" />
+
+<link rel="alternate" hreflang="nl" href="https://cleantempmail.com/nl/" />
+
+<link rel="alternate" hreflang="pt" href="https://cleantempmail.com/pt/" />
+
+<link rel="alternate" hreflang="ru" href="https://cleantempmail.com/ru/" />
+
+<link rel="alternate" hreflang="x-default" href="https://cleantempmail.com/" />
+
+
+
+
+    
+    <link rel="preconnect" href="https://cleantempmail.com">
+
+    
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="CleanTempMail">
+    <link rel="manifest" href="/manifest.json">
+    
+    
+
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://cleantempmail.com/#organization",
+          "name": "CleanTempMail",
+          "url": "https://cleantempmail.com",
+          "logo": {"@type": "ImageObject", "url": "https://cleantempmail.com/static/img/logo.png"}
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://cleantempmail.com/#website",
+          "name": "CleanTempMail",
+          "url": "https://cleantempmail.com",
+          "inLanguage": "en",
+          "publisher": {"@id": "https://cleantempmail.com/#organization"}
+        },
+        {
+          "@type": "WebApplication",
+          "name": "CleanTempMail",
+          "url": "https://cleantempmail.com/",
+          "description": "Create a free temporary email instantly with hundreds of active domains. No sign-up required—keep your real inbox clean, reduce spam, and switch addresses anytime.",
+          "applicationCategory": "CommunicationApplication",
+          "operatingSystem": "Any",
+          "isAccessibleForFree": true,
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+          "featureList": ["Temporary Email", "Anonymous Inbox", "Custom Domain Support", "API Access"]
+        }
+      ]
+    }
+    </script>
+    <script>
+        window.__AUTO_REFRESH_INTERVAL =  30 ;
+        window.__API_BASE_URL = "https:\/\/cleantempmail.com";
+        window.I18N = {
+            BrowserVerification: "Verify your browser to open the inbox.",
+            UnsupportedDomain: "Domain \u0027%s\u0027 is not supported",
+            Title: "Clean Temp Mail - Free Temporary Email | CleanTempMail",
+            Generating: "Generating...",
+            LinkCopied: "Link Copied",
+            Copied: "Copied",
+            CopyFailed: "Failed to copy to clipboard",
+            Refreshing: "Refreshing...",
+            NextRefresh: "Next refresh",
+            ConfirmDelete: "Are you sure you want to delete this email?",
+            ConfirmClear: "Are you sure you want to clear inbox for %s?",
+            NeedEmail: "Please generate an email address first",
+            EnterDomain: "Please enter the domain you want to add",
+            CheckingMX: "Checking MX records...",
+            DomainVerified: "Domain verified, creating email...",
+            DomainAdded: "Domain %s added successfully, redirected to your mailbox.",
+            SubmitFailed: "Submission failed, please try again later",
+            NoEmailReturned: "Server did not return an email address",
+            OpFailed: "Operation failed",
+            InboxEmpty: "Your inbox is empty",
+            WaitingEmail: "Waiting for incoming emails...",
+            NewEmailTitle: "New Email",
+            From: "From",
+            Subject: "Subject",
+            NoSubject: "No subject",
+            To: "To",
+            Delete: "Delete",
+            EmailContent: "Email content",
+            EmailPrivacyTitle: "Tracking protection",
+            EmailPrivacySession: "This browser session",
+            EmailPrivacyWarning: "Turning this off allows emails in this browser session to load remote images and media. Senders may see your IP address and when you read their emails.",
+            EmailPrivacyDisable: "Turn off and load",
+            EmailPrivacyImagesNotice: "Tracking protection is on, so external images are not loaded. To view them, turn off the Tracking protection switch above.",
+            AdminBtnCancel: "Cancel",
+            GenerateFailed: "Unable to create an email address. Please try again.",
+            EmailContentFailed: "Unable to load this email. Please try again.",
+            NotificationEnabled: "Desktop notifications enabled",
+            NotificationDisabled: "Desktop notifications disabled",
+            NotificationTestTitle: "Notifications Enabled",
+            NotificationTestBody: "You will be notified when new emails arrive",
+            NotificationNotSupported: "Desktop notifications are not supported in this browser",
+            NotificationDenied: "Notifications are blocked. Please enable them in your browser settings.",
+            NotificationEnableTitle: "Enable desktop notifications",
+            ConnectionConnected: "Connected — live inbox updates are active",
+            ConnectionReconnecting: "Connection interrupted — reconnecting…",
+            NotificationDisableTitle: "Disable desktop notifications",
+            PwdCopied: "Password copied!",
+            HistoryEmpty: "No history yet",
+            DomainPickerTitle: "Choose domain",
+            DomainPickerSubtitle: "Choosing a domain changes this inbox only. Turn on Keep suffix to reuse it when generating.",
+            DomainPickerSearch: "Search 1000\u002b domains",
+            DomainPickerPopular: "Popular",
+            DomainPickerRecent: "Recent",
+            DomainPickerFavorites: "Favorites",
+            DomainPickerAll: "All",
+            DomainPickerBrowse: "Browse full domain list",
+            DomainPickerRandom: "Random domain",
+            DomainPickerLocked: "Fixed domain",
+            DomainPickerAvailable: "Available",
+            DomainPickerLoading: "Loading domains...",
+            DomainPickerLoadFailed: "Failed to load domains",
+            DomainPickerRetry: "Retry",
+            DomainPickerNoMatch: "No matching domains",
+            DomainPickerNoSection: "No domains in this section",
+            DomainPickerNoFound: "No domains found",
+            DomainPickerRemoveFavorite: "Remove favorite",
+            DomainPickerAddFavorite: "Add favorite",
+            DomainPickerUnlocked: "Domain unlocked. Random addresses can use any active domain.",
+            DomainPickerShowing: "%d domains, showing first %d",
+            DomainPickerCountOne: "1 domain",
+            DomainPickerCountMany: "%d domains",
+            Attachments: "Attachments",
+            AttachmentDownload: "Download attachment"
+        };
+    </script>
+    <script>
+        (function () {
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const path = window.location.pathname;
+
+                
+                
+                if (params.get('error') === 'unsupported_domain') {
+                    const badDomain = (params.get('domain') || '').trim().toLowerCase();
+                    const stored = localStorage.getItem('cleantempmail_address');
+                    if (stored && stored.split('@')[1]?.toLowerCase() === badDomain) localStorage.removeItem('cleantempmail_address');
+                    if ((localStorage.getItem('cleantempmail_locked_domain') || '').toLowerCase() === badDomain) localStorage.removeItem('cleantempmail_locked_domain');
+                    if ((localStorage.getItem('cleantempmail_fixed_domain_v2') || '').toLowerCase() === badDomain) localStorage.removeItem('cleantempmail_fixed_domain_v2');
+                    return;
+                }
+
+                
+                const isRootPath = path === '/' || path === '' || /^\/[a-z]{2}(-[a-zA-Z]{2})?\/?$/.test(path);
+
+                if (isRootPath && !window.location.hash && !params.get('domain')) {
+                    const savedEmail = localStorage.getItem('cleantempmail_address');
+                    const isValidSavedEmail = (email) => {
+                        if (!email || typeof email !== 'string' || email.length > 120) return false;
+                        
+                        const parts = email.split('@');
+                        return parts.length === 2 && parts[0].length > 0 && parts[1].length > 0 && !email.includes('/') && !email.includes(' ');
+                    };
+                    if (isValidSavedEmail(savedEmail)) {
+                        
+                        const basePath = path.endsWith('/') ? path.slice(0, -1) : path;
+                        window.location.replace(basePath + '/' + savedEmail);
+                    } else if (savedEmail) {
+                        localStorage.removeItem('cleantempmail_address');
+                    }
+                }
+            } catch (e) {
+                
+            }
+        })();
+    </script>
+</head>
+
+<body class="ct-page-shell">
+    
+    
+
+<nav class="navbar ct-navbar">
+    <div class="ct-navbar-start">
+        <a href="/" class="logo gap-2 text-base-content">
+            <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="32" height="32" alt="CleanTempMail Logo" class="size-8">
+            <span>CleanTempMail</span>
+        </a>
+    </div>
+    <div class="ct-navbar-center nav-links">
+        <a href="/statistics" class="ct-btn ct-btn-ghost ct-btn-sm">Statistics</a>
+        <a href="/api" class="ct-btn ct-btn-ghost ct-btn-sm">API</a>
+        <a href="/domains" class="ct-btn ct-btn-ghost ct-btn-sm">Domains</a>
+        <a href="/news" class="ct-btn ct-btn-ghost ct-btn-sm">News</a>
+        <a href="/blog" class="ct-btn ct-btn-ghost ct-btn-sm">Blog</a>
+        <a href="/apps" class="app-center-link ct-btn ct-btn-ghost ct-btn-sm">App Center</a>
+    </div>
+    <div class="ct-navbar-end nav-actions">
+        <div class="lang-dropdown">
+            <button type="button" class="lang-dropbtn ct-btn ct-btn-outline ct-btn-sm" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+                <span id="langIcon">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.546-3.131 1.567-4.374M12 21L12 3" />
+                    </svg>
+                </span>
+                <span id="langText">EN</span>
+                <span class="arrow">▼</span>
+            </button>
+            <div class="lang-dropdown-content" id="langMenu" role="menu"></div>
+        </div>
+        <button class="theme-toggle ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="toggleTheme()" title="Switch light or dark appearance" aria-label="Switch light or dark appearance">
+            <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mobile-menu-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Open menu" aria-expanded="false">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        </button>
+    </div>
+</nav>
+
+
+<div class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
+
+
+<div class="mobile-menu">
+    <div class="mobile-menu-header">
+        <div class="mobile-menu-title">Menu</div>
+        <button class="mobile-menu-close ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Close menu">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+    </div>
+    <div class="mobile-nav-links">
+        <a href="/">Home</a>
+        <a href="/statistics">Statistics</a>
+        <a href="/api">API</a>
+        <a href="/domains">Domains</a>
+        <a href="/help">Help</a>
+        <a href="/news">News</a>
+        <a href="/blog">Blog</a>
+        <a href="/apps">App Center</a>
+        <div class="mobile-lang-menu">
+            <div class="mobile-lang-title">Language</div>
+            <div class="mobile-lang-grid" id="mobileLangMenu"></div>
+        </div>
+    </div>
+</div>
+
+
+    
+    <main class="container ct-page-width home-shell" id="main-content">
+        <div class="home-start">
+        
+        <header class="home-hero">
+            <div class="ct-kicker ct-badge ct-badge-primary ct-badge-outline">CleanTempMail</div>
+            <h1 class="ct-display-title">Free temporary email, across every domain.</h1>
+            <p class="ct-lead">Spin up a disposable inbox instantly with 1247 domains to choose from. No sign-up, keep your inbox clean and spam-free.</p>
+            <div class="home-hero-links">
+                <a href="/help" class="home-help-link">Help <span aria-hidden="true">↗</span></a>
+            </div>
+        </header>
+
+        <section class="mail-workspace" aria-label="Inbox">
+        
+        
+
+        <div class="control-panel">
+            <div class="email-card">
+                <div class="mailbox-heading">
+                    <div class="email-label">CURRENT ADDRESS</div>
+                    <details class="history-card" id="mailboxHistory">
+                        <summary class="history-title">
+                            <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            <span>Recent addresses</span>
+                            <svg class="history-chevron icon-svg" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m8 10 4 4 4-4"/></svg>
+                        </summary>
+                        <div class="history-popover">
+                            <div class="history-header">
+                                <span>Recent addresses</span>
+                                <button type="button" class="history-clear ct-btn ct-btn-ghost ct-btn-xs" onclick="clearEmailHistory()">Clear history</button>
+                            </div>
+                            <div id="emailHistory" class="history-list">
+                                <div class="history-empty">No history yet</div>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+                <div class="mailbox-address-row">
+                    <button type="button" class="email-address" id="emailDisplay" aria-live="polite" dir="ltr" onclick="copyEmail()" title="Copy">Generating...</button>
+                    <button type="button" class="email-copy-primary ct-btn ct-btn-primary ct-btn-sm" onclick="event.stopPropagation(); copyEmail()" title="Copy">
+                        <svg class="icon-svg icon-svg-sm" viewBox="0 0 24 24" stroke-width="1.75" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 8.25H6.75A2.25 2.25 0 0 0 4.5 10.5v8.25A2.25 2.25 0 0 0 6.75 21h8.25a2.25 2.25 0 0 0 2.25-2.25V16.5M9 8.25V5.25A2.25 2.25 0 0 1 11.25 3h6A2.25 2.25 0 0 1 19.5 5.25v6a2.25 2.25 0 0 1-2.25 2.25h-3" />
+                        </svg>
+                        <span class="email-copy-label">Copy</span>
+                    </button>
+                </div>
+                <div class="mailbox-domain-selection">
+                  <span class="mailbox-field-label" id="mailboxDomainLabel">Domains</span>
+                    <div class="email-domain-tools">
+                        <button type="button" class="email-domain-btn ct-btn ct-btn-sm" id="domainPickerButton" aria-haspopup="dialog" aria-expanded="false" aria-controls="domainPickerDropdown" aria-labelledby="mailboxDomainLabel currentDomainLabel" onclick="openDomainPicker(event)">
+                            <span id="currentDomainLabel" dir="auto">Random domain</span>
+                            <span class="domain-lock-badge" id="domainLockBadge" hidden aria-hidden="true"><svg class="icon-svg icon-svg-sm" viewBox="0 0 24 24" stroke-width="1.6"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+                            <svg class="domain-trigger-chevron icon-svg" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m8 10 4 4 4-4"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="mailbox-mode-summary" id="mailboxModeSummary" hidden>
+                    <button type="button" id="fixedSuffixSummary" class="mailbox-mode-chip" hidden onclick="openMailboxOptions()">Keep suffix</button>
+                    <button type="button" id="subdomainSummary" class="mailbox-mode-chip" hidden onclick="openMailboxOptions()">Use subdomains</button>
+                </div>
+                <div class="email-card-actions">
+                    <div class="action-bar">
+
+                        <button type="button" class="action-btn mailbox-random-action ct-btn" onclick="generateNewEmail()" title="Random">
+                            <span class="icon">
+                                <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                                </svg>
+                            </span>
+                            <span class="label">Random</span>
+                        </button>
+                        <button type="button" class="action-btn mailbox-custom-action ct-btn" onclick="toggleCustomPrefix()" aria-controls="customPrefixContainer" aria-expanded="false" title="Custom">
+                            <span class="icon">
+                                <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125" />
+                                </svg>
+                            </span>
+                            <span class="label">Custom</span>
+                        </button>
+                        <button type="button" class="action-btn ct-btn ct-btn-ghost" onclick="copyLink()" title="Link">
+                            <span class="icon">
+                                <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+                                </svg>
+                            </span>
+                            <span class="label">Link</span>
+                        </button>
+                    </div>
+                </div>
+
+            
+            <div class="custom-prefix-container" id="customPrefixContainer">
+                <div class="mailbox-custom-grid">
+                <div>
+                <label class="mailbox-field-label" for="customPrefix">Enter mailbox prefix</label>
+                <div class="prefix-input-group">
+                    <input type="text" class="prefix-input ct-input" id="customPrefix" aria-label="Enter mailbox prefix" placeholder="Enter mailbox prefix" maxlength="20"
+                        autocomplete="off">
+                    <button class="prefix-submit-btn ct-btn ct-btn-primary" onclick="generateNewEmail()" aria-label="Use this prefix">
+                        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m-6-6 6 6-6 6"/></svg>
+                    </button>
+                </div>
+                </div>
+                </div>
+                <label class="domain-fixed-toggle" title="Choosing a domain changes this inbox only. Turn on Keep suffix to reuse it when generating."><input id="domainFixedToggle" type="checkbox" role="switch" onchange="toggleDomainLock(this.checked)"><span>Keep suffix</span><small>Choosing a domain changes this inbox only. Turn on Keep suffix to reuse it when generating.</small></label>
+            <div id="subdomainControls" class="subdomain-controls" hidden>
+                <label class="subdomain-toggle"><input id="useSubdomain" type="checkbox" role="switch" onchange="applySubdomain(this.checked)"><span>Use subdomains</span><small id="subdomainRoot" dir="ltr"></small></label>
+                <div id="subdomainFields" hidden>
+                    <label for="subdomainPrefix">Subdomain prefix</label>
+                    <div class="subdomain-inputs">
+                        <input id="subdomainPrefix" class="ct-input" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="63" placeholder="mail" oninput="updateSubdomainApplyButton()" onkeydown="if(event.key==='Enter'){event.preventDefault();applyEditedSubdomain()}">
+                        <select id="subdomainChoices" class="ct-input" aria-label="Subdomain prefix" onchange="updateSubdomainApplyButton()" hidden></select>
+                        <button id="subdomainApply" type="button" class="ct-btn ct-btn-primary ct-btn-sm" onclick="applyEditedSubdomain()" hidden>Use this prefix</button>
+                        <button type="button" class="ct-btn ct-btn-sm" onclick="applySubdomain(true,true)">Random subdomain prefix</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+                <div class="copy-toast" id="copyFeedback" role="status" aria-live="polite">Copied</div>
+            </div>
+
+        </div>
+
+        
+        <div class="inbox-container">
+            <div class="inbox-header">
+                <div class="inbox-title">
+                    <span>
+                        <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M2.25 13.5h3.86a2.25 2.25 0 012.012 1.244l.256.512a2.25 2.25 0 002.013 1.244h3.218a2.25 2.25 0 002.013-1.244l.256-.512a2.25 2.25 0 012.013-1.244h3.859m-19.5.338V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18v-4.162c0-.224-.034-.447-.1-.661L19.24 5.338a2.25 2.25 0 00-2.15-1.588H6.911a2.25 2.25 0 00-2.15 1.588L2.35 13.177a2.25 2.25 0 00-.1.661z" />
+                        </svg>
+                    </span> Inbox
+                    <span class="connection-status" id="connectionStatus" title="Connection interrupted — reconnecting…"></span>
+                </div>
+                <div class="inbox-controls">
+                    <div class="inbox-actions">
+                        <button type="button" class="inbox-action-btn notification-btn ct-btn ct-btn-ghost ct-btn-sm" id="notificationToggle"
+                            onclick="toggleNotifications()" title="Enable desktop notifications">
+                            <span class="notification-icon">
+                                
+                                <svg class="icon-svg notification-enabled" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
+                                </svg>
+                                
+                                <svg class="icon-svg notification-disabled is-hidden" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M9.143 17.082a24.248 24.248 0 003.844.148m-3.844-.148a23.856 23.856 0 01-5.455-1.31 8.964 8.964 0 002.3-5.542m3.155 6.852a3 3 0 005.667 1.97m1.965-2.277L21 21m-4.225-4.225a23.81 23.81 0 003.536-1.003A8.967 8.967 0 0118 9.75V9A6 6 0 006.53 6.53m10.245 10.245L6.53 6.53M3 3l3.53 3.53" />
+                                </svg>
+                            </span>
+                        </button>
+                        <button type="button" class="inbox-action-btn refresh-btn ct-btn ct-btn-ghost ct-btn-sm" onclick="refreshInbox()">
+                            <span class="refresh-icon">
+                                <svg class="icon-svg icon-svg-sm" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                                </svg>
+                            </span>
+                            Refresh
+                        </button>
+                        <button type="button" class="inbox-action-btn danger ct-btn ct-btn-ghost ct-btn-sm text-error"
+                            onclick="clearInbox()">Clear Inbox</button>
+                    </div>
+                    <div class="notification-feedback" id="notificationFeedback"></div>
+                </div>
+            </div>
+
+            <div id="emailPrivacySettings" class="email-privacy-settings">
+                <label class="email-privacy-heading">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></svg>
+                    <span class="email-privacy-title">Tracking protection</span>
+                    <span class="email-privacy-session">This browser session</span>
+                    <input type="checkbox" role="switch" class="email-privacy-toggle" aria-label="Tracking protection" checked disabled>
+                </label>
+            </div>
+
+            <ul class="email-list" id="emailList">
+                <li class="empty-state">
+                    <div class="empty-icon-container">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                        </svg>
+                    </div>
+                    <h3>Your inbox is empty</h3>
+                    <p>Waiting for incoming emails...</p>
+                </li>
+            </ul>
+        </div>
+        </section>
+
+
+
+
+        </div>
+
+        <section class="home-api-promo ct-content-card" aria-labelledby="home-api-title">
+            <div>
+                <p class="api-section-eyebrow">API pricing</p>
+                <h2 id="home-api-title">Automate email testing with the Temp Mail API</h2>
+                <p>Test sign-up emails, verification flows and attachments with your own API key. Choose a fixed request quota and pay once, with no subscription.</p>
+            </div>
+            <a href="/api#api-plans" class="ct-btn ct-btn-primary">API pricing <span aria-hidden="true">→</span></a>
+        </section>
+
+
+        <section class="home-secondary-grid">
+        
+        <div class="domain-card">
+            <div class="domain-card-header">
+                <div>
+                    <h2>Bring Your Own Domain</h2>
+                    <p>Configure MX record to point to <strong>mail.cleantempmail.com</strong>, then submit your domain here.</p>
+                </div>
+                <div class="domain-card-icon">
+                    <svg class="icon-svg" viewBox="0 0 24 24"
+                        stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M16.5 12a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zm0 0c0 1.657 1.007 3 2.25 3S21 13.657 21 12a9 9 0 10-2.636 6.364M16.5 12V8.25" />
+                    </svg>
+                </div>
+            </div>
+            <form id="domainRequestForm" class="domain-form">
+                <div class="domain-input-group">
+                    <input class="ct-input" type="text" id="domainInput" aria-label="e.g. example.com" placeholder="e.g. example.com" autocomplete="off"
+                        required>
+                    <button type="submit" class="ct-btn ct-btn-primary">Add Domain</button>
+                </div>
+                <p class="domain-hint">System checks MX records in real-time. Only correct records will be accepted.</p>
+                <div id="domainFeedback" class="domain-feedback" role="alert"></div>
+            </form>
+        </div>
+
+        
+        <div class="password-card">
+            <div class="password-card-header">
+                <div>
+                    <h2>Privacy Toolkit</h2>
+                    <p>Generate strong passwords and random names to protect your privacy when signing up.</p>
+                </div>
+                <div class="password-card-icon">
+                    <svg class="icon-svg" viewBox="0 0 24 24"
+                        stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
+                    </svg>
+                </div>
+            </div>
+
+            
+            <div class="name-generator-section">
+                <div class="name-greeting">
+                    <span class="greeting-text">Hi,</span>
+                    <button type="button" class="random-name" id="randomName" onclick="copyRandomName()"
+                        title="Click to copy">Joe Smith</button>
+                    <button class="name-refresh-btn ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="generateRandomName()" title="Generate new name">
+                        <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                        </svg>
+                    </button>
+                    <div class="copy-toast" id="nameCopyFeedback">Copied</div>
+                </div>
+                <div class="name-hint">Random name for your temp account — click to copy</div>
+            </div>
+
+            
+            <div class="password-display-container">
+                <div class="password-display" id="passwordDisplay">Generating...</div>
+                <button class="password-copy-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="copyPassword()" title="Copy">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+                    </svg>
+                </button>
+                <div class="copy-toast" id="pwdCopyFeedback">Copied</div>
+            </div>
+
+            <div class="password-controls">
+                <div class="password-length-control">
+                    <label for="pwdLength">Length: <span id="pwdLengthVal">16</span></label>
+                    <input class="ct-range ct-range-primary ct-range-sm" type="range" id="pwdLength" min="8" max="32" value="16"
+                        oninput="updatePwdLength(this.value)">
+                </div>
+                <button type="button" class="password-generate-btn ct-btn ct-btn-primary" onclick="generatePassword()">
+                    <span class="icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                        </svg>
+                    </span>
+                    <span class="label">Generate</span>
+                </button>
+            </div>
+        </div>
+        </section>
+
+        
+        <div class="features-section">
+            <h2 class="section-title">Why Choose CleanTempMail?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Massive Domain Pool</h3>
+                    <p class="feature-desc">Access an extensive network of 1247&#43; premium, constantly updated domains. Unlike other services with blacklisted domains, our massive pool ensures high deliverability and bypasses strict filters.</p>
+                    <a class="content-read-link" href="/domains">Browse full domain list</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Anonymous &amp; Secure</h3>
+                    <p class="feature-desc">Experience true anonymity. No personal information is ever required. Your digital footprint is protected as all emails are securely encrypted and automatically wiped after 1 days.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Auto-Refresh</h3>
+                    <p class="feature-desc">Never miss a verification code. Emails appear in your inbox instantly as they arrive, eliminating the need for manual page reloads and ensuring a seamless, real-time experience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Global Accessibility</h3>
+                    <p class="feature-desc">Optimized for global performance, ensuring lightning-fast access from any location. Whether on mobile or desktop, access your temporary inbox instantly without restrictions.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    
+    <div class="comparison-section">
+        <h2 class="section-title">CleanTempMail vs Others</h2>
+        <div class="comparison-container">
+            <div class="comparison-table">
+                <div class="comp-header">
+                    <div class="comp-cell feature-col"></div>
+                    <div class="comp-cell gpt-col">
+                        <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="22" height="22" alt="CleanTempMail" class="comp-logo">
+                        <span>CleanTempMail</span>
+                    </div>
+                    <div class="comp-cell other-col">Other services</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">Domain Selection</div>
+                    <div class="comp-cell gpt-col highlight">Massive Pool (More than paid services)</div>
+                    <div class="comp-cell other-col">Limited (Often &lt; 10)</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">Direct Link Access</div>
+                    <div class="comp-cell gpt-col highlight">Supported (e.g. /<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ee9b9d8b9cae8a81838f8780c08d8183">[email&#160;protected]</a>)</div>
+                    <div class="comp-cell other-col">Not Supported</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">Cost</div>
+                    <div class="comp-cell gpt-col highlight">100% Free</div>
+                    <div class="comp-cell other-col">Freemium / Paid</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">Privacy</div>
+                    <div class="comp-cell gpt-col highlight">No Personal Data</div>
+                    <div class="comp-cell other-col">Varies</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">API Access</div>
+                    <div class="comp-cell gpt-col highlight">One-time quota plans</div>
+                    <div class="comp-cell other-col">Paid / Private</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="faq-section">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary class="faq-question">What is a temporary email?</summary>
+                <div class="faq-answer">A temporary email, also known as disposable email or throwaway mail, is a high-security email address designed to protect your primary inbox from spam, phishing, and data leaks. It allows you to receive verification codes and sign up for services anonymously without revealing your real identity.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">How long do emails last?</summary>
+                <div class="faq-answer">To ensure maximum privacy, our system enforces a strict data retention policy. All received emails are securely stored for exactly 1 days before being permanently and irreversibly deleted from our servers. Cleanup is automatic.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Can I use my own domain?</summary>
+                <div class="faq-answer">Absolutely! CleanTempMail offers advanced custom domain support. Simply configure your domain&#39;s MX records to point to our secure servers, and you can instantly generate unlimited disposable email addresses using your own branded domain name.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Is it free?</summary>
+                <div class="faq-answer">Yes, CleanTempMail is a 100% free temporary email service committed to internet privacy. We provide unlimited email generation and receiving capabilities at no cost, supported by non-intrusive advertising.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Common Use Cases?</summary>
+                <div class="faq-answer">Perfect for QA software testing, verifying social media accounts (Twitter, Facebook, Instagram), signing up for temporary services, and protecting your primary inbox from spam lists. Developers can also use our API for automated testing workflows.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Is my privacy truly protected?</summary>
+                <div class="faq-answer">Absolutely. We take privacy very seriously. No registration is required, we don&#39;t track your activity, and all emails are automatically deleted after the retention period. We don&#39;t sell or share any data with third parties. Your IP address is not logged, and we use HTTPS encryption for all connections.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Can I send emails from my temporary address?</summary>
+                <div class="faq-answer">CleanTempMail is designed for receiving emails only. This is intentional to prevent misuse and spam. If you need to send emails, we recommend using your primary email provider. Our service focuses on protecting your inbox when signing up for services or receiving verification codes.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Do you have an API for developers?</summary>
+                <div class="faq-answer">Yes. Our REST API supports generating addresses, reading messages, and managing inboxes. Use the shared limited test key to try it, or buy an independent API key with a fixed request quota. See the API page for current plans and documentation.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Does it work on mobile devices?</summary>
+                <div class="faq-answer">Yes, CleanTempMail is fully responsive and works seamlessly on all devices including smartphones and tablets. You can also install it as a Progressive Web App (PWA) on your home screen for quick access, just like a native app but without the download from app stores.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Why are some emails not arriving?</summary>
+                <div class="faq-answer">Some websites may block known temporary email domains. If you experience delivery issues, try using a different domain from our extensive pool or use the custom domain feature with your own domain. Also ensure you&#39;re checking the correct inbox address and refresh the page.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">What&#39;s the difference between temporary and regular email?</summary>
+                <div class="faq-answer">Regular email is tied to your identity and stores messages indefinitely, making it vulnerable to spam and data breaches. Temporary email is anonymous, requires no personal information, and automatically deletes all data after a set period, giving you privacy and a clean inbox.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Can I recover deleted emails?</summary>
+                <div class="faq-answer">No, once emails are deleted (either manually or automatically after the retention period), they are permanently and irreversibly removed from our servers. This is by design to ensure your privacy. If you need to keep important information, save it before it&#39;s deleted.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Is it safe for receiving verification codes?</summary>
+                <div class="faq-answer">Yes, it&#39;s one of the most common use cases. CleanTempMail is perfect for receiving verification codes, password reset links, and confirmation emails from websites. Just remember that anyone with your temporary address can see incoming emails, so don&#39;t use it for sensitive accounts.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">How many email addresses can I create?</summary>
+                <div class="faq-answer">There&#39;s no limit! You can generate as many temporary email addresses as you need, completely free. Each address works independently, and you can switch between different domains to maximize deliverability and avoid potential blocks from certain websites.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">What makes CleanTempMail different from other services?</summary>
+                <div class="faq-answer">CleanTempMail offers a large domain pool, custom domain support, and temporary inboxes without registration. The website is free to use; developers can purchase API keys with a fixed request quota for automated workflows.</div>
+            </details>
+        </div>
+    </div>
+    <div class="domain-picker-dropdown" id="domainPickerDropdown" hidden role="dialog" aria-label="Choose domain">
+        <div class="domain-search-wrap">
+            <input type="search" id="domainSearchInput" aria-label="Search 1000&#43; domains" class="domain-search-input ct-input w-full" placeholder="Search 1000&#43; domains" autocomplete="off" autocapitalize="none" spellcheck="false" data-1p-ignore data-lpignore="true">
+            <button type="button" class="domain-picker-close ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="closeDomainPicker(true)" aria-label="Close"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg></button>
+        </div>
+        <div class="domain-tabs-row">
+            <div class="domain-tabs" id="domainTabs" role="group" aria-label="Choose domain">
+                <button type="button" class="domain-tab active ct-tab" data-tab="all" aria-pressed="true">All</button>
+                <button type="button" class="domain-tab ct-tab" data-tab="recent" aria-pressed="false">Recent</button>
+                <button type="button" class="domain-tab ct-tab" data-tab="favorites" aria-pressed="false">Favorites</button>
+            </div>
+            <div class="domain-picker-status" id="domainPickerStatus" role="status"></div>
+        </div>
+        <div class="domain-picker-list" id="domainPickerList" role="list" aria-label="Choose domain"></div>
+        <button type="button" class="domain-random-option" onclick="clearDomainLockFromPicker()">Random domain</button>
+    </div>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/email-content.js"></script>
+    <script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/browser-session.js"></script>
+    <script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/app.js"></script>
+    
+<script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/main.js"></script>
+
+    
+    <script>
+        (function () {
+            let loaded = false;
+            function loadAdSense() {
+                if (loaded) return;
+                loaded = true;
+                const script = document.createElement('script');
+                script.async = true;
+                script.crossOrigin = 'anonymous';
+                script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8899008074121436';
+                document.head.appendChild(script);
+            }
+            window.addEventListener('load', function () {
+                if ('requestIdleCallback' in window) {
+                    window.requestIdleCallback(loadAdSense, { timeout: 2500 });
+                } else {
+                    window.setTimeout(loadAdSense, 1200);
+                }
+            }, { once: true });
+        })();
+    </script>
+    
+    
+<footer class="footer">
+    <div class="footer-shell">
+        <div class="footer-main">
+            <a href="/" class="footer-brand" aria-label="CleanTempMail · Home">
+                <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="26" height="26" alt="" aria-hidden="true">
+                <span>CleanTempMail</span>
+            </a>
+
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="/api" class="footer-link">API pricing</a>
+                <a href="/help" class="footer-link">Help</a>
+                <a href="/about" class="footer-link">About</a>
+                <a href="/contact" class="footer-link">Contact</a>
+                <a href="/terms" class="footer-link">Terms &amp; Privacy</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/cleantempmail" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="GitHub" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://apps.apple.com/app/cleantempmail/id6804115132" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="iOS app · App Store" aria-label="iOS app · App Store">
+                    <svg class="platform-app-store-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6.4 17.5 13.2 5.7M10.8 5.7l6.8 11.8M5.4 14.5h13.2" />
+                    </svg>
+                </a>
+                <a href="https://chrome.google.com/webstore/detail/ckdnbgkaiffdkkgfplbbicegcbakimdg" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Chrome extension" aria-label="Chrome extension">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-3.952 6.848a12.014 12.014 0 0 0 9.752-5.666A11.986 11.986 0 0 0 24 12c0-.262-.015-.522-.035-.78H15.18a5.398 5.398 0 0 1 .093 1.416zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">&copy; 2026 CleanTempMail. All rights reserved.</div>
+            <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc"
+                data-businessunit-id="6938b689fde29e408a4d6345" data-style-height="52px" data-style-width="160px"
+                data-token="4fb4556a-9479-4897-a786-e44fb06d1dbc">
+                <a href="https://www.trustpilot.com/review/cleantempmail.com" target="_blank" rel="noopener">Trustpilot</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/static/js/sw.js', { updateViaCache: 'none' })
+                    .then(registration => {
+                        registration.update().catch(() => {});
+                    })
+                    .catch(err => {
+                        
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    
+<meta charset="UTF-8">
+<script>
+(function(){var t='corporate';try{var saved=localStorage.getItem('cleantempmail_theme');if(saved==='dark'||saved==='business')t='business'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Statistics | CleanTempMail</title>
+<meta name="description" content="Real-time control of temporary email dynamics">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="CleanTempMail Team">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanTempMail">
+<meta property="og:locale" content="en">
+<meta property="og:url" content="https://cleantempmail.com/statistics">
+<meta property="og:title" content="Statistics | CleanTempMail">
+<meta property="og:description" content="Real-time control of temporary email dynamics">
+<meta property="og:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta property="og:image:alt" content="CleanTempMail temporary email service">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://cleantempmail.com/statistics">
+<meta name="twitter:title" content="Statistics | CleanTempMail">
+<meta name="twitter:description" content="Real-time control of temporary email dynamics">
+<meta name="twitter:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta name="twitter:image:alt" content="CleanTempMail temporary email service">
+
+<link rel="canonical" href="https://cleantempmail.com/statistics">
+
+<link rel="stylesheet" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/css/ui.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/apple-touch-icon.png">
+
+
+
+<link rel="alternate" hreflang="de" href="https://cleantempmail.com/de/statistics" />
+
+<link rel="alternate" hreflang="en" href="https://cleantempmail.com/statistics" />
+
+<link rel="alternate" hreflang="es" href="https://cleantempmail.com/es/statistics" />
+
+<link rel="alternate" hreflang="fr" href="https://cleantempmail.com/fr/statistics" />
+
+<link rel="alternate" hreflang="id" href="https://cleantempmail.com/id/statistics" />
+
+<link rel="alternate" hreflang="nl" href="https://cleantempmail.com/nl/statistics" />
+
+<link rel="alternate" hreflang="pt" href="https://cleantempmail.com/pt/statistics" />
+
+<link rel="alternate" hreflang="ru" href="https://cleantempmail.com/ru/statistics" />
+
+<link rel="alternate" hreflang="x-default" href="https://cleantempmail.com/statistics" />
+
+
+
+    <noscript><style>.page-statistics .chart-card,.page-statistics .list-card{display:none}</style></noscript>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+
+<body class="ct-page-shell ct-content-page page-statistics">
+    
+    
+
+<nav class="navbar ct-navbar">
+    <div class="ct-navbar-start">
+        <a href="/" class="logo gap-2 text-base-content">
+            <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="32" height="32" alt="CleanTempMail Logo" class="size-8">
+            <span>CleanTempMail</span>
+        </a>
+    </div>
+    <div class="ct-navbar-center nav-links">
+        <a href="/statistics" class="ct-btn ct-btn-ghost ct-btn-sm">Statistics</a>
+        <a href="/api" class="ct-btn ct-btn-ghost ct-btn-sm">API</a>
+        <a href="/domains" class="ct-btn ct-btn-ghost ct-btn-sm">Domains</a>
+        <a href="/news" class="ct-btn ct-btn-ghost ct-btn-sm">News</a>
+        <a href="/blog" class="ct-btn ct-btn-ghost ct-btn-sm">Blog</a>
+        <a href="/apps" class="app-center-link ct-btn ct-btn-ghost ct-btn-sm">App Center</a>
+    </div>
+    <div class="ct-navbar-end nav-actions">
+        <div class="lang-dropdown">
+            <button type="button" class="lang-dropbtn ct-btn ct-btn-outline ct-btn-sm" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+                <span id="langIcon">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.546-3.131 1.567-4.374M12 21L12 3" />
+                    </svg>
+                </span>
+                <span id="langText">EN</span>
+                <span class="arrow">▼</span>
+            </button>
+            <div class="lang-dropdown-content" id="langMenu" role="menu"></div>
+        </div>
+        <button class="theme-toggle ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="toggleTheme()" title="Switch light or dark appearance" aria-label="Switch light or dark appearance">
+            <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mobile-menu-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Open menu" aria-expanded="false">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        </button>
+    </div>
+</nav>
+
+
+<div class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
+
+
+<div class="mobile-menu">
+    <div class="mobile-menu-header">
+        <div class="mobile-menu-title">Menu</div>
+        <button class="mobile-menu-close ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Close menu">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+    </div>
+    <div class="mobile-nav-links">
+        <a href="/">Home</a>
+        <a href="/statistics">Statistics</a>
+        <a href="/api">API</a>
+        <a href="/domains">Domains</a>
+        <a href="/help">Help</a>
+        <a href="/news">News</a>
+        <a href="/blog">Blog</a>
+        <a href="/apps">App Center</a>
+        <div class="mobile-lang-menu">
+            <div class="mobile-lang-title">Language</div>
+            <div class="mobile-lang-grid" id="mobileLangMenu"></div>
+        </div>
+    </div>
+</div>
+
+
+    
+    <header class="stats-hero ct-page-hero">
+        <h1 class="ct-display-title">CleanTempMail Data Center</h1>
+        <p class="ct-lead">Real-time control of temporary email dynamics</p>
+    </header>
+
+    
+    <main class="stats-container ct-page-width public-page-content">
+        <p class="snapshot-caption">Snapshot updated · <time datetime="2026-11-30T12:29:54Z">2026-11-30 12:29 UTC</time></p>
+        <div class="stats-toolbar">
+            <p id="stats-load-status" role="status" hidden></p>
+            <a href="/statistics" id="stats-refresh" class="ct-btn ct-btn-outline" aria-controls="stats-summary stats-ranked-lists">Refresh</a>
+        </div>
+        <section id="stats-summary" class="metrics-grid" aria-label="CleanTempMail Data Center">
+            <div class="metric-card ct-card">
+                <div class="metric-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6.75A2.25 2.25 0 0 1 5.25 4.5h13.5A2.25 2.25 0 0 1 21 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 17.25V6.75Zm.6-.9 7.2 5.4a2 2 0 0 0 2.4 0l7.2-5.4" /></svg></div>
+                <div><div class="metric-value" data-stat="total">319624</div><div class="metric-label">Total Emails</div></div>
+            </div>
+            <div class="metric-card ct-card">
+                <div class="metric-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 4.5h9m-10.5 5h12m-13.5 5h15m-12 5h9" /></svg></div>
+                <div><div class="metric-value" data-stat="unique-subjects">47884</div><div class="metric-label">Unique Subjects</div></div>
+            </div>
+            <div class="metric-card ct-card">
+                <div class="metric-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0 0c2.5 0 4.5-4 4.5-9S14.5 3 12 3 7.5 7 7.5 12s2 9 4.5 9ZM3.3 9h17.4M3.3 15h17.4" /></svg></div>
+                <div><div class="metric-value" data-stat="domains">1251</div><div class="metric-label">Site Domains</div></div>
+            </div>
+        </section>
+
+        <section id="stats-ranked-lists" class="stats-grid">
+        <div class="chart-card ct-card">
+            <div class="card-header">
+                <h2 class="card-title">Hourly Email Distribution</h2>
+            </div>
+            <div class="chart-wrapper">
+                <p id="stats-chart-state" class="stats-empty-state" role="status">Loading...</p>
+                <canvas id="trendChart" role="img" aria-label="Hourly Email Distribution" hidden></canvas>
+            </div>
+        </div>
+
+        <details class="stats-data-table ct-card">
+            <summary>Hourly Email Distribution · UTC</summary>
+            <div class="table-scroll"><table><thead><tr><th>UTC</th><th>Emails</th></tr></thead><tbody>
+            <tr><td><time datetime="2026-11-29T13:00:00Z">2026-11-29 13:00</time></td><td>18533</td></tr><tr><td><time datetime="2026-11-29T14:00:00Z">2026-11-29 14:00</time></td><td>16281</td></tr><tr><td><time datetime="2026-11-29T15:00:00Z">2026-11-29 15:00</time></td><td>12836</td></tr><tr><td><time datetime="2026-11-29T16:00:00Z">2026-11-29 16:00</time></td><td>15656</td></tr><tr><td><time datetime="2026-11-29T17:00:00Z">2026-11-29 17:00</time></td><td>12253</td></tr><tr><td><time datetime="2026-11-29T18:00:00Z">2026-11-29 18:00</time></td><td>10977</td></tr><tr><td><time datetime="2026-11-29T19:00:00Z">2026-11-29 19:00</time></td><td>9298</td></tr><tr><td><time datetime="2026-11-29T20:00:00Z">2026-11-29 20:00</time></td><td>10219</td></tr><tr><td><time datetime="2026-11-29T21:00:00Z">2026-11-29 21:00</time></td><td>21614</td></tr><tr><td><time datetime="2026-11-29T22:00:00Z">2026-11-29 22:00</time></td><td>6717</td></tr><tr><td><time datetime="2026-11-29T23:00:00Z">2026-11-29 23:00</time></td><td>8078</td></tr><tr><td><time datetime="2026-11-30T00:00:00Z">2026-11-30 00:00</time></td><td>9245</td></tr><tr><td><time datetime="2026-11-30T01:00:00Z">2026-11-30 01:00</time></td><td>9704</td></tr><tr><td><time datetime="2026-11-30T02:00:00Z">2026-11-30 02:00</time></td><td>12087</td></tr><tr><td><time datetime="2026-11-30T03:00:00Z">2026-11-30 03:00</time></td><td>12567</td></tr><tr><td><time datetime="2026-11-30T04:00:00Z">2026-11-30 04:00</time></td><td>12302</td></tr><tr><td><time datetime="2026-11-30T05:00:00Z">2026-11-30 05:00</time></td><td>10509</td></tr><tr><td><time datetime="2026-11-30T06:00:00Z">2026-11-30 06:00</time></td><td>11229</td></tr><tr><td><time datetime="2026-11-30T07:00:00Z">2026-11-30 07:00</time></td><td>15842</td></tr><tr><td><time datetime="2026-11-30T08:00:00Z">2026-11-30 08:00</time></td><td>14901</td></tr><tr><td><time datetime="2026-11-30T09:00:00Z">2026-11-30 09:00</time></td><td>17175</td></tr><tr><td><time datetime="2026-11-30T10:00:00Z">2026-11-30 10:00</time></td><td>17183</td></tr><tr><td><time datetime="2026-11-30T11:00:00Z">2026-11-30 11:00</time></td><td>17518</td></tr><tr><td><time datetime="2026-11-30T12:00:00Z">2026-11-30 12:00</time></td><td>9286</td></tr>
+            </tbody></table></div>
+        </details>
+
+        
+        <div class="list-card ct-card">
+            <div class="list-header">
+                <h2 class="card-title">Top 10 Subjects</h2>
+            </div>
+            <div class="list-content">
+                <div id="top-subjects">
+                    <div class="stats-empty-state" role="status">Loading...</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="list-card ct-card">
+            <div class="list-header">
+                <h2 class="card-title">Top 10 Domains</h2>
+            </div>
+            <div class="list-content">
+                <div id="top-domains">
+                    <div class="stats-empty-state" role="status">Loading...</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="list-card ct-card">
+            <div class="list-header">
+                <h2 class="card-title">Top 10 Senders</h2>
+            </div>
+            <div class="list-content">
+                <div id="top-senders">
+                    <div class="stats-empty-state" role="status">Loading...</div>
+                </div>
+            </div>
+        </div>
+        </section>
+    </main>
+
+    
+    
+<footer class="footer">
+    <div class="footer-shell">
+        <div class="footer-main">
+            <a href="/" class="footer-brand" aria-label="CleanTempMail · Home">
+                <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="26" height="26" alt="" aria-hidden="true">
+                <span>CleanTempMail</span>
+            </a>
+
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="/api" class="footer-link">API pricing</a>
+                <a href="/help" class="footer-link">Help</a>
+                <a href="/about" class="footer-link">About</a>
+                <a href="/contact" class="footer-link">Contact</a>
+                <a href="/terms" class="footer-link">Terms &amp; Privacy</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/cleantempmail" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="GitHub" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://apps.apple.com/app/cleantempmail/id6804115132" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="iOS app · App Store" aria-label="iOS app · App Store">
+                    <svg class="platform-app-store-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6.4 17.5 13.2 5.7M10.8 5.7l6.8 11.8M5.4 14.5h13.2" />
+                    </svg>
+                </a>
+                <a href="https://chrome.google.com/webstore/detail/ckdnbgkaiffdkkgfplbbicegcbakimdg" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Chrome extension" aria-label="Chrome extension">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-3.952 6.848a12.014 12.014 0 0 0 9.752-5.666A11.986 11.986 0 0 0 24 12c0-.262-.015-.522-.035-.78H15.18a5.398 5.398 0 0 1 .093 1.416zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">&copy; 2026 CleanTempMail. All rights reserved.</div>
+            <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc"
+                data-businessunit-id="6938b689fde29e408a4d6345" data-style-height="52px" data-style-width="160px"
+                data-token="4fb4556a-9479-4897-a786-e44fb06d1dbc">
+                <a href="https://www.trustpilot.com/review/cleantempmail.com" target="_blank" rel="noopener">Trustpilot</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    
+<script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/main.js"></script>
+
+    <script>
+        (() => {
+            const messages = {
+                empty: "No data yet",
+                unavailable: "Unavailable",
+                chart: "Hourly Email Distribution",
+                count: "Emails",
+                refresh: "Refresh"
+            };
+            const number = new Intl.NumberFormat(document.documentElement.lang || 'en');
+            const refresh = document.getElementById('stats-refresh');
+            const chartState = document.getElementById('stats-chart-state');
+            const canvas = document.getElementById('trendChart');
+            let chart = null;
+
+            function palette() {
+                const dark = document.documentElement.dataset.theme === 'business';
+                return {
+                    primary: getComputedStyle(document.querySelector('.metric-icon')).color,
+                    ink: dark ? '#a1a1a6' : '#6e6e73',
+                    grid: dark ? 'rgba(161,161,166,0.18)' : 'rgba(110,110,115,0.15)',
+                    fill: dark ? 'rgba(41,151,255,0.12)' : 'rgba(0,102,204,0.07)',
+                    panel: dark ? '#1d1d1f' : '#ffffff'
+                };
+            }
+
+            async function getData(path) {
+                const controller = new AbortController();
+                const timer = setTimeout(() => controller.abort(), 10000);
+                try {
+                    const response = await fetch(path, { headers: { Accept: 'application/json' }, signal: controller.signal });
+                    const payload = await response.json();
+                    if (!response.ok || !payload.success) throw new Error('Statistics unavailable');
+                    return payload.data;
+                } finally { clearTimeout(timer); }
+            }
+
+            function renderMetrics(data) {
+                const values = {
+                    total: data?.total_emails,
+                    'unique-subjects': data?.unique_subjects,
+                    domains: data?.active_domains
+                };
+                Object.entries(values).forEach(([key, value]) => {
+                    document.querySelector(`[data-stat="${key}"]`).textContent =
+                        typeof value === 'number' && Number.isFinite(value) ? number.format(value) : '—';
+                });
+            }
+
+            function showListState(id, text) {
+                const node = document.createElement('p');
+                node.className = 'stats-empty-state';
+                node.textContent = text;
+                document.getElementById(id).replaceChildren(node);
+            }
+
+            function renderTopList(id, items) {
+                if (!Array.isArray(items) || items.length === 0) return showListState(id, messages.empty);
+                const field = { 'top-subjects': 'subject', 'top-domains': 'domain', 'top-senders': 'sender' }[id];
+                const rows = items.slice(0, 10).map((item, index) => {
+                    let value = String(item[field] || '—');
+                    if (id === 'top-senders') value = maskEmail(value);
+                    else if (id === 'top-domains') value = maskDomain(value);
+                    const row = document.createElement('div');
+                    row.className = 'list-item';
+                    const rank = document.createElement('span');
+                    rank.className = 'rank-badge';
+                    rank.textContent = number.format(index + 1);
+                    const info = document.createElement('div');
+                    info.className = 'item-info';
+                    const label = document.createElement('span');
+                    label.className = 'item-name';
+                    label.dir = 'auto';
+                    label.textContent = value;
+                    label.title = value;
+                    info.appendChild(label);
+                    const count = document.createElement('span');
+                    count.className = 'item-count';
+                    count.textContent = number.format(Number(item.count) || 0);
+                    row.append(rank, info, count);
+                    return row;
+                });
+                document.getElementById(id).replaceChildren(...rows);
+            }
+
+            function showChartState(message) {
+                if (chart) { chart.destroy(); chart = null; }
+                canvas.hidden = true;
+                chartState.textContent = message;
+                chartState.hidden = false;
+            }
+
+            function renderChart(data) {
+                if (!Array.isArray(data) || !data.length) return showChartState(messages.empty);
+                if (typeof Chart === 'undefined') throw new Error('Chart unavailable');
+                if (chart) chart.destroy();
+                canvas.hidden = false;
+                chartState.hidden = true;
+                const colors = palette();
+                const fontFamily = getComputedStyle(document.body).fontFamily;
+                const clock = new Intl.DateTimeFormat(document.documentElement.lang || 'en', { hour: '2-digit', minute: '2-digit' });
+                chart = new Chart(canvas, {
+                    type: 'line',
+                    data: {
+                        labels: data.map(item => clock.format(new Date(item.hour))),
+                        datasets: [{
+                            label: messages.chart,
+                            data: data.map(item => Number(item.count) || 0),
+                            borderColor: colors.primary,
+                            backgroundColor: colors.fill,
+                            borderWidth: 2,
+                            fill: true,
+                            tension: 0.25,
+                            pointRadius: 0,
+                            pointHoverRadius: 4,
+                            pointHoverBackgroundColor: colors.panel,
+                            pointHoverBorderColor: colors.primary,
+                            pointHoverBorderWidth: 2
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        animation: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? false : { duration: 250 },
+                        plugins: {
+                            legend: { display: false },
+                            tooltip: {
+                                padding: 12,
+                                cornerRadius: 8,
+                                displayColors: false,
+                                titleFont: { family: fontFamily, size: 13, weight: '400' },
+                                bodyFont: { family: fontFamily, size: 15, weight: '600' },
+                                callbacks: { label: context => messages.count + ': ' + number.format(context.parsed.y) }
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                grid: { color: colors.grid, drawTicks: false },
+                                border: { display: false },
+                                ticks: { precision: 0, color: colors.ink, padding: 12, font: { family: fontFamily, size: 12, weight: '400' }, callback: value => number.format(value) }
+                            },
+                            x: {
+                                grid: { display: false },
+                                border: { display: false },
+                                ticks: { color: colors.ink, maxRotation: 0, maxTicksLimit: 8, padding: 10, font: { family: fontFamily, size: 12, weight: '400' } }
+                            }
+                        },
+                        interaction: { mode: 'index', axis: 'x', intersect: false }
+                    }
+                });
+            }
+
+            async function loadRankings() {
+                
+                
+                await Promise.allSettled(['subjects', 'domains', 'senders'].map(kind =>
+                    getData('/api/statistics/top-' + kind)
+                        .then(items => renderTopList('top-' + kind, items))
+                        .catch(() => showListState('top-' + kind, messages.unavailable))));
+            }
+
+            new MutationObserver(() => {
+                if (!chart) return;
+                const colors = palette();
+                const dataset = chart.data.datasets[0];
+                dataset.borderColor = colors.primary;
+                dataset.backgroundColor = colors.fill;
+                dataset.pointHoverBackgroundColor = colors.panel;
+                dataset.pointHoverBorderColor = colors.primary;
+                chart.options.scales.x.ticks.color = colors.ink;
+                chart.options.scales.y.ticks.color = colors.ink;
+                chart.options.scales.y.grid.color = colors.grid;
+                chart.update('none');
+            }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+            
+            function maskEmail(email) {
+                if (!email || email === '-' || email === '—') return email;
+                if (email.includes('@')) {
+                    const [localPart, domainPart] = email.split('@');
+                    const local = localPart.length > 4 ? localPart.substring(0, 2) + '****' + localPart.substring(localPart.length - 2)
+                        : localPart.length > 2 ? localPart.substring(0, 1) + '****' : '****';
+                    return local + '@' + maskDomain(domainPart);
+                }
+                return email.length > 4 ? email.substring(0, 2) + '****' : '****';
+            }
+            function maskDomain(domain) {
+                if (!domain || domain === '-' || domain === '—') return domain;
+                return domain.length > 8 ? domain.substring(0, 4) + '****'
+                    : domain.length > 4 ? domain.substring(0, 2) + '****' : '****';
+            }
+
+            refresh.addEventListener('click', event => { event.preventDefault(); window.location.reload(); });
+            renderMetrics({"total_emails":319624,"today_emails":169548,"emails_24h":319624,"unique_subjects":47884,"active_domains":1251});
+            try { renderChart([{"hour":"2026-11-29T13:00:00Z","count":18533},{"hour":"2026-11-29T14:00:00Z","count":16281},{"hour":"2026-11-29T15:00:00Z","count":12836},{"hour":"2026-11-29T16:00:00Z","count":15656},{"hour":"2026-11-29T17:00:00Z","count":12253},{"hour":"2026-11-29T18:00:00Z","count":10977},{"hour":"2026-11-29T19:00:00Z","count":9298},{"hour":"2026-11-29T20:00:00Z","count":10219},{"hour":"2026-11-29T21:00:00Z","count":21614},{"hour":"2026-11-29T22:00:00Z","count":6717},{"hour":"2026-11-29T23:00:00Z","count":8078},{"hour":"2026-11-30T00:00:00Z","count":9245},{"hour":"2026-11-30T01:00:00Z","count":9704},{"hour":"2026-11-30T02:00:00Z","count":12087},{"hour":"2026-11-30T03:00:00Z","count":12567},{"hour":"2026-11-30T04:00:00Z","count":12302},{"hour":"2026-11-30T05:00:00Z","count":10509},{"hour":"2026-11-30T06:00:00Z","count":11229},{"hour":"2026-11-30T07:00:00Z","count":15842},{"hour":"2026-11-30T08:00:00Z","count":14901},{"hour":"2026-11-30T09:00:00Z","count":17175},{"hour":"2026-11-30T10:00:00Z","count":17183},{"hour":"2026-11-30T11:00:00Z","count":17518},{"hour":"2026-11-30T12:00:00Z","count":9286}]); }
+            catch (_) { showChartState(messages.unavailable); }
+            loadRankings();
+        })();
+    </script>
+</body>
+
+</html>
