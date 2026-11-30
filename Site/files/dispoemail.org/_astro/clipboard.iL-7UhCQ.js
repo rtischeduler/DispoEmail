@@ -1,1 +1,0 @@
-function e(e){return e.execCommand?.(`copy`)??!1}async function t(t){try{await navigator.clipboard.writeText(t);return}catch{let n=document.createElement(`textarea`);n.value=t,n.setAttribute(`readonly`,``),n.style.position=`fixed`,n.style.opacity=`0`,document.body.appendChild(n),n.select();let r=e(document);if(n.remove(),!r)throw Error(`COPY_FAILED`)}}export{t};
