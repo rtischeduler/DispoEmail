@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+
+<head>
+    
+<meta charset="UTF-8">
+<script>
+(function(){var t='corporate';try{var saved=localStorage.getItem('cleantempmail_theme');if(saved==='dark'||saved==='business')t='business'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Временная почта бесплатно — CleanTempMail</title>
+<meta name="description" content="Бесплатная временная почта без регистрации: выберите домен, мгновенно создайте одноразовый адрес и защитите основной ящик от спама.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Команда CleanTempMail">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanTempMail">
+<meta property="og:locale" content="ru">
+<meta property="og:url" content="https://cleantempmail.com/ru/">
+<meta property="og:title" content="Временная почта бесплатно — CleanTempMail">
+<meta property="og:description" content="Бесплатная временная почта без регистрации: выберите домен, мгновенно создайте одноразовый адрес и защитите основной ящик от спама.">
+<meta property="og:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta property="og:image:alt" content="CleanTempMail temporary email service">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://cleantempmail.com/ru/">
+<meta name="twitter:title" content="Временная почта бесплатно — CleanTempMail">
+<meta name="twitter:description" content="Бесплатная временная почта без регистрации: выберите домен, мгновенно создайте одноразовый адрес и защитите основной ящик от спама.">
+<meta name="twitter:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta name="twitter:image:alt" content="CleanTempMail temporary email service">
+
+<link rel="canonical" href="https://cleantempmail.com/ru/">
+
+<link rel="stylesheet" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/css/ui.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/apple-touch-icon.png">
+
+
+
+<link rel="alternate" hreflang="de" href="https://cleantempmail.com/de/" />
+
+<link rel="alternate" hreflang="en" href="https://cleantempmail.com/" />
+
+<link rel="alternate" hreflang="es" href="https://cleantempmail.com/es/" />
+
+<link rel="alternate" hreflang="fr" href="https://cleantempmail.com/fr/" />
+
+<link rel="alternate" hreflang="id" href="https://cleantempmail.com/id/" />
+
+<link rel="alternate" hreflang="nl" href="https://cleantempmail.com/nl/" />
+
+<link rel="alternate" hreflang="pt" href="https://cleantempmail.com/pt/" />
+
+<link rel="alternate" hreflang="ru" href="https://cleantempmail.com/ru/" />
+
+<link rel="alternate" hreflang="x-default" href="https://cleantempmail.com/" />
+
+
+
+
+    
+    <link rel="preconnect" href="https://cleantempmail.com">
+
+    
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="CleanTempMail">
+    <link rel="manifest" href="/manifest.json">
+    
+    
+
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://cleantempmail.com/#organization",
+          "name": "CleanTempMail",
+          "url": "https://cleantempmail.com",
+          "logo": {"@type": "ImageObject", "url": "https://cleantempmail.com/static/img/logo.png"}
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://cleantempmail.com/#website",
+          "name": "CleanTempMail",
+          "url": "https://cleantempmail.com",
+          "inLanguage": "ru",
+          "publisher": {"@id": "https://cleantempmail.com/#organization"}
+        },
+        {
+          "@type": "WebApplication",
+          "name": "CleanTempMail",
+          "url": "https://cleantempmail.com/ru/",
+          "description": "Бесплатная временная почта без регистрации: выберите домен, мгновенно создайте одноразовый адрес и защитите основной ящик от спама.",
+          "applicationCategory": "CommunicationApplication",
+          "operatingSystem": "Any",
+          "isAccessibleForFree": true,
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+          "featureList": ["Temporary Email", "Anonymous Inbox", "Custom Domain Support", "API Access"]
+        }
+      ]
+    }
+    </script>
+    <script>
+        window.__AUTO_REFRESH_INTERVAL =  30 ;
+        window.__API_BASE_URL = "https:\/\/cleantempmail.com";
+        window.I18N = {
+            BrowserVerification: "Подтвердите браузер, чтобы открыть входящие письма.",
+            UnsupportedDomain: "Домен \u0027%s\u0027 не поддерживается",
+            Title: "Временная почта бесплатно — CleanTempMail",
+            Generating: "Создание...",
+            LinkCopied: "Ссылка скопирована",
+            Copied: "Скопировано",
+            CopyFailed: "Не удалось скопировать в буфер обмена",
+            Refreshing: "Обновление...",
+            NextRefresh: "Следующее обновление",
+            ConfirmDelete: "Вы уверены, что хотите удалить это письмо?",
+            ConfirmClear: "Вы уверены, что хотите очистить почтовый ящик %s?",
+            NeedEmail: "Пожалуйста, сначала создайте адрес электронной почты",
+            EnterDomain: "Пожалуйста, введите домен, который хотите добавить",
+            CheckingMX: "Проверка MX-записей...",
+            DomainVerified: "Домен проверен, создание почтового ящика...",
+            DomainAdded: "Домен %s успешно добавлен, перенаправлен в ваш почтовый ящик.",
+            SubmitFailed: "Отправка не удалась, попробуйте позже",
+            NoEmailReturned: "Сервер не вернул адрес электронной почты",
+            OpFailed: "Операция не удалась",
+            InboxEmpty: "Ваш почтовый ящик пуст",
+            WaitingEmail: "Ожидание входящих писем...",
+            NewEmailTitle: "Новое письмо",
+            From: "От",
+            Subject: "Тема",
+            NoSubject: "Без темы",
+            To: "Кому",
+            Delete: "Удалить",
+            EmailContent: "Содержимое письма",
+            EmailPrivacyTitle: "Защита от отслеживания",
+            EmailPrivacySession: "На время сеанса браузера",
+            EmailPrivacyWarning: "После отключения письма в этом сеансе браузера смогут загружать внешние изображения и медиафайлы. Отправители могут узнать ваш IP-адрес и время чтения писем.",
+            EmailPrivacyDisable: "Отключить и загрузить",
+            EmailPrivacyImagesNotice: "Защита от отслеживания включена, поэтому внешние изображения не загружаются. Чтобы увидеть их, отключите защиту переключателем выше.",
+            AdminBtnCancel: "Отмена",
+            GenerateFailed: "Не удалось создать адрес электронной почты. Попробуйте ещё раз.",
+            EmailContentFailed: "Не удалось загрузить это письмо. Попробуйте ещё раз.",
+            NotificationEnabled: "Уведомления на рабочем столе включены",
+            NotificationDisabled: "Уведомления на рабочем столе отключены",
+            NotificationTestTitle: "Уведомления включены",
+            NotificationTestBody: "Вы будете получать уведомления о новых письмах",
+            NotificationNotSupported: "Этот браузер не поддерживает уведомления на рабочем столе",
+            NotificationDenied: "Уведомления заблокированы. Пожалуйста, включите их в настройках браузера.",
+            NotificationEnableTitle: "Включить уведомления на рабочем столе",
+            ConnectionConnected: "Подключено — входящие обновляются в реальном времени",
+            ConnectionReconnecting: "Соединение прервано — повторное подключение…",
+            NotificationDisableTitle: "Отключить уведомления на рабочем столе",
+            PwdCopied: "Пароль скопирован!",
+            HistoryEmpty: "История пока пуста",
+            DomainPickerTitle: "Выбрать домен",
+            DomainPickerSubtitle: "Выбор домена меняет только текущий ящик. Включите сохранение суффикса, чтобы использовать его при генерации адресов.",
+            DomainPickerSearch: "Поиск среди 1000\u002b доменов",
+            DomainPickerPopular: "Популярные",
+            DomainPickerRecent: "Недавние",
+            DomainPickerFavorites: "Избранные",
+            DomainPickerAll: "Все",
+            DomainPickerBrowse: "Посмотреть весь список доменов",
+            DomainPickerRandom: "Случайный домен",
+            DomainPickerLocked: "Фиксированный домен",
+            DomainPickerAvailable: "Доступен",
+            DomainPickerLoading: "Загрузка доменов…",
+            DomainPickerLoadFailed: "Не удалось загрузить домены",
+            DomainPickerRetry: "Повторить",
+            DomainPickerNoMatch: "Нет подходящих доменов",
+            DomainPickerNoSection: "В этом разделе нет доменов",
+            DomainPickerNoFound: "Домены не найдены",
+            DomainPickerRemoveFavorite: "Удалить из избранного",
+            DomainPickerAddFavorite: "Добавить в избранное",
+            DomainPickerUnlocked: "Домен откреплён. Случайные адреса могут использовать любой активный домен.",
+            DomainPickerShowing: "Доменов: %d, показаны первые %d",
+            DomainPickerCountOne: "1 домен",
+            DomainPickerCountMany: "Доменов: %d",
+            Attachments: "Вложения",
+            AttachmentDownload: "Скачать вложение"
+        };
+    </script>
+    <script>
+        (function () {
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const path = window.location.pathname;
+
+                
+                
+                if (params.get('error') === 'unsupported_domain') {
+                    const badDomain = (params.get('domain') || '').trim().toLowerCase();
+                    const stored = localStorage.getItem('cleantempmail_address');
+                    if (stored && stored.split('@')[1]?.toLowerCase() === badDomain) localStorage.removeItem('cleantempmail_address');
+                    if ((localStorage.getItem('cleantempmail_locked_domain') || '').toLowerCase() === badDomain) localStorage.removeItem('cleantempmail_locked_domain');
+                    if ((localStorage.getItem('cleantempmail_fixed_domain_v2') || '').toLowerCase() === badDomain) localStorage.removeItem('cleantempmail_fixed_domain_v2');
+                    return;
+                }
+
+                
+                const isRootPath = path === '/' || path === '' || /^\/[a-z]{2}(-[a-zA-Z]{2})?\/?$/.test(path);
+
+                if (isRootPath && !window.location.hash && !params.get('domain')) {
+                    const savedEmail = localStorage.getItem('cleantempmail_address');
+                    const isValidSavedEmail = (email) => {
+                        if (!email || typeof email !== 'string' || email.length > 120) return false;
+                        
+                        const parts = email.split('@');
+                        return parts.length === 2 && parts[0].length > 0 && parts[1].length > 0 && !email.includes('/') && !email.includes(' ');
+                    };
+                    if (isValidSavedEmail(savedEmail)) {
+                        
+                        const basePath = path.endsWith('/') ? path.slice(0, -1) : path;
+                        window.location.replace(basePath + '/' + savedEmail);
+                    } else if (savedEmail) {
+                        localStorage.removeItem('cleantempmail_address');
+                    }
+                }
+            } catch (e) {
+                
+            }
+        })();
+    </script>
+</head>
+
+<body class="ct-page-shell">
+    
+    
+
+<nav class="navbar ct-navbar">
+    <div class="ct-navbar-start">
+        <a href="/ru/" class="logo gap-2 text-base-content">
+            <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="32" height="32" alt="CleanTempMail Logo" class="size-8">
+            <span>CleanTempMail</span>
+        </a>
+    </div>
+    <div class="ct-navbar-center nav-links">
+        <a href="/ru/statistics" class="ct-btn ct-btn-ghost ct-btn-sm">Статистика</a>
+        <a href="/ru/api" class="ct-btn ct-btn-ghost ct-btn-sm">API</a>
+        <a href="/ru/domains" class="ct-btn ct-btn-ghost ct-btn-sm">Домены</a>
+        <a href="/ru/news" class="ct-btn ct-btn-ghost ct-btn-sm">Новости</a>
+        <a href="/ru/blog" class="ct-btn ct-btn-ghost ct-btn-sm">Блог</a>
+        <a href="/ru/apps" class="app-center-link ct-btn ct-btn-ghost ct-btn-sm">Центр приложений</a>
+    </div>
+    <div class="ct-navbar-end nav-actions">
+        <div class="lang-dropdown">
+            <button type="button" class="lang-dropbtn ct-btn ct-btn-outline ct-btn-sm" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+                <span id="langIcon">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.546-3.131 1.567-4.374M12 21L12 3" />
+                    </svg>
+                </span>
+                <span id="langText">EN</span>
+                <span class="arrow">▼</span>
+            </button>
+            <div class="lang-dropdown-content" id="langMenu" role="menu"></div>
+        </div>
+        <button class="theme-toggle ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="toggleTheme()" title="Переключить светлую или тёмную тему" aria-label="Переключить светлую или тёмную тему">
+            <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mobile-menu-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Открыть меню" aria-expanded="false">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        </button>
+    </div>
+</nav>
+
+
+<div class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
+
+
+<div class="mobile-menu">
+    <div class="mobile-menu-header">
+        <div class="mobile-menu-title">Меню</div>
+        <button class="mobile-menu-close ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Закрыть меню">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+    </div>
+    <div class="mobile-nav-links">
+        <a href="/ru/">Главная</a>
+        <a href="/ru/statistics">Статистика</a>
+        <a href="/ru/api">API</a>
+        <a href="/ru/domains">Домены</a>
+        <a href="/ru/help">Помощь</a>
+        <a href="/ru/news">Новости</a>
+        <a href="/ru/blog">Блог</a>
+        <a href="/ru/apps">Центр приложений</a>
+        <div class="mobile-lang-menu">
+            <div class="mobile-lang-title">Язык</div>
+            <div class="mobile-lang-grid" id="mobileLangMenu"></div>
+        </div>
+    </div>
+</div>
+
+
+    
+    <main class="container ct-page-width home-shell" id="main-content">
+        <div class="home-start">
+        
+        <header class="home-hero">
+            <div class="ct-kicker ct-badge ct-badge-primary ct-badge-outline">CleanTempMail</div>
+            <h1 class="ct-display-title">Бесплатная временная почта без регистрации.</h1>
+            <p class="ct-lead">Мгновенно создавайте временную почту с выбором из 1243 доменов. Без регистрации, чистый ящик без спама.</p>
+            <div class="home-hero-links">
+                <a href="/ru/help" class="home-help-link">Помощь <span aria-hidden="true">↗</span></a>
+            </div>
+        </header>
+
+        <section class="mail-workspace" aria-label="Входящие">
+        
+        
+
+        <div class="control-panel">
+            <div class="email-card">
+                <div class="mailbox-heading">
+                    <div class="email-label">ТЕКУЩИЙ АДРЕС</div>
+                    <details class="history-card" id="mailboxHistory">
+                        <summary class="history-title">
+                            <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            <span>Недавние адреса</span>
+                            <svg class="history-chevron icon-svg" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m8 10 4 4 4-4"/></svg>
+                        </summary>
+                        <div class="history-popover">
+                            <div class="history-header">
+                                <span>Недавние адреса</span>
+                                <button type="button" class="history-clear ct-btn ct-btn-ghost ct-btn-xs" onclick="clearEmailHistory()">Очистить историю</button>
+                            </div>
+                            <div id="emailHistory" class="history-list">
+                                <div class="history-empty">История пока пуста</div>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+                <div class="mailbox-address-row">
+                    <button type="button" class="email-address" id="emailDisplay" aria-live="polite" dir="ltr" onclick="copyEmail()" title="Копировать">Создание...</button>
+                    <button type="button" class="email-copy-primary ct-btn ct-btn-primary ct-btn-sm" onclick="event.stopPropagation(); copyEmail()" title="Копировать">
+                        <svg class="icon-svg icon-svg-sm" viewBox="0 0 24 24" stroke-width="1.75" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 8.25H6.75A2.25 2.25 0 0 0 4.5 10.5v8.25A2.25 2.25 0 0 0 6.75 21h8.25a2.25 2.25 0 0 0 2.25-2.25V16.5M9 8.25V5.25A2.25 2.25 0 0 1 11.25 3h6A2.25 2.25 0 0 1 19.5 5.25v6a2.25 2.25 0 0 1-2.25 2.25h-3" />
+                        </svg>
+                        <span class="email-copy-label">Копировать</span>
+                    </button>
+                </div>
+                <div class="mailbox-domain-selection">
+                  <span class="mailbox-field-label" id="mailboxDomainLabel">Домены</span>
+                    <div class="email-domain-tools">
+                        <button type="button" class="email-domain-btn ct-btn ct-btn-sm" id="domainPickerButton" aria-haspopup="dialog" aria-expanded="false" aria-controls="domainPickerDropdown" aria-labelledby="mailboxDomainLabel currentDomainLabel" onclick="openDomainPicker(event)">
+                            <span id="currentDomainLabel" dir="auto">Случайный домен</span>
+                            <span class="domain-lock-badge" id="domainLockBadge" hidden aria-hidden="true"><svg class="icon-svg icon-svg-sm" viewBox="0 0 24 24" stroke-width="1.6"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+                            <svg class="domain-trigger-chevron icon-svg" viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m8 10 4 4 4-4"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="mailbox-mode-summary" id="mailboxModeSummary" hidden>
+                    <button type="button" id="fixedSuffixSummary" class="mailbox-mode-chip" hidden onclick="openMailboxOptions()">Сохранять суффикс</button>
+                    <button type="button" id="subdomainSummary" class="mailbox-mode-chip" hidden onclick="openMailboxOptions()">Использовать поддомены</button>
+                </div>
+                <div class="email-card-actions">
+                    <div class="action-bar">
+
+                        <button type="button" class="action-btn mailbox-random-action ct-btn" onclick="generateNewEmail()" title="Случайный">
+                            <span class="icon">
+                                <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                                </svg>
+                            </span>
+                            <span class="label">Случайный</span>
+                        </button>
+                        <button type="button" class="action-btn mailbox-custom-action ct-btn" onclick="toggleCustomPrefix()" aria-controls="customPrefixContainer" aria-expanded="false" title="Свой">
+                            <span class="icon">
+                                <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125" />
+                                </svg>
+                            </span>
+                            <span class="label">Свой</span>
+                        </button>
+                        <button type="button" class="action-btn ct-btn ct-btn-ghost" onclick="copyLink()" title="Ссылка">
+                            <span class="icon">
+                                <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+                                </svg>
+                            </span>
+                            <span class="label">Ссылка</span>
+                        </button>
+                    </div>
+                </div>
+
+            
+            <div class="custom-prefix-container" id="customPrefixContainer">
+                <div class="mailbox-custom-grid">
+                <div>
+                <label class="mailbox-field-label" for="customPrefix">Введите префикс ящика</label>
+                <div class="prefix-input-group">
+                    <input type="text" class="prefix-input ct-input" id="customPrefix" aria-label="Введите префикс ящика" placeholder="Введите префикс ящика" maxlength="20"
+                        autocomplete="off">
+                    <button class="prefix-submit-btn ct-btn ct-btn-primary" onclick="generateNewEmail()" aria-label="Использовать этот префикс">
+                        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m-6-6 6 6-6 6"/></svg>
+                    </button>
+                </div>
+                </div>
+                </div>
+                <label class="domain-fixed-toggle" title="Выбор домена меняет только текущий ящик. Включите сохранение суффикса, чтобы использовать его при генерации адресов."><input id="domainFixedToggle" type="checkbox" role="switch" onchange="toggleDomainLock(this.checked)"><span>Сохранять суффикс</span><small>Выбор домена меняет только текущий ящик. Включите сохранение суффикса, чтобы использовать его при генерации адресов.</small></label>
+            <div id="subdomainControls" class="subdomain-controls" hidden>
+                <label class="subdomain-toggle"><input id="useSubdomain" type="checkbox" role="switch" onchange="applySubdomain(this.checked)"><span>Использовать поддомены</span><small id="subdomainRoot" dir="ltr"></small></label>
+                <div id="subdomainFields" hidden>
+                    <label for="subdomainPrefix">Префикс поддомена</label>
+                    <div class="subdomain-inputs">
+                        <input id="subdomainPrefix" class="ct-input" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="63" placeholder="mail" oninput="updateSubdomainApplyButton()" onkeydown="if(event.key==='Enter'){event.preventDefault();applyEditedSubdomain()}">
+                        <select id="subdomainChoices" class="ct-input" aria-label="Префикс поддомена" onchange="updateSubdomainApplyButton()" hidden></select>
+                        <button id="subdomainApply" type="button" class="ct-btn ct-btn-primary ct-btn-sm" onclick="applyEditedSubdomain()" hidden>Использовать этот префикс</button>
+                        <button type="button" class="ct-btn ct-btn-sm" onclick="applySubdomain(true,true)">Случайный префикс поддомена</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+                <div class="copy-toast" id="copyFeedback" role="status" aria-live="polite">Скопировано</div>
+            </div>
+
+        </div>
+
+        
+        <div class="inbox-container">
+            <div class="inbox-header">
+                <div class="inbox-title">
+                    <span>
+                        <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M2.25 13.5h3.86a2.25 2.25 0 012.012 1.244l.256.512a2.25 2.25 0 002.013 1.244h3.218a2.25 2.25 0 002.013-1.244l.256-.512a2.25 2.25 0 012.013-1.244h3.859m-19.5.338V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18v-4.162c0-.224-.034-.447-.1-.661L19.24 5.338a2.25 2.25 0 00-2.15-1.588H6.911a2.25 2.25 0 00-2.15 1.588L2.35 13.177a2.25 2.25 0 00-.1.661z" />
+                        </svg>
+                    </span> Входящие
+                    <span class="connection-status" id="connectionStatus" title="Соединение прервано — повторное подключение…"></span>
+                </div>
+                <div class="inbox-controls">
+                    <div class="inbox-actions">
+                        <button type="button" class="inbox-action-btn notification-btn ct-btn ct-btn-ghost ct-btn-sm" id="notificationToggle"
+                            onclick="toggleNotifications()" title="Включить уведомления на рабочем столе">
+                            <span class="notification-icon">
+                                
+                                <svg class="icon-svg notification-enabled" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
+                                </svg>
+                                
+                                <svg class="icon-svg notification-disabled is-hidden" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M9.143 17.082a24.248 24.248 0 003.844.148m-3.844-.148a23.856 23.856 0 01-5.455-1.31 8.964 8.964 0 002.3-5.542m3.155 6.852a3 3 0 005.667 1.97m1.965-2.277L21 21m-4.225-4.225a23.81 23.81 0 003.536-1.003A8.967 8.967 0 0118 9.75V9A6 6 0 006.53 6.53m10.245 10.245L6.53 6.53M3 3l3.53 3.53" />
+                                </svg>
+                            </span>
+                        </button>
+                        <button type="button" class="inbox-action-btn refresh-btn ct-btn ct-btn-ghost ct-btn-sm" onclick="refreshInbox()">
+                            <span class="refresh-icon">
+                                <svg class="icon-svg icon-svg-sm" viewBox="0 0 24 24" stroke-width="1.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                                </svg>
+                            </span>
+                            Обновить
+                        </button>
+                        <button type="button" class="inbox-action-btn danger ct-btn ct-btn-ghost ct-btn-sm text-error"
+                            onclick="clearInbox()">Очистить</button>
+                    </div>
+                    <div class="notification-feedback" id="notificationFeedback"></div>
+                </div>
+            </div>
+
+            <div id="emailPrivacySettings" class="email-privacy-settings">
+                <label class="email-privacy-heading">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></svg>
+                    <span class="email-privacy-title">Защита от отслеживания</span>
+                    <span class="email-privacy-session">На время сеанса браузера</span>
+                    <input type="checkbox" role="switch" class="email-privacy-toggle" aria-label="Защита от отслеживания" checked disabled>
+                </label>
+            </div>
+
+            <ul class="email-list" id="emailList">
+                <li class="empty-state">
+                    <div class="empty-icon-container">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                        </svg>
+                    </div>
+                    <h3>Ящик пуст</h3>
+                    <p>Ожидание писем...</p>
+                </li>
+            </ul>
+        </div>
+        </section>
+
+
+
+
+        </div>
+
+        <section class="home-api-promo ct-content-card" aria-labelledby="home-api-title">
+            <div>
+                <p class="api-section-eyebrow">Цены на API</p>
+                <h2 id="home-api-title">Автоматизируйте тестирование писем с API временной почты</h2>
+                <p>Проверяйте письма регистрации, процессы подтверждения и вложения с собственным ключом API. Выберите фиксированную квоту запросов и оплатите один раз, без подписки.</p>
+            </div>
+            <a href="/ru/api#api-plans" class="ct-btn ct-btn-primary">Цены на API <span aria-hidden="true">→</span></a>
+        </section>
+
+
+        <section class="home-secondary-grid">
+        
+        <div class="domain-card">
+            <div class="domain-card-header">
+                <div>
+                    <h2>Свой домен</h2>
+                    <p>Настройте MX запись на <strong>mail.cleantempmail.com</strong>, затем добавьте домен здесь.</p>
+                </div>
+                <div class="domain-card-icon">
+                    <svg class="icon-svg" viewBox="0 0 24 24"
+                        stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M16.5 12a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zm0 0c0 1.657 1.007 3 2.25 3S21 13.657 21 12a9 9 0 10-2.636 6.364M16.5 12V8.25" />
+                    </svg>
+                </div>
+            </div>
+            <form id="domainRequestForm" class="domain-form">
+                <div class="domain-input-group">
+                    <input class="ct-input" type="text" id="domainInput" aria-label="напр. example.com" placeholder="напр. example.com" autocomplete="off"
+                        required>
+                    <button type="submit" class="ct-btn ct-btn-primary">Добавить домен</button>
+                </div>
+                <p class="domain-hint">Система проверяет MX записи в реальном времени.</p>
+                <div id="domainFeedback" class="domain-feedback" role="alert"></div>
+            </form>
+        </div>
+
+        
+        <div class="password-card">
+            <div class="password-card-header">
+                <div>
+                    <h2>Инструменты конфиденциальности</h2>
+                    <p>Генерируйте надежные пароли и случайные имена для защиты конфиденциальности при регистрации.</p>
+                </div>
+                <div class="password-card-icon">
+                    <svg class="icon-svg" viewBox="0 0 24 24"
+                        stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
+                    </svg>
+                </div>
+            </div>
+
+            
+            <div class="name-generator-section">
+                <div class="name-greeting">
+                    <span class="greeting-text">Привет,</span>
+                    <button type="button" class="random-name" id="randomName" onclick="copyRandomName()"
+                        title="Нажмите, чтобы скопировать">Joe Smith</button>
+                    <button class="name-refresh-btn ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="generateRandomName()" title="Сгенерировать новое имя">
+                        <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                        </svg>
+                    </button>
+                    <div class="copy-toast" id="nameCopyFeedback">Скопировано</div>
+                </div>
+                <div class="name-hint">Случайное английское имя для вашего временного аккаунта — нажмите, чтобы скопировать</div>
+            </div>
+
+            
+            <div class="password-display-container">
+                <div class="password-display" id="passwordDisplay">Создание...</div>
+                <button class="password-copy-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="copyPassword()" title="Копировать">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+                    </svg>
+                </button>
+                <div class="copy-toast" id="pwdCopyFeedback">Скопировано</div>
+            </div>
+
+            <div class="password-controls">
+                <div class="password-length-control">
+                    <label for="pwdLength">Длина: <span id="pwdLengthVal">16</span></label>
+                    <input class="ct-range ct-range-primary ct-range-sm" type="range" id="pwdLength" min="8" max="32" value="16"
+                        oninput="updatePwdLength(this.value)">
+                </div>
+                <button type="button" class="password-generate-btn ct-btn ct-btn-primary" onclick="generatePassword()">
+                    <span class="icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                        </svg>
+                    </span>
+                    <span class="label">Генерировать</span>
+                </button>
+            </div>
+        </div>
+        </section>
+
+        
+        <div class="features-section">
+            <h2 class="section-title">Почему CleanTempMail?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Огромный выбор доменов</h3>
+                    <p class="feature-desc">Выбирайте из 1243&#43; премиум доменов. Высокая доставляемость писем.</p>
+                    <a class="content-read-link" href="/ru/domains">Посмотреть весь список доменов</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Анонимно и безопасно</h3>
+                    <p class="feature-desc">Без регистрации. Письма удаляются автоматически через 1 дней.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Авто-обновление</h3>
+                    <p class="feature-desc">Письма появляются мгновенно без перезагрузки страницы.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24"
+                            stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Доступно везде</h3>
+                    <p class="feature-desc">Доступ к почте с любого устройства.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    
+    <div class="comparison-section">
+        <h2 class="section-title">CleanTempMail vs Другие</h2>
+        <div class="comparison-container">
+            <div class="comparison-table">
+                <div class="comp-header">
+                    <div class="comp-cell feature-col"></div>
+                    <div class="comp-cell gpt-col">
+                        <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="22" height="22" alt="CleanTempMail" class="comp-logo">
+                        <span>CleanTempMail</span>
+                    </div>
+                    <div class="comp-cell other-col">Другие сервисы</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">Выбор доменов</div>
+                    <div class="comp-cell gpt-col highlight">Огромный выбор (Больше чем у платных)</div>
+                    <div class="comp-cell other-col">Мало (Обычно &lt; 10)</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">Прямая ссылка</div>
+                    <div class="comp-cell gpt-col highlight">Поддерживается (напр. /<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="66131503142602090b070f084805090b">[email&#160;protected]</a>)</div>
+                    <div class="comp-cell other-col">Нет</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">Цена</div>
+                    <div class="comp-cell gpt-col highlight">100% Бесплатно</div>
+                    <div class="comp-cell other-col">Платно / Freemium</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">Приватность</div>
+                    <div class="comp-cell gpt-col highlight">Без личных данных</div>
+                    <div class="comp-cell other-col">Разное</div>
+                </div>
+                <div class="comp-row">
+                    <div class="comp-cell feature-col">API Доступ</div>
+                    <div class="comp-cell gpt-col highlight">Разовые пакеты запросов</div>
+                    <div class="comp-cell other-col">Платно / Закрыто</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="faq-section">
+        <h2 class="section-title">Частые вопросы</h2>
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary class="faq-question">Что такое временная почта?</summary>
+                <div class="faq-answer">Это краткосрочный адрес для получения писем без раскрытия личности. Помогает избежать спама.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Как долго хранятся письма?</summary>
+                <div class="faq-answer">Все письма хранятся только 1 дней. Затем они удаляются навсегда.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Можно ли использовать свой домен?</summary>
+                <div class="faq-answer">Да! Направьте MX записи на наш сервер и добавьте домен в разделе &#39;Свой домен&#39;.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Это бесплатно?</summary>
+                <div class="faq-answer">Да, CleanTempMail на 100% бесплатен, поддерживается ненавязчивой рекламой.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Для чего используют?</summary>
+                <div class="faq-answer">QA тестирование, регистрации в соцсетях, временные подписки и защита от спама.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Защищена ли моя приватность?</summary>
+                <div class="faq-answer">Да. Регистрация не нужна, мы не отслеживаем вашу активность, а письма удаляются автоматически после срока хранения. Мы не продаём и не передаём данные третьим лицам, не записываем IP-адреса и используем HTTPS для всех соединений.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Можно ли отправлять письма с временного адреса?</summary>
+                <div class="faq-answer">CleanTempMail только принимает письма: это предотвращает злоупотребления и спам. Для отправки используйте основного почтового провайдера. Наш сервис защищает ваш основной ящик при регистрации на сайтах и получении кодов подтверждения.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Есть ли API для разработчиков?</summary>
+                <div class="faq-answer">Да. REST API позволяет создавать адреса, читать письма и управлять ящиками. Попробуйте общий тестовый ключ с ограничениями или купите независимый API-ключ с фиксированной квотой. Актуальные тарифы и документация — на странице API.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Работает ли сервис на мобильных устройствах?</summary>
+                <div class="faq-answer">Да, адаптивный CleanTempMail работает на смартфонах, планшетах и других устройствах. Его можно установить на главный экран как прогрессивное веб-приложение (PWA) для быстрого доступа без загрузки из магазина приложений.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Почему некоторые письма не приходят?</summary>
+                <div class="faq-answer">Некоторые сайты блокируют известные домены временной почты. Если письма не приходят, выберите другой домен из нашего большого списка или подключите собственный. Проверьте правильность адреса ящика и обновите страницу.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Чем временная почта отличается от обычной?</summary>
+                <div class="faq-answer">Обычная почта связана с вашей личностью и хранит письма бессрочно, что повышает риск спама и утечек. Временная почта анонимна, не требует личных данных и автоматически удаляет всё по истечении срока хранения, защищая приватность и чистоту ящика.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Можно ли восстановить удалённые письма?</summary>
+                <div class="faq-answer">Нет. Удалённые вручную или автоматически после срока хранения письма безвозвратно удаляются с серверов ради вашей приватности. Сохраните нужную информацию до удаления.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Безопасно ли получать коды подтверждения?</summary>
+                <div class="faq-answer">Да, это частый сценарий: CleanTempMail подходит для кодов подтверждения, ссылок сброса пароля и писем подтверждения с сайтов. Но любой, кто знает временный адрес, может читать входящие письма, поэтому не используйте его для важных конфиденциальных аккаунтов.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Сколько адресов можно создать?</summary>
+                <div class="faq-answer">Количество не ограничено! Создавайте сколько угодно бесплатных временных адресов. Они работают независимо; можно менять домены, чтобы улучшить доставку и обойти блокировку домена конкретным сайтом.</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question">Чем CleanTempMail отличается от других сервисов?</summary>
+                <div class="faq-answer">CleanTempMail предлагает большой выбор доменов, поддержку собственных доменов и временные ящики без регистрации. Сайт бесплатен; разработчики могут покупать API-ключи с фиксированной квотой запросов для автоматизации.</div>
+            </details>
+        </div>
+    </div>
+    <div class="domain-picker-dropdown" id="domainPickerDropdown" hidden role="dialog" aria-label="Выбрать домен">
+        <div class="domain-search-wrap">
+            <input type="search" id="domainSearchInput" aria-label="Поиск среди 1000&#43; доменов" class="domain-search-input ct-input w-full" placeholder="Поиск среди 1000&#43; доменов" autocomplete="off" autocapitalize="none" spellcheck="false" data-1p-ignore data-lpignore="true">
+            <button type="button" class="domain-picker-close ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="closeDomainPicker(true)" aria-label="Закрыть"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg></button>
+        </div>
+        <div class="domain-tabs-row">
+            <div class="domain-tabs" id="domainTabs" role="group" aria-label="Выбрать домен">
+                <button type="button" class="domain-tab active ct-tab" data-tab="all" aria-pressed="true">Все</button>
+                <button type="button" class="domain-tab ct-tab" data-tab="recent" aria-pressed="false">Недавние</button>
+                <button type="button" class="domain-tab ct-tab" data-tab="favorites" aria-pressed="false">Избранные</button>
+            </div>
+            <div class="domain-picker-status" id="domainPickerStatus" role="status"></div>
+        </div>
+        <div class="domain-picker-list" id="domainPickerList" role="list" aria-label="Выбрать домен"></div>
+        <button type="button" class="domain-random-option" onclick="clearDomainLockFromPicker()">Случайный домен</button>
+    </div>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/email-content.js"></script>
+    <script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/browser-session.js"></script>
+    <script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/app.js"></script>
+    
+<script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/main.js"></script>
+
+    
+    <script>
+        (function () {
+            let loaded = false;
+            function loadAdSense() {
+                if (loaded) return;
+                loaded = true;
+                const script = document.createElement('script');
+                script.async = true;
+                script.crossOrigin = 'anonymous';
+                script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8899008074121436';
+                document.head.appendChild(script);
+            }
+            window.addEventListener('load', function () {
+                if ('requestIdleCallback' in window) {
+                    window.requestIdleCallback(loadAdSense, { timeout: 2500 });
+                } else {
+                    window.setTimeout(loadAdSense, 1200);
+                }
+            }, { once: true });
+        })();
+    </script>
+    
+    
+<footer class="footer">
+    <div class="footer-shell">
+        <div class="footer-main">
+            <a href="/ru/" class="footer-brand" aria-label="CleanTempMail · Главная">
+                <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="26" height="26" alt="" aria-hidden="true">
+                <span>CleanTempMail</span>
+            </a>
+
+            <nav class="footer-links" aria-label="Навигация в подвале">
+                <a href="/ru/api" class="footer-link">Цены на API</a>
+                <a href="/ru/help" class="footer-link">Помощь</a>
+                <a href="/ru/about" class="footer-link">О нас</a>
+                <a href="/ru/contact" class="footer-link">Контакты</a>
+                <a href="/ru/terms" class="footer-link">Условия</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/cleantempmail" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="GitHub" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://apps.apple.com/app/cleantempmail/id6804115132" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Приложение iOS · App Store" aria-label="Приложение iOS · App Store">
+                    <svg class="platform-app-store-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6.4 17.5 13.2 5.7M10.8 5.7l6.8 11.8M5.4 14.5h13.2" />
+                    </svg>
+                </a>
+                <a href="https://chrome.google.com/webstore/detail/ckdnbgkaiffdkkgfplbbicegcbakimdg" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Расширение Chrome" aria-label="Расширение Chrome">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-3.952 6.848a12.014 12.014 0 0 0 9.752-5.666A11.986 11.986 0 0 0 24 12c0-.262-.015-.522-.035-.78H15.18a5.398 5.398 0 0 1 .093 1.416zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">&copy; 2026 CleanTempMail. Все права защищены.</div>
+            <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc"
+                data-businessunit-id="6938b689fde29e408a4d6345" data-style-height="52px" data-style-width="160px"
+                data-token="4fb4556a-9479-4897-a786-e44fb06d1dbc">
+                <a href="https://www.trustpilot.com/review/cleantempmail.com" target="_blank" rel="noopener">Trustpilot</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/static/js/sw.js', { updateViaCache: 'none' })
+                    .then(registration => {
+                        registration.update().catch(() => {});
+                    })
+                    .catch(err => {
+                        
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>

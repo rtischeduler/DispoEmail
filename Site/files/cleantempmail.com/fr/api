@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+
+<head>
+    
+<meta charset="UTF-8">
+<script>
+(function(){var t='corporate';try{var saved=localStorage.getItem('cleantempmail_theme');if(saved==='dark'||saved==='business')t='business'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Tarifs de l’API Temp Mail et clés à paiement unique | CleanTempMail</title>
+<meta name="description" content="Achetez une clé API Temp Mail avec un quota fixe de requêtes. Automatisez les tests de vérification par e-mail, le contrôle des boîtes de réception et des pièces jointes. Paiement unique, sans abonnement.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Équipe CleanTempMail">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanTempMail">
+<meta property="og:locale" content="fr">
+<meta property="og:url" content="https://cleantempmail.com/fr/api">
+<meta property="og:title" content="Tarifs de l’API Temp Mail et clés à paiement unique | CleanTempMail">
+<meta property="og:description" content="Achetez une clé API Temp Mail avec un quota fixe de requêtes. Automatisez les tests de vérification par e-mail, le contrôle des boîtes de réception et des pièces jointes. Paiement unique, sans abonnement.">
+<meta property="og:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta property="og:image:alt" content="CleanTempMail temporary email service">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://cleantempmail.com/fr/api">
+<meta name="twitter:title" content="Tarifs de l’API Temp Mail et clés à paiement unique | CleanTempMail">
+<meta name="twitter:description" content="Achetez une clé API Temp Mail avec un quota fixe de requêtes. Automatisez les tests de vérification par e-mail, le contrôle des boîtes de réception et des pièces jointes. Paiement unique, sans abonnement.">
+<meta name="twitter:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta name="twitter:image:alt" content="CleanTempMail temporary email service">
+
+<link rel="canonical" href="https://cleantempmail.com/fr/api">
+<link rel="alternate" type="text/markdown" href="https://cleantempmail.com/llms-full.txt">
+<link rel="stylesheet" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/css/ui.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/apple-touch-icon.png">
+
+
+
+<link rel="alternate" hreflang="de" href="https://cleantempmail.com/de/api" />
+
+<link rel="alternate" hreflang="en" href="https://cleantempmail.com/api" />
+
+<link rel="alternate" hreflang="es" href="https://cleantempmail.com/es/api" />
+
+<link rel="alternate" hreflang="fr" href="https://cleantempmail.com/fr/api" />
+
+<link rel="alternate" hreflang="id" href="https://cleantempmail.com/id/api" />
+
+<link rel="alternate" hreflang="nl" href="https://cleantempmail.com/nl/api" />
+
+<link rel="alternate" hreflang="pt" href="https://cleantempmail.com/pt/api" />
+
+<link rel="alternate" hreflang="ru" href="https://cleantempmail.com/ru/api" />
+
+<link rel="alternate" hreflang="x-default" href="https://cleantempmail.com/api" />
+
+
+
+    <meta name="referrer" content="no-referrer">
+    <script type="application/ld+json">{"@context":"https://schema.org","@id":"https://cleantempmail.com/fr/api#api-service","@type":["Service","WebAPI"],"description":"Achetez une clé API Temp Mail avec un quota fixe de requêtes. Automatisez les tests de vérification par e-mail, le contrôle des boîtes de réception et des pièces jointes. Paiement unique, sans abonnement.","documentation":"https://cleantempmail.com/fr/api","hasOfferCatalog":{"@type":"OfferCatalog","itemListElement":[{"@type":"Offer","description":"Starter — 10 000 Requêtes API. Sans limite quotidienne. Quota à achat unique · sans abonnement","itemOffered":{"@type":"Service","description":"Starter — 10 000 Requêtes API. Sans limite quotidienne. Quota à achat unique · sans abonnement","name":"Starter — 10 000 Requêtes API"},"name":"Starter — 10 000 Requêtes API","price":"3.00","priceCurrency":"USD","url":"https://cleantempmail.com/fr/api#api-plan-starter"},{"@type":"Offer","description":"Growth — 50 000 Requêtes API. Sans limite quotidienne. Quota à achat unique · sans abonnement","itemOffered":{"@type":"Service","description":"Growth — 50 000 Requêtes API. Sans limite quotidienne. Quota à achat unique · sans abonnement","name":"Growth — 50 000 Requêtes API"},"name":"Growth — 50 000 Requêtes API","price":"12.00","priceCurrency":"USD","url":"https://cleantempmail.com/fr/api#api-plan-growth"},{"@type":"Offer","description":"Pro — 200 000 Requêtes API. Sans limite quotidienne. Quota à achat unique · sans abonnement","itemOffered":{"@type":"Service","description":"Pro — 200 000 Requêtes API. Sans limite quotidienne. Quota à achat unique · sans abonnement","name":"Pro — 200 000 Requêtes API"},"name":"Pro — 200 000 Requêtes API","price":"39.00","priceCurrency":"USD","url":"https://cleantempmail.com/fr/api#api-plan-pro"},{"@type":"Offer","description":"Business — 1 000 000 Requêtes API. Sans limite quotidienne. Quota à achat unique · sans abonnement","itemOffered":{"@type":"Service","description":"Business — 1 000 000 Requêtes API. Sans limite quotidienne. Quota à achat unique · sans abonnement","name":"Business — 1 000 000 Requêtes API"},"name":"Business — 1 000 000 Requêtes API","price":"149.00","priceCurrency":"USD","url":"https://cleantempmail.com/fr/api#api-plan-business"}],"name":"Acheter une clé API à paiement unique"},"name":"Tarifs de l’API Temp Mail et clés à paiement unique","provider":{"@type":"Organization","name":"CleanTempMail","url":"https://cleantempmail.com"},"termsOfService":"https://cleantempmail.com/fr/terms","url":"https://cleantempmail.com/fr/api"}</script>
+</head>
+
+<body class="ct-page-shell api-page">
+    
+
+<nav class="navbar ct-navbar">
+    <div class="ct-navbar-start">
+        <a href="/fr/" class="logo gap-2 text-base-content">
+            <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="32" height="32" alt="CleanTempMail Logo" class="size-8">
+            <span>CleanTempMail</span>
+        </a>
+    </div>
+    <div class="ct-navbar-center nav-links">
+        <a href="/fr/statistics" class="ct-btn ct-btn-ghost ct-btn-sm">Stats</a>
+        <a href="/fr/api" class="ct-btn ct-btn-ghost ct-btn-sm">API</a>
+        <a href="/fr/domains" class="ct-btn ct-btn-ghost ct-btn-sm">Domaines</a>
+        <a href="/fr/news" class="ct-btn ct-btn-ghost ct-btn-sm">Actualités</a>
+        <a href="/fr/blog" class="ct-btn ct-btn-ghost ct-btn-sm">Blog (articles)</a>
+        <a href="/fr/apps" class="app-center-link ct-btn ct-btn-ghost ct-btn-sm">Centre d’applications</a>
+    </div>
+    <div class="ct-navbar-end nav-actions">
+        <div class="lang-dropdown">
+            <button type="button" class="lang-dropbtn ct-btn ct-btn-outline ct-btn-sm" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+                <span id="langIcon">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.546-3.131 1.567-4.374M12 21L12 3" />
+                    </svg>
+                </span>
+                <span id="langText">EN</span>
+                <span class="arrow">▼</span>
+            </button>
+            <div class="lang-dropdown-content" id="langMenu" role="menu"></div>
+        </div>
+        <button class="theme-toggle ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="toggleTheme()" title="Passer au thème clair ou sombre" aria-label="Passer au thème clair ou sombre">
+            <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mobile-menu-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Ouvrir le menu" aria-expanded="false">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        </button>
+    </div>
+</nav>
+
+
+<div class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
+
+
+<div class="mobile-menu">
+    <div class="mobile-menu-header">
+        <div class="mobile-menu-title">Menu</div>
+        <button class="mobile-menu-close ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Fermer le menu">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+    </div>
+    <div class="mobile-nav-links">
+        <a href="/fr/">Accueil</a>
+        <a href="/fr/statistics">Stats</a>
+        <a href="/fr/api">API</a>
+        <a href="/fr/domains">Domaines</a>
+        <a href="/fr/help">Aide</a>
+        <a href="/fr/news">Actualités</a>
+        <a href="/fr/blog">Blog (articles)</a>
+        <a href="/fr/apps">Centre d’applications</a>
+        <div class="mobile-lang-menu">
+            <div class="mobile-lang-title">Langue</div>
+            <div class="mobile-lang-grid" id="mobileLangMenu"></div>
+        </div>
+    </div>
+</div>
+
+
+    <header class="api-hero ct-page-hero">
+        <div class="api-hero-copy">
+            <span class="api-hero-kicker">API de messagerie temporaire abordable</span>
+            <h1 class="ct-display-title">Des clés API Temp Mail pour automatiser vos tests d’e-mails</h1>
+            <p class="ct-lead">Générez des adresses e-mail temporaires, recevez des messages et téléchargez des pièces jointes via une API REST. Achetez votre propre clé API avec un quota fixe de requêtes pour vos processus de QA et de CI/CD. Payez une seule fois, sans abonnement.</p>
+        </div>
+        <div class="api-hero-actions">
+            <a href="#api-plans" class="ct-btn ct-btn-primary">Acheter une clé API à paiement unique</a>
+            <a href="#api-reference" class="ct-btn ct-btn-outline">Documentation API</a>
+            <a href="#api-quota" class="api-hero-quota-link">Vérifier le quota <span aria-hidden="true">↓</span></a>
+        </div>
+    </header>
+
+    <main class="api-container api-commerce-container ct-page-width public-page-content">
+        <section id="api-purchase-result" class="api-purchase-result ct-content-card is-hidden" aria-live="polite">
+            <div class="api-purchase-icon" aria-hidden="true">
+                <svg class="api-purchase-icon-pending" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>
+                <svg class="api-purchase-icon-success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8 12 2.5 2.5L16 9"/></svg>
+                <svg class="api-purchase-icon-error" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5M12 16h.01"/></svg>
+            </div>
+            <div class="api-purchase-copy">
+                <p class="api-section-eyebrow" id="api-purchase-eyebrow">Quota à achat unique · sans abonnement</p>
+                <h2 id="api-purchase-title">Paiement en cours</h2>
+                <p id="api-purchase-description">Stripe confirme votre paiement. Cette page se mettra à jour automatiquement.</p>
+                <div id="api-purchase-key-wrap" class="api-issued-key is-hidden">
+                    <span>Votre clé API</span>
+                    <div class="api-issued-key-row">
+                        <code dir="ltr" id="api-purchase-key"></code>
+                        <button type="button" id="api-purchase-copy-btn" class="ct-btn ct-btn-primary ct-btn-sm">Copier la clé API</button>
+                    </div>
+                    <p class="api-security-note">Enregistrez cette clé maintenant. Le lien privé de récupération reste accessible pendant 90 jours, mais la clé ne peut pas être régénérée.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="api-plans" class="content-card ct-content-card api-store-card">
+            <div class="api-commerce-heading">
+                <div>
+                    <p class="api-section-eyebrow">API de messagerie temporaire abordable</p>
+                    <h2>Tarifs de l’API Temp Mail</h2>
+                    <p>Achetez une nouvelle clé API avec un nombre fixe de requêtes. Chaque clé est indépendante, sans renouvellement automatique ni recharge possible.</p>
+                </div>
+                <span class="api-one-time-badge">Quota à achat unique · sans abonnement</span>
+            </div>
+            <div id="api-plans-state" class="api-inline-state is-hidden" role="status">Chargement des offres API…</div>
+            <div id="api-plans-grid" class="api-plans-grid" aria-live="polite">
+                
+                <article id="api-plan-starter" class="api-plan-card is-featured">
+                    <div class="api-plan-top">
+                        <h3>Starter</h3>
+                        <span class="api-plan-featured">Populaire</span>
+                    </div>
+                    <div class="api-plan-price" dir="ltr">USD 3,00</div>
+                    <div class="api-plan-quota"><strong>10 000</strong><span>Requêtes API</span></div>
+                    <p class="api-plan-daily">Sans limite quotidienne</p>
+                    <button type="button" data-api-plan-id="starter" class="ct-btn ct-btn-primary api-plan-button">Acheter cette clé</button>
+                </article>
+                
+                <article id="api-plan-growth" class="api-plan-card is-featured">
+                    <div class="api-plan-top">
+                        <h3>Growth</h3>
+                        <span class="api-plan-featured">Populaire</span>
+                    </div>
+                    <div class="api-plan-price" dir="ltr">USD 12,00</div>
+                    <div class="api-plan-quota"><strong>50 000</strong><span>Requêtes API</span></div>
+                    <p class="api-plan-daily">Sans limite quotidienne</p>
+                    <button type="button" data-api-plan-id="growth" class="ct-btn ct-btn-primary api-plan-button">Acheter cette clé</button>
+                </article>
+                
+                <article id="api-plan-pro" class="api-plan-card is-featured">
+                    <div class="api-plan-top">
+                        <h3>Pro</h3>
+                        <span class="api-plan-featured">Populaire</span>
+                    </div>
+                    <div class="api-plan-price" dir="ltr">USD 39,00</div>
+                    <div class="api-plan-quota"><strong>200 000</strong><span>Requêtes API</span></div>
+                    <p class="api-plan-daily">Sans limite quotidienne</p>
+                    <button type="button" data-api-plan-id="pro" class="ct-btn ct-btn-primary api-plan-button">Acheter cette clé</button>
+                </article>
+                
+                <article id="api-plan-business" class="api-plan-card is-featured">
+                    <div class="api-plan-top">
+                        <h3>Business</h3>
+                        <span class="api-plan-featured">Populaire</span>
+                    </div>
+                    <div class="api-plan-price" dir="ltr">USD 149,00</div>
+                    <div class="api-plan-quota"><strong>1 000 000</strong><span>Requêtes API</span></div>
+                    <p class="api-plan-daily">Sans limite quotidienne</p>
+                    <button type="button" data-api-plan-id="business" class="ct-btn ct-btn-primary api-plan-button">Acheter cette clé</button>
+                </article>
+                
+            </div>
+            <noscript><p class="api-inline-state">Activez JavaScript pour acheter une clé ou consulter son quota restant.</p></noscript>
+            <div class="api-purchase-notes">
+            <p class="api-usage-warning" role="note">Quota : chaque requête authentifiée vers une API protégée consomme immédiatement 1 requête. Générer une adresse, consulter une boîte même vide, lire un message, télécharger une pièce jointe, supprimer ou vider des messages et consulter les statistiques sont comptabilisés. Chaque interrogation compte séparément. Vérifier le quota restant et les opérations liées à l’achat ne consomment pas de quota.</p>
+            <p class="api-stripe-note">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M7 11V8a5 5 0 0 1 10 0v3" />
+                    <rect x="4" y="11" width="16" height="10" rx="2" />
+                </svg>
+                Le paiement est sécurisé par Stripe.
+            </p>
+            <p class="api-refund-note" role="note">Remboursements : les clés API sont des produits numériques à achat unique, délivrés immédiatement après paiement. Une fois la clé délivrée, l’achat n’est généralement pas remboursable, sauf obligation légale ou défaut technique vérifié empêchant la livraison.</p>
+            </div>
+        </section>
+
+        <section id="api-quota" class="content-card ct-content-card api-quota-card">
+            <div class="api-commerce-heading api-quota-heading">
+                <div>
+                    <p class="api-section-eyebrow">Votre clé API</p>
+                    <h2>Vérifier le quota d’une clé API</h2>
+                    <p id="api-quota-description">Saisissez la clé API complète. Elle est envoyée dans l’en-tête X-API-Key et jamais dans l’URL.</p>
+                </div>
+            </div>
+            <form id="api-quota-form" class="api-quota-form" novalidate>
+                <label for="api-quota-key">Votre clé API</label>
+                <div class="api-quota-input-row">
+                    <input id="api-quota-key" dir="ltr" class="ct-input ct-input-bordered" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Saisissez votre clé API complète" aria-describedby="api-quota-description" required>
+                    <button type="button" id="api-quota-reveal" class="ct-btn ct-btn-ghost api-utility-button" aria-label="Afficher ou masquer la clé API" aria-controls="api-quota-key" aria-pressed="false">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" />
+                            <circle cx="12" cy="12" r="2.5" />
+                        </svg>
+                    </button>
+                    <button id="api-quota-submit" class="ct-btn ct-btn-primary" type="submit">Vérifier le quota</button>
+                </div>
+            </form>
+            <div id="api-quota-message" class="api-inline-state is-hidden" role="status"></div>
+            <div id="api-quota-result" class="api-quota-result is-hidden" aria-live="polite">
+                <div class="api-quota-result-head">
+                    <code id="api-quota-masked-key"></code>
+                    <span id="api-quota-status" class="api-status-pill"></span>
+                </div>
+                <div class="api-quota-stats">
+                    <div>
+                        <span>Restant</span>
+                        <strong id="api-quota-remaining">—</strong>
+                    </div>
+                    <div>
+                        <span>Total utilisé</span>
+                        <strong id="api-quota-used">—</strong>
+                    </div>
+                    <div>
+                        <span>Aujourd’hui</span>
+                        <strong id="api-quota-today">—</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="api-evaluation-grid">
+        <section class="content-card ct-content-card api-use-cases" aria-labelledby="api-use-cases-title">
+            <h2 id="api-use-cases-title">Intégrez les contrôles d’e-mails à vos processus</h2>
+            <div class="api-use-case-grid">
+                <article><h3>Tests d’inscription et de vérification</h3><p>Créez une adresse temporaire pour tester votre propre application. Lisez les messages de vérification et extrayez les liens ou les codes de votre boîte de réception de test.</p></article>
+                <article><h3>CI/CD et tests de non-régression</h3><p>Utilisez des requêtes HTTP et des réponses JSON dans vos scripts de test pour vérifier la réception des e-mails lors des mises en production et des tests de non-régression.</p></article>
+                <article><h3>Contrôle des e-mails et des pièces jointes</h3><p>Examinez le contenu des messages et téléchargez les pièces jointes pour tester les e-mails transactionnels envoyés par votre application.</p></article>
+            </div>
+        </section>
+
+        <section id="api-buying-questions" class="content-card ct-content-card api-buyer-faq" aria-labelledby="api-buyer-faq-title">
+            <h2 id="api-buyer-faq-title">Questions sur les tarifs et l’achat de clés API</h2>
+            <details><summary>Puis-je essayer l’API avant d’acheter ?</summary><p>ct-test est une clé partagée à quota limité pour essayer les exemples. Son utilisation et son quota restant sont communs à tous et consultables via le point de terminaison des quotas. Utilisez une clé achetée en production.</p><a class="content-read-link" href="#api-quickstart">Démarrage rapide</a></details>
+            <details><summary>S’agit-il d’un abonnement ?</summary><p>Achetez une nouvelle clé API avec un nombre fixe de requêtes. Chaque clé est indépendante, sans renouvellement automatique ni recharge possible.</p></details>
+            <details><summary>Quelles requêtes sont décomptées de mon quota ?</summary><p>Une requête protégée consomme 1 requête dès l’authentification de la clé. Les boîtes vides, interrogations répétées et erreurs de traitement, comme un paramètre invalide ou un message absent, comptent aussi. La liste publique des domaines, la consultation des quotas et la facturation ne consomment pas de quota.</p></details>
+            <details><summary>Comment obtenir ma clé API après le paiement ?</summary><p>Une fois le paiement confirmé par Stripe, la page d’achat affiche votre nouvelle clé API. Conservez-la en lieu sûr. Vous pouvez la récupérer via votre lien privé pendant 90 jours.</p></details>
+            <details><summary>Puis-je obtenir un remboursement ?</summary><p>Remboursements : les clés API sont des produits numériques à achat unique, délivrés immédiatement après paiement. Une fois la clé délivrée, l’achat n’est généralement pas remboursable, sauf obligation légale ou défaut technique vérifié empêchant la livraison.</p></details>
+            <a href="#api-plans" class="ct-btn ct-btn-primary">Acheter une clé API à paiement unique</a>
+        </section>
+        </div>
+
+        <section id="api-reference" class="content-card ct-content-card api-reference-card">
+            <div class="api-reference-heading">
+                <p class="api-section-eyebrow">Documentation API</p>
+                <div class="api-reference-title-row">
+                    <h2>Documentation API</h2>
+                    <button id="api-copy-docs-button" type="button" class="ct-btn ct-btn-ghost api-utility-button api-copy-docs-button">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <rect x="8" y="8" width="11" height="11" rx="2" />
+                            <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" />
+                        </svg>
+                        <span>Copier toute la documentation</span>
+                    </button>
+                </div>
+                
+                <div class="api-reference-resources">
+                    <a class="api-guide-link" href="/guides">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v15M12 5C9 3 5 3 2 4v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Z"/></svg>
+                        <span>Guides pour développeurs</span>
+                        <span aria-hidden="true" class="api-guide-arrow">→</span>
+                    </a>
+                    <div class="api-ai-links" dir="ltr">
+                        <span class="api-ai-badge">AI</span>
+                        <a href="/llms.txt">llms.txt</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="/llms-full.txt">llms-full.txt</a>
+                        <span>(Markdown)</span>
+                    </div>
+                </div>
+                <p>Référence complète pour générer des adresses, recevoir des messages, télécharger des pièces jointes, gérer les boîtes, consulter les statistiques et vérifier les quotas. Copiez les exemples et adaptez-les avec votre clé API et les identifiants reçus.</p>
+            </div>
+
+            <div class="api-meta-grid">
+                <div class="meta-pill">
+                    <span class="pill-label">Clé de test</span>
+                    <code dir="ltr">ct-test</code>
+                </div>
+                <div class="meta-pill">
+                    <span class="pill-label">URL de base</span>
+                    <code dir="ltr">https://cleantempmail.com/api</code>
+                </div>
+            </div>
+
+            <div class="api-doc-layout">
+            <nav class="api-doc-nav" aria-label="Sections de la documentation API">
+                <a class="api-doc-section-link" href="#api-quickstart">Démarrage rapide</a>
+                <a class="api-doc-section-link" href="#api-authentication">Authentification et quota</a>
+                <a class="api-doc-section-link" href="#api-endpoints">Tous les points de terminaison</a>
+                <div class="api-endpoint-links">
+                    <a href="#api-subdomains">Utiliser les sous-domaines publics</a>
+                    <a href="#api-list-domains">Lister les domaines publics actifs</a>
+                    <a href="#api-generate-email">Générer une adresse e-mail temporaire</a>
+                    <a href="#api-list-emails">Lister les messages d’une boîte</a>
+                    <a href="#api-get-email">Récupérer un message complet</a>
+                    <a href="#api-download-attachment">Télécharger une pièce jointe</a>
+                    <a href="#api-delete-email">Supprimer un message</a>
+                    <a href="#api-clear-emails">Vider une boîte</a>
+                    <a href="#api-statistics">Endpoints statistiques</a>
+                    <a href="#api-check-quota">Vérifier le quota d’une clé API</a>
+                </div>
+                <a class="api-doc-section-link" href="#api-errors">Erreurs</a>
+            </nav>
+
+            <div class="api-doc-main">
+            <section id="api-quickstart" class="api-doc-section">
+                <p class="api-section-eyebrow">01 · Démarrage rapide</p>
+                <h3>Démarrage rapide</h3>
+                <p class="api-doc-lead">Aucune inscription de boîte n’est nécessaire. Obtenez gratuitement les domaines actifs, composez une adresse valide localement ou utilisez le générateur facultatif, puis interrogez cette adresse et traitez les messages reçus. Les exemples de requêtes et de réponses figurent dans la référence ci-dessous.</p>
+                <div class="api-workflow-grid">
+                    <article class="api-workflow-step">
+                        <span>1</span>
+                        <div>
+                            <h4>Obtenir les domaines actifs</h4>
+                            <p>Appelez /api/domains sans clé. Cet outil public ne consomme pas de quota.</p>
+                        </div>
+                    </article>
+                    <article class="api-workflow-step">
+                        <span>2</span>
+                        <div>
+                            <h4>Composer ou générer</h4>
+                            <p>Composez gratuitement une adresse valide prefix@active-domain en local, ou utilisez le générateur facultatif pour 1 requête.</p>
+                        </div>
+                    </article>
+                    <article class="api-workflow-step">
+                        <span>3</span>
+                        <div>
+                            <h4>Consulter la boîte de réception</h4>
+                            <p>Transmettez l’adresse complète à /api/emails. Une liste vide est une réponse réussie, pas une erreur.</p>
+                        </div>
+                    </article>
+                    <article class="api-workflow-step">
+                        <span>4</span>
+                        <div>
+                            <h4>Lire ou télécharger</h4>
+                            <p>Utilisez emails[].id pour lire un message et attachments[].id pour télécharger un fichier.</p>
+                        </div>
+                    </article>
+                </div>
+                <p class="api-doc-note api-doc-next-link"><a href="#api-generate-email">Comparer la composition locale et le générateur facultatif →</a></p>
+            </section>
+
+            <section id="api-subdomains" class="api-doc-section">
+                <h3>Utiliser les sous-domaines publics</h3>
+                <p class="api-doc-lead">Consultez le catalogue public : subdomains contient le domaine de base (domain), le support MX générique (wildcard) et les sous-domaines configurés (children).</p>
+                <pre dir="ltr" class="code-block"><code dir="ltr">curl 'https://cleantempmail.com/api/domains?offset=0&amp;limit=1000'</code></pre>
+                <pre dir="ltr" class="code-block"><code dir="ltr">{"subdomains":[
+  {"domain":"example.com","wildcard":true,"children":["mail.example.com"]},
+  {"domain":"example.org","wildcard":false,"children":["inbox.example.org"]}
+]}</code></pre>
+                <p class="api-doc-copy">wildcard=true permet un préfixe comme mail.example.com ; sinon, choisissez un nom dans children. Les MX du nom choisi doivent être valides ; un enregistrement DNS existant peut remplacer le joker.</p>
+                <p class="api-doc-copy">Dans POST /api/generate-email, domain reçoit le sous-domaine complet et prefix le nom avant @. Remplacez example.com par un domaine public compatible du catalogue.</p>
+                <pre dir="ltr" class="code-block"><code dir="ltr">curl -X POST 'https://cleantempmail.com/api/generate-email' \
+  -H 'X-API-Key: YOUR_API_KEY' \
+  -H 'Content-Type: application/json' \
+  --data '{"prefix":"demo","domain":"mail.example.com"}'
+
+curl 'https://cleantempmail.com/api/<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="345159555d58470b5159555d58095051595b7459555d581a514c55594458511a575b59">[email&#160;protected]</a>' \
+  -H 'X-API-Key: YOUR_API_KEY'</code></pre>
+                <p class="api-doc-copy">Pour lire ou supprimer les messages, utilisez l’adresse complète. Sans domain, seul le domaine de base est choisi au hasard. Un sous-domaine indépendant reste utilisable par son nom complet.</p>
+                <p class="api-doc-note">Les clés API acceptent uniquement les domaines publics. Les domaines privés et réservés aux membres GPTMail, y compris leurs sous-domaines, sont exclus.</p>
+            </section>
+
+            <section id="api-authentication" class="api-doc-section">
+                <p class="api-section-eyebrow">02 · Authentification et quota</p>
+                <h3>Authentification</h3>
+                <p class="api-doc-lead">Envoyez votre clé dans l’en-tête X-API-Key. Conservez les clés payantes sur votre serveur, sans les exposer dans le code du navigateur, les dépôts publics, les paramètres d’URL ou les journaux.</p>
+                <pre dir="ltr" class="code-block"><code dir="ltr">X-API-Key: YOUR_API_KEY</code></pre>
+                <div class="api-callout is-info">
+                    <strong>Clé de test partagée</strong>
+                    <p>ct-test est une clé partagée à quota limité pour essayer les exemples. Son utilisation et son quota restant sont communs à tous et consultables via le point de terminaison des quotas. Utilisez une clé achetée en production.</p>
+                </div>
+                <div class="api-callout is-danger">
+                    <strong>Quand le quota est consommé</strong>
+                    <p>Une requête protégée consomme 1 requête dès l’authentification de la clé. Les boîtes vides, interrogations répétées et erreurs de traitement, comme un paramètre invalide ou un message absent, comptent aussi. La liste publique des domaines, la consultation des quotas et la facturation ne consomment pas de quota.</p>
+                </div>
+
+                <h4>Structure des réponses JSON</h4>
+                <p class="api-doc-copy">Les points de terminaison JSON renvoient success avec data ou error. Les points protégés authentifiés incluent aussi l’objet usage actualisé. Le téléchargement de pièces jointes renvoie des données binaires à la place de cette structure JSON.</p>
+                <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": { "...": "endpoint-specific data" },
+  "usage": {
+    "daily_limit": 100,
+    "used_today": 7,
+    "remaining_today": 93,
+    "total_limit": 1000,
+    "total_used": 42,
+    "remaining_total": 958
+  }
+}</code></pre>
+                <p class="api-doc-note">Dans les champs de quota, une limite de 0 et un reste de -1 signifient illimité. Une clé achetée à paiement unique a normalement un total_limit positif.</p>
+            </section>
+
+            <section id="api-endpoints" class="api-doc-section">
+                <p class="api-section-eyebrow">03 · Tous les points de terminaison</p>
+                <h3>Endpoints essentiels</h3>
+                <p class="api-doc-lead">Les points de terminaison sont regroupés par opération. Chaque badge indique si une authentification réussie consomme du quota.</p>
+
+                <article id="api-list-domains" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/domains</code>
+                        <span class="api-cost is-free">Sans clé API · sans quota</span>
+                    </div>
+                    <h4>Lister les domaines publics actifs</h4>
+                    <p>Renvoie les domaines actuellement disponibles pour générer des adresses. Cet outil public ne nécessite aucune clé et ne consomme pas de quota. Les domaines privés GPTMail sont exclus.</p>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table">
+                            <thead><tr><th>Paramètre</th><th>Obligatoire</th><th>Description</th></tr></thead>
+                            <tbody>
+                                <tr><td><code dir="ltr">q</code></td><td>Facultatif</td><td>Filtre par sous-chaîne des noms de domaine, sans distinction de casse.</td></tr>
+                                <tr><td><code dir="ltr">offset</code></td><td>Facultatif</td><td>Nombre de domaines correspondants à ignorer. Valeur par défaut : 0.</td></tr>
+                                <tr><td><code dir="ltr">limit</code></td><td>Facultatif</td><td>Nombre de domaines à renvoyer. Valeur par défaut : 1000 ; maximum : 2000.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS "https://cleantempmail.com/api/domains?limit=100"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": {
+    "domains": ["domain-one.example", "domain-two.example"],
+    "total": 1832,
+    "offset": 0,
+    "limit": 100
+  }
+}</code></pre>
+                </article>
+
+                <article id="api-generate-email" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <span class="api-method is-post">POST</span>
+                        <code dir="ltr">/api/generate-email</code>
+                        <span class="api-cost">Clé API · 1 requête</span>
+                    </div>
+                    <h4>Générer une adresse e-mail temporaire</h4>
+                    <p>GET crée une adresse avec un préfixe généré et un domaine actif aléatoire. POST permet de choisir le préfixe, le domaine ou les deux. L’adresse finale est toujours renvoyée dans data.email.</p>
+                    <div class="api-callout is-info">
+                        <strong>Génération facultative : économisez du quota en composant l’adresse localement</strong>
+                        <p>Il n’est pas nécessaire d’appeler ce point de terminaison pour recevoir des messages. Après avoir obtenu un domaine actif via /api/domains, associez-le localement à un préfixe valide, par exemple <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="99e8f8b4ebecf7b4adabd9fdf6f4f8f0f7b4f6f7fcb7fce1f8f4e9f5fc">[email&#160;protected]</a>. Les messages reçus sont consultables normalement, sans consommation de quota pour composer l’adresse. Utilisez /api/generate-email uniquement pour faire choisir ou valider l’adresse par le service ; chaque appel consomme 1 requête.</p>
+                    </div>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table">
+                            <thead><tr><th>Champ JSON</th><th>Obligatoire</th><th>Description</th></tr></thead>
+                            <tbody>
+                                <tr><td><code dir="ltr">prefix</code></td><td>Facultatif</td><td>Nom de boîte avant @. Lettres, chiffres, points, tirets bas et tirets sont acceptés dans la limite de longueur configurée.</td></tr>
+                                <tr><td><code dir="ltr">domain</code></td><td>Facultatif</td><td>Domaine actif exact renvoyé par /api/domains. S’il est omis, le service en choisit un au hasard.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="api-example-block">
+                        <div class="api-example-label">Générer une adresse aléatoire</div>
+                        <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS \
+  -H "X-API-Key: ct-test" \
+  "https://cleantempmail.com/api/generate-email"</code></pre>
+                    </div>
+                    <div class="api-example-block">
+                        <div class="api-example-label">Générer une adresse avec un préfixe et un domaine personnalisés</div>
+                        <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X POST \
+  -H "X-API-Key: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  --data '{"prefix":"qa.user","domain":"your-active-domain.com"}' \
+  "https://cleantempmail.com/api/generate-email"</code></pre>
+                    </div>
+                    <p class="api-doc-note">Si le domaine demandé n’est plus actif, l’API renvoie HTTP 409 au lieu d’en choisir un autre silencieusement.</p>
+                </article>
+
+                <article id="api-list-emails" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/emails?email={address}</code>
+                        <span class="api-cost">Clé API · 1 requête</span>
+                    </div>
+                    <h4>Lister les messages d’une boîte</h4>
+                    <p>Renvoie jusqu’aux 500 messages les plus récents d’une adresse publique CleanTempMail. Une boîte nouvelle ou vide renvoie emails: [] et count: 0.</p>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table">
+                            <thead><tr><th>Paramètre</th><th>Obligatoire</th><th>Description</th></tr></thead>
+                            <tbody><tr><td><code dir="ltr">email</code></td><td>Oui</td><td>Adresse complète de la boîte, domaine inclus. Encodez cette valeur pour l’URL.</td></tr></tbody>
+                        </table>
+                    </div>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -G \
+  -H "X-API-Key: YOUR_API_KEY" \
+  --data-urlencode "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f3969e929a9fce929f968b809e9a879bc7c1b39290879a8596de979c9e929a9ddd968b929e839f96">[email&#160;protected]</a>" \
+  "https://cleantempmail.com/api/emails"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": {
+    "emails": [
+      {
+        "id": "66c123example",
+        "email_address": "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="01606d6479726c6875693533416062756877642c656e6c60686f2f6479606c716d64">[email&#160;protected]</a>",
+        "from_address": "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0576606b61607745607d64687569602b666a68">[email&#160;protected]</a>",
+        "subject": "Your verification code",
+        "content": "Your code is 123456",
+        "html_content": "&lt;p&gt;Your code is &lt;b&gt;123456&lt;/b&gt;&lt;/p&gt;",
+        "has_html": true,
+        "attachments": [
+          {
+            "id": "attachment-id",
+            "filename": "receipt.pdf",
+            "content_type": "application/pdf",
+            "size": 48231
+          }
+        ],
+        "timestamp": 1787702400,
+        "raw_size": 51984,
+        "created_at": "2026-08-25T12:00:00Z"
+      }
+    ],
+    "count": 1
+  },
+  "usage": { "daily_limit": 100, "used_today": 2, "remaining_today": 98, "total_limit": 1000, "total_used": 2, "remaining_total": 998 }
+}</code></pre>
+                    <div class="api-callout is-info"><p>Chaque interrogation consomme 1 requête, même sans nouveau message. Commencez à environ une requête toutes les 10 secondes et espacez-les si possible ; évitez les boucles d’interrogation intensives.</p></div>
+                </article>
+
+                <article id="api-get-email" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/email/{id}</code>
+                        <span class="api-cost">Clé API · 1 requête</span>
+                    </div>
+                    <h4>Récupérer un message complet</h4>
+                    <p>Utilise l’id renvoyé par /api/emails pour récupérer le texte/HTML, les en-têtes, les horodatages et les métadonnées des pièces jointes d’un message. Le contenu binaire des pièces jointes n’est pas inclus dans le JSON.</p>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/email/66c123example"</code></pre>
+                    <h5>Principaux champs d’un e-mail</h5>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table">
+                            <thead><tr><th>Champ JSON</th><th>Description</th></tr></thead>
+                            <tbody>
+                                <tr><td><code dir="ltr">id</code></td><td>Identifiant du message utilisé pour la lecture, les pièces jointes et la suppression.</td></tr>
+                                <tr><td><code dir="ltr">email_address</code></td><td>Adresse de la boîte ayant reçu le message.</td></tr>
+                                <tr><td><code dir="ltr">from_address</code></td><td>Adresse de l’expéditeur extraite.</td></tr>
+                                <tr><td><code dir="ltr">subject</code></td><td>Objet du message extrait.</td></tr>
+                                <tr><td><code dir="ltr">content</code> / <code dir="ltr">html_content</code></td><td>Versions texte brut et HTML nettoyé/affichable. Vérifiez has_html avant de privilégier le HTML.</td></tr>
+                                <tr><td><code dir="ltr">attachments[]</code></td><td>Métadonnées des pièces jointes : id, filename, content_type, size et content_id facultatif. Les données binaires se téléchargent séparément.</td></tr>
+                                <tr><td><code dir="ltr">timestamp</code> / <code dir="ltr">created_at</code></td><td>Horodatage Unix et date de création ISO 8601.</td></tr>
+                                <tr><td><code dir="ltr">raw_content</code> / <code dir="ltr">headers</code> / <code dir="ltr">raw_size</code></td><td>Message/en-têtes bruts lorsqu’ils sont conservés, et taille d’origine du message en octets.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+
+                <article id="api-download-attachment" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/email/{id}/attachment/{attachmentID}</code>
+                        <span class="api-cost">Clé API · 1 requête</span>
+                    </div>
+                    <h4>Télécharger une pièce jointe</h4>
+                    <p>Télécharge une pièce jointe sous forme de fichier binaire. Utilisez l’id du message et attachments[].id renvoyés par GET /api/email/{id}. Chaque téléchargement consomme 1 requête API.</p>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -fL -OJ \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/email/66c123example/attachment/attachment-id"</code></pre>
+                    <p class="api-doc-note">Le corps de la réponse contient le fichier. Le serveur définit Content-Type, Content-Length et Content-Disposition. curl -OJ enregistre le nom de fichier sûr fourni par le serveur. Les erreurs de pièce jointe sont renvoyées en texte brut.</p>
+                </article>
+
+                <article id="api-delete-email" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-delete">DELETE</span>
+                        <code dir="ltr">/api/email/{id}</code>
+                        <span class="api-cost">Clé API · 1 requête</span>
+                    </div>
+                    <h4>Supprimer un message</h4>
+                    <p>Supprime définitivement le message désigné par id. Obtenez cet identifiant via /api/emails. Cette action est irréversible.</p>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X DELETE \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/email/66c123example"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{"success":true,"data":{"message":"Email deleted"},"usage":{"daily_limit":100,"used_today":4,"remaining_today":96,"total_limit":1000,"total_used":4,"remaining_total":996}}</code></pre>
+                </article>
+
+                <article id="api-clear-emails" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-delete">DELETE</span>
+                        <code dir="ltr">/api/emails/clear?email={address}</code>
+                        <span class="api-cost">Clé API · 1 requête</span>
+                    </div>
+                    <h4>Vider une boîte</h4>
+                    <p>Supprime définitivement tous les messages stockés pour la boîte publique indiquée et renvoie le nombre supprimé. Cette action est irréversible.</p>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X DELETE -G \
+  -H "X-API-Key: YOUR_API_KEY" \
+  --data-urlencode "<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c3a6aea2aaaffea2afa6bbb0aeaab7abf7f183a2a0b7aab5a6eea7acaea2aaadeda6bba2aeb3afa6">[email&#160;protected]</a>" \
+  "https://cleantempmail.com/api/emails/clear"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{"success":true,"data":{"message":"Deleted 3 emails","count":3},"usage":{"daily_limit":100,"used_today":5,"remaining_today":95,"total_limit":1000,"total_used":5,"remaining_total":995}}</code></pre>
+                </article>
+
+                <article id="api-statistics" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-get">GET</span>
+                        <code dir="ltr">/api/stats · /api/statistics/*</code>
+                        <span class="api-cost">Clé API · 1 par point de terminaison</span>
+                    </div>
+                    <h4>Endpoints statistiques</h4>
+                    <p>Renvoie les statistiques publiques mises en cache. Chaque chemin constitue une requête protégée distincte et consomme 1 requête. Les messages des domaines privés sont exclus des statistiques publiques.</p>
+                    <div class="api-table-wrap">
+                        <table class="api-param-table api-path-table">
+                            <thead><tr><th>Chemin</th><th>Description</th></tr></thead>
+                            <tbody>
+                                <tr><td><code dir="ltr">/api/stats</code></td><td>Totaux : messages, aujourd’hui, dernières 24 heures, objets distincts et domaines actifs.</td></tr>
+                                <tr><td><code dir="ltr">/api/statistics/24h</code></td><td>Tableau de tranches horaires UTC avec hour et count.</td></tr>
+                                <tr><td><code dir="ltr">/api/statistics/top-subjects</code></td><td>Les 10 objets de messages publics les plus fréquents avec count.</td></tr>
+                                <tr><td><code dir="ltr">/api/statistics/top-domains</code></td><td>Les 10 domaines destinataires publics les plus fréquents avec count.</td></tr>
+                                <tr><td><code dir="ltr">/api/statistics/top-senders</code></td><td>Les 10 expéditeurs les plus fréquents avec count.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/stats"</code></pre>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": {
+    "total_emails": 1250000,
+    "today_emails": 32000,
+    "emails_24h": 41000,
+    "unique_subjects": 8600,
+    "active_domains": 1832
+  },
+  "usage": { "daily_limit": 100, "used_today": 6, "remaining_today": 94, "total_limit": 1000, "total_used": 6, "remaining_total": 994 }
+}</code></pre>
+                </article>
+
+                <article id="api-check-quota" class="api-endpoint-detail">
+                    <div class="api-endpoint-head">
+                        <span class="api-method is-post">POST</span>
+                        <code dir="ltr">/api/api-key/usage</code>
+                        <span class="api-cost is-free">Sans clé API · sans quota</span>
+                    </div>
+                    <h4>Vérifier le quota d’une clé API</h4>
+                    <p>Renvoie l’état et l’utilisation d’une clé achetée, créée manuellement, épuisée ou de test partagée. Cette consultation ne consomme pas de quota. Fournissez la clé dans X-API-Key, méthode recommandée, ou dans le champ JSON api_key.</p>
+                    <div class="api-example-block">
+                        <div class="api-example-label">Recommandé : envoyer la clé dans un en-tête</div>
+                        <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X POST \
+  -H "X-API-Key: YOUR_API_KEY" \
+  "https://cleantempmail.com/api/api-key/usage"</code></pre>
+                    </div>
+                    <div class="api-example-block">
+                        <div class="api-example-label">Également accepté : envoyer la clé en JSON</div>
+                        <pre dir="ltr" class="code-block"><code dir="ltr">curl -sS -X POST \
+  -H "Content-Type: application/json" \
+  --data '{"api_key":"ct-test"}' \
+  "https://cleantempmail.com/api/api-key/usage"</code></pre>
+                    </div>
+                    <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": true,
+  "data": {
+    "masked_key": "••••••••wxyz",
+    "status": "active",
+    "is_active": true,
+    "daily_limit": 100,
+    "used_today": 6,
+    "remaining_today": 94,
+    "total_limit": 1000,
+    "total_used": 6,
+    "remaining_total": 994
+  }
+}</code></pre>
+                    <p class="api-doc-note">status vaut active, exhausted ou inactive. Les clés achetées épuisées restent consultables. La clé complète et les métadonnées Stripe/client ne sont jamais renvoyées.</p>
+                </article>
+            </section>
+
+            <section id="api-errors" class="api-doc-section">
+                <p class="api-section-eyebrow">04 · Erreurs</p>
+                <h3>Erreurs HTTP et résolution</h3>
+                <p class="api-doc-lead">Les points de terminaison JSON renvoient normalement success: false et une chaîne d’erreur. Celui des pièces jointes renvoie du texte brut en cas d’échec. Vérifiez toujours le statut HTTP avant de lire les données.</p>
+                <div class="api-table-wrap">
+                    <table class="api-param-table api-error-table">
+                        <thead><tr><th>HTTP</th><th>Signification</th><th>Action recommandée</th></tr></thead>
+                        <tbody>
+                            <tr><td><code dir="ltr">400</code></td><td>Donnée absente ou invalide, par exemple paramètre email manquant ou préfixe invalide.</td><td>Corrigez la requête avant de réessayer.</td></tr>
+                            <tr><td><code dir="ltr">401</code></td><td>Clé API absente, invalide ou inactive.</td><td>Vérifiez X-API-Key ou achetez/utilisez une autre clé active.</td></tr>
+                            <tr><td><code dir="ltr">403</code></td><td>La boîte demandée appartient à un domaine privé GPTMail.</td><td>N’accédez pas aux boîtes privées GPTMail par cette API.</td></tr>
+                            <tr><td><code dir="ltr">404</code></td><td>Identifiant de message ou de pièce jointe introuvable ou expiré.</td><td>Actualisez la liste des messages et cessez de réessayer les identifiants obsolètes.</td></tr>
+                            <tr><td><code dir="ltr">409</code></td><td>Le domaine explicitement choisi pour la génération est indisponible.</td><td>Consultez /api/domains et choisissez explicitement un domaine actif.</td></tr>
+                            <tr><td><code dir="ltr">429</code></td><td>Le quota quotidien ou total est épuisé.</td><td>Attendez la réinitialisation quotidienne ou utilisez une nouvelle clé achetée ; les clés à achat unique ne sont pas rechargeables.</td></tr>
+                            <tr><td><code dir="ltr">503</code></td><td>Le routage des boîtes se synchronise ou aucun domaine actif n’est disponible.</td><td>Respectez Retry-After s’il est présent et espacez progressivement les nouvelles tentatives.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <pre dir="ltr" class="code-block"><code dir="ltr">{
+  "success": false,
+  "error": "Email not found",
+  "usage": {
+    "daily_limit": 100,
+    "used_today": 7,
+    "remaining_today": 93,
+    "total_limit": 1000,
+    "total_used": 7,
+    "remaining_total": 993
+  }
+}</code></pre>
+            </section>
+
+            </div>
+            </div>
+        </section>
+    </main>
+
+    
+<footer class="footer">
+    <div class="footer-shell">
+        <div class="footer-main">
+            <a href="/fr/" class="footer-brand" aria-label="CleanTempMail · Accueil">
+                <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="26" height="26" alt="" aria-hidden="true">
+                <span>CleanTempMail</span>
+            </a>
+
+            <nav class="footer-links" aria-label="Navigation de pied de page">
+                <a href="/fr/api" class="footer-link">Tarifs API</a>
+                <a href="/fr/help" class="footer-link">Aide</a>
+                <a href="/fr/about" class="footer-link">À propos</a>
+                <a href="/fr/contact" class="footer-link">Contactez-nous</a>
+                <a href="/fr/terms" class="footer-link">Conditions</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/cleantempmail" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="GitHub" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://apps.apple.com/app/cleantempmail/id6804115132" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Application iOS · App Store" aria-label="Application iOS · App Store">
+                    <svg class="platform-app-store-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6.4 17.5 13.2 5.7M10.8 5.7l6.8 11.8M5.4 14.5h13.2" />
+                    </svg>
+                </a>
+                <a href="https://chrome.google.com/webstore/detail/ckdnbgkaiffdkkgfplbbicegcbakimdg" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Extension Chrome" aria-label="Extension Chrome">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-3.952 6.848a12.014 12.014 0 0 0 9.752-5.666A11.986 11.986 0 0 0 24 12c0-.262-.015-.522-.035-.78H15.18a5.398 5.398 0 0 1 .093 1.416zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">&copy; 2026 CleanTempMail. Tous droits réservés.</div>
+            <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc"
+                data-businessunit-id="6938b689fde29e408a4d6345" data-style-height="52px" data-style-width="160px"
+                data-token="4fb4556a-9479-4897-a786-e44fb06d1dbc">
+                <a href="https://www.trustpilot.com/review/cleantempmail.com" target="_blank" rel="noopener">Trustpilot</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/main.js"></script>
+
+    <script>
+        (() => {
+            const copy = {"APIAttachmentBinaryNote":"Le corps de la réponse contient le fichier. Le serveur définit Content-Type, Content-Length et Content-Disposition. curl -OJ enregistre le nom de fichier sûr fourni par le serveur. Les erreurs de pièce jointe sont renvoyées en texte brut.","APIAttachmentExampleHint":"Obtenez {id} et {attachmentID} dans la réponse du message, puis enregistrez le nom de fichier fourni par le serveur.","APIAttachmentTitle":"Télécharger une pièce jointe","APIAuthDesc":"Envoyez la clé API dans l’en-tête de requête `X-API-Key`.","APIAuthFullDesc":"Envoyez votre clé dans l’en-tête X-API-Key. Conservez les clés payantes sur votre serveur, sans les exposer dans le code du navigateur, les dépôts publics, les paramètres d’URL ou les journaux.","APIAuthTitle":"Authentification","APIBaseURLLabel":"URL de base","APIBuyerFAQDeliveryA":"Une fois le paiement confirmé par Stripe, la page d’achat affiche votre nouvelle clé API. Conservez-la en lieu sûr. Vous pouvez la récupérer via votre lien privé pendant 90 jours.","APIBuyerFAQDeliveryQ":"Comment obtenir ma clé API après le paiement ?","APIBuyerFAQPlanQ":"S’agit-il d’un abonnement ?","APIBuyerFAQQuotaQ":"Quelles requêtes sont décomptées de mon quota ?","APIBuyerFAQRefundQ":"Puis-je obtenir un remboursement ?","APIBuyerFAQTestQ":"Puis-je essayer l’API avant d’acheter ?","APIBuyerFAQTitle":"Questions sur les tarifs et l’achat de clés API","APICancelled":"Paiement annulé. Aucun montant n’a été débité.","APICheckoutFailed":"Impossible d’ouvrir le paiement. Veuillez réessayer.","APICheckoutOpening":"Ouverture du paiement sécurisé…","APIClearDesc":"Supprime définitivement tous les messages stockés pour la boîte publique indiquée et renvoie le nombre supprimé. Cette action est irréversible.","APIClearTitle":"Vider une boîte","APIContactText":"Pour des quotas plus élevés ou un SLA d'entreprise, veuillez nous contacter via","APICopyDocs":"Copier toute la documentation","APICopyDocsCopied":"Documentation copiée","APICopyDocsFailed":"Échec de la copie","APIDeleteDesc":"Supprime définitivement le message désigné par id. Obtenez cet identifiant via /api/emails. Cette action est irréversible.","APIDeleteTitle":"Supprimer un message","APIDescription":"Description","APIDocNavAuth":"Authentification et quota","APIDocNavEndpoints":"Tous les points de terminaison","APIDocNavErrors":"Erreurs","APIDocNavQuickstart":"Démarrage rapide","APIDocSections":"Sections de la documentation API","APIDomainsDesc":"Renvoie les domaines actuellement disponibles pour générer des adresses. Cet outil public ne nécessite aucune clé et ne consomme pas de quota. Les domaines privés GPTMail sont exclus.","APIDomainsTitle":"Lister les domaines publics actifs","APIEmailFieldsTitle":"Principaux champs d’un e-mail","APIEndpointAttachment":"Télécharge une pièce jointe sous forme de fichier binaire. Utilisez l’id du message et attachments[].id renvoyés par GET /api/email/{id}. Chaque téléchargement consomme 1 requête API.","APIEndpointClear":"Vider tous les emails d'une adresse.","APIEndpointDelete":"Supprimer un email par id.","APIEndpointEmails":"Lister les 500 derniers emails d'une adresse : ?email=user@domain.com","APIEndpointGenerate":"Générer un email jetable (POST accepte {\"prefix\":\"perso\",\"domain\":\"domaine\"}).","APIEndpointGetEmail":"Récupérer un email par id.","APIEndpointsIntro":"Les points de terminaison sont regroupés par opération. Chaque badge indique si une authentification réussie consomme du quota.","APIEndpointsTitle":"Endpoints essentiels","APIError400":"Donnée absente ou invalide, par exemple paramètre email manquant ou préfixe invalide.","APIError401":"Clé API absente, invalide ou inactive.","APIError403":"La boîte demandée appartient à un domaine privé GPTMail.","APIError404":"Identifiant de message ou de pièce jointe introuvable ou expiré.","APIError409":"Le domaine explicitement choisi pour la génération est indisponible.","APIError429":"Le quota quotidien ou total est épuisé.","APIError503":"Le routage des boîtes se synchronise ou aucun domaine actif n’est disponible.","APIErrorAction400":"Corrigez la requête avant de réessayer.","APIErrorAction401":"Vérifiez X-API-Key ou achetez/utilisez une autre clé active.","APIErrorAction403":"N’accédez pas aux boîtes privées GPTMail par cette API.","APIErrorAction404":"Actualisez la liste des messages et cessez de réessayer les identifiants obsolètes.","APIErrorAction409":"Consultez /api/domains et choisissez explicitement un domaine actif.","APIErrorAction429":"Attendez la réinitialisation quotidienne ou utilisez une nouvelle clé achetée ; les clés à achat unique ne sont pas rechargeables.","APIErrorAction503":"Respectez Retry-After s’il est présent et espacez progressivement les nouvelles tentatives.","APIErrorsDesc":"Les points de terminaison JSON renvoient normalement success: false et une chaîne d’erreur. Celui des pièces jointes renvoie du texte brut en cas d’échec. Vérifiez toujours le statut HTTP avant de lire les données.","APIErrorsTitle":"Erreurs HTTP et résolution","APIExampleGenerateCustom":"Générer une adresse avec un préfixe et un domaine personnalisés","APIExampleGenerateRandom":"Générer une adresse aléatoire","APIExampleGenerateResponse":"Exemple de réponse","APIExamplesTitle":"Exemples","APIFieldAttachments":"Métadonnées des pièces jointes : id, filename, content_type, size et content_id facultatif. Les données binaires se téléchargent séparément.","APIFieldContent":"Versions texte brut et HTML nettoyé/affichable. Vérifiez has_html avant de privilégier le HTML.","APIFieldID":"Identifiant du message utilisé pour la lecture, les pièces jointes et la suppression.","APIFieldRaw":"Message/en-têtes bruts lorsqu’ils sont conservés, et taille d’origine du message en octets.","APIFieldRecipient":"Adresse de la boîte ayant reçu le message.","APIFieldSender":"Adresse de l’expéditeur extraite.","APIFieldSubject":"Objet du message extrait.","APIFieldTime":"Horodatage Unix et date de création ISO 8601.","APIGenerateConflictNote":"Si le domaine demandé n’est plus actif, l’API renvoie HTTP 409 au lieu d’en choisir un autre silencieusement.","APIGenerateDesc":"GET crée une adresse avec un préfixe généré et un domaine actif aléatoire. POST permet de choisir le préfixe, le domaine ou les deux. L’adresse finale est toujours renvoyée dans data.email.","APIGenerateOptionalNotice":"Il n’est pas nécessaire d’appeler ce point de terminaison pour recevoir des messages. Après avoir obtenu un domaine actif via /api/domains, associez-le localement à un préfixe valide, par exemple qa-run-42@domain-one.example. Les messages reçus sont consultables normalement, sans consommation de quota pour composer l’adresse. Utilisez /api/generate-email uniquement pour faire choisir ou valider l’adresse par le service ; chaque appel consomme 1 requête.","APIGenerateOptionalTitle":"Génération facultative : économisez du quota en composant l’adresse localement","APIGenerateTitle":"Générer une adresse e-mail temporaire","APIGetEmailDesc":"Utilise l’id renvoyé par /api/emails pour récupérer le texte/HTML, les en-têtes, les horodatages et les métadonnées des pièces jointes d’un message. Le contenu binaire des pièces jointes n’est pas inclus dans le JSON.","APIGetEmailTitle":"Récupérer un message complet","APIHeroTitle":"Des clés API Temp Mail pour automatiser vos tests d’e-mails","APIHomeDesc":"Testez les e-mails d’inscription, les parcours de vérification et les pièces jointes avec votre propre clé API. Choisissez un quota fixe de requêtes et payez une seule fois, sans abonnement.","APIHomeTitle":"Automatisez vos tests d’e-mails avec l’API Temp Mail","APIInboxDesc":"Renvoie jusqu’aux 500 messages les plus récents d’une adresse publique CleanTempMail. Une boîte nouvelle ou vide renvoie emails: [] et count: 0.","APIInboxTitle":"Lister les messages d’une boîte","APIIntro":"Générez des adresses e-mail temporaires, recevez des messages et téléchargez des pièces jointes via une API REST. Achetez votre propre clé API avec un quota fixe de requêtes pour vos processus de QA et de CI/CD. Payez une seule fois, sans abonnement.","APIJSONField":"Champ JSON","APIKeyLabel":"Votre clé API","APIMeaning":"Signification","APINoQuotaBadge":"Sans clé API · sans quota","APINoScript":"Activez JavaScript pour acheter une clé ou consulter son quota restant.","APIOneQuotaBadge":"Clé API · 1 requête","APIOneQuotaEachBadge":"Clé API · 1 par point de terminaison","APIOneTimeBadge":"Quota à achat unique · sans abonnement","APIOptional":"Facultatif","APIParamDomain":"Domaine actif exact renvoyé par /api/domains. S’il est omis, le service en choisit un au hasard.","APIParamDomainQuery":"Filtre par sous-chaîne des noms de domaine, sans distinction de casse.","APIParamEmail":"Adresse complète de la boîte, domaine inclus. Encodez cette valeur pour l’URL.","APIParamLimit":"Nombre de domaines à renvoyer. Valeur par défaut : 1000 ; maximum : 2000.","APIParamOffset":"Nombre de domaines correspondants à ignorer. Valeur par défaut : 0.","APIParamPrefix":"Nom de boîte avant @. Lettres, chiffres, points, tirets bas et tirets sont acceptés dans la limite de longueur configurée.","APIParameter":"Paramètre","APIPath":"Chemin","APIPlanBuy":"Acheter cette clé","APIPlanDailyLimit":"%s requêtes par jour","APIPlanDailyUnlimited":"Sans limite quotidienne","APIPlanFeatured":"Populaire","APIPlanRequests":"Requêtes API","APIPlansLoading":"Chargement des offres API…","APIPlansUnavailable":"L’achat de clés API est temporairement indisponible. Veuillez réessayer plus tard.","APIPollingNotice":"Chaque interrogation consomme 1 requête, même sans nouveau message. Commencez à environ une requête toutes les 10 secondes et espacez-les si possible ; évitez les boucles d’interrogation intensives.","APIPricingTitle":"Tarifs de l’API Temp Mail","APIPurchaseCopied":"Clé API copiée","APIPurchaseCopy":"Copier la clé API","APIPurchaseFailed":"Le paiement n’a pas abouti. Aucune clé API ne vous a été délivrée.","APIPurchasePendingDesc":"Stripe confirme votre paiement. Cette page se mettra à jour automatiquement.","APIPurchasePendingTitle":"Paiement en cours","APIPurchaseSaveWarning":"Enregistrez cette clé maintenant. Le lien privé de récupération reste accessible pendant 90 jours, mais la clé ne peut pas être régénérée.","APIPurchaseSuccessDesc":"Votre nouvelle clé API à achat unique est prête. Son quota ne peut pas être rechargé ; achetez une nouvelle clé lorsqu’il est épuisé.","APIPurchaseSuccessTitle":"Paiement confirmé","APIQuickstartDesc":"Utilisez la clé de test ci-dessous pour appeler l'API directement.","APIQuickstartDomainsDesc":"Appelez /api/domains sans clé. Cet outil public ne consomme pas de quota.","APIQuickstartDomainsTitle":"Obtenir les domaines actifs","APIQuickstartFullDesc":"Aucune inscription de boîte n’est nécessaire. Obtenez gratuitement les domaines actifs, composez une adresse valide localement ou utilisez le générateur facultatif, puis interrogez cette adresse et traitez les messages reçus. Les exemples de requêtes et de réponses figurent dans la référence ci-dessous.","APIQuickstartGenerateDesc":"Composez gratuitement une adresse valide prefix@active-domain en local, ou utilisez le générateur facultatif pour 1 requête.","APIQuickstartGenerateTitle":"Composer ou générer","APIQuickstartInboxDesc":"Transmettez l’adresse complète à /api/emails. Une liste vide est une réponse réussie, pas une erreur.","APIQuickstartInboxTitle":"Consulter la boîte de réception","APIQuickstartReadDesc":"Utilisez emails[].id pour lire un message et attachments[].id pour télécharger un fichier.","APIQuickstartReadTitle":"Lire ou télécharger","APIQuickstartTitle":"Démarrage rapide","APIQuickstartViewGenerate":"Comparer la composition locale et le générateur facultatif","APIQuotaCheck":"Vérifier le quota","APIQuotaChecking":"Vérification…","APIQuotaDesc":"Saisissez la clé API complète. Elle est envoyée dans l’en-tête X-API-Key et jamais dans l’URL.","APIQuotaEndpointDesc":"Renvoie l’état et l’utilisation d’une clé achetée, créée manuellement, épuisée ou de test partagée. Cette consultation ne consomme pas de quota. Fournissez la clé dans X-API-Key, méthode recommandée, ou dans le champ JSON api_key.","APIQuotaEndpointTitle":"Vérifier le quota d’une clé API","APIQuotaHeaderExample":"Recommandé : envoyer la clé dans un en-tête","APIQuotaInvalid":"Cette clé API est invalide ou indisponible.","APIQuotaJSONExample":"Également accepté : envoyer la clé en JSON","APIQuotaPlaceholder":"Saisissez votre clé API complète","APIQuotaRemaining":"Restant","APIQuotaStatusActive":"Active","APIQuotaStatusExhausted":"Épuisée","APIQuotaStatusInactive":"Inactive","APIQuotaStatusNote":"status vaut active, exhausted ou inactive. Les clés achetées épuisées restent consultables. La clé complète et les métadonnées Stripe/client ne sont jamais renvoyées.","APIQuotaTimingNotice":"Une requête protégée consomme 1 requête dès l’authentification de la clé. Les boîtes vides, interrogations répétées et erreurs de traitement, comme un paramètre invalide ou un message absent, comptent aussi. La liste publique des domaines, la consultation des quotas et la facturation ne consomment pas de quota.","APIQuotaTimingTitle":"Quand le quota est consommé","APIQuotaTitle":"Vérifier le quota d’une clé API","APIQuotaToday":"Aujourd’hui","APIQuotaUnlimited":"Illimité","APIQuotaUsed":"Total utilisé","APIRecommendedAction":"Action recommandée","APIReferenceIntro":"Référence complète pour générer des adresses, recevoir des messages, télécharger des pièces jointes, gérer les boîtes, consulter les statistiques et vérifier les quotas. Copiez les exemples et adaptez-les avec votre clé API et les identifiants reçus.","APIRefundPolicy":"Remboursements : les clés API sont des produits numériques à achat unique, délivrés immédiatement après paiement. Une fois la clé délivrée, l’achat n’est généralement pas remboursable, sauf obligation légale ou défaut technique vérifié empêchant la livraison.","APIRequired":"Obligatoire","APIResponseEnvelopeDesc":"Les points de terminaison JSON renvoient success avec data ou error. Les points protégés authentifiés incluent aussi l’objet usage actualisé. Le téléchargement de pièces jointes renvoie des données binaires à la place de cette structure JSON.","APIResponseEnvelopeTitle":"Structure des réponses JSON","APISEODescription":"Achetez une clé API Temp Mail avec un quota fixe de requêtes. Automatisez les tests de vérification par e-mail, le contrôle des boîtes de réception et des pièces jointes. Paiement unique, sans abonnement.","APISEOTitle":"Tarifs de l’API Temp Mail et clés à paiement unique","APIStats24h":"Tableau de tranches horaires UTC avec hour et count.","APIStatsDesc":"Stats globales, distribution 24h, sujets/domaines/expéditeurs top.","APIStatsDomains":"Les 10 domaines destinataires publics les plus fréquents avec count.","APIStatsFullDesc":"Renvoie les statistiques publiques mises en cache. Chaque chemin constitue une requête protégée distincte et consomme 1 requête. Les messages des domaines privés sont exclus des statistiques publiques.","APIStatsOverview":"Totaux : messages, aujourd’hui, dernières 24 heures, objets distincts et domaines actifs.","APIStatsSenders":"Les 10 expéditeurs les plus fréquents avec count.","APIStatsSubjects":"Les 10 objets de messages publics les plus fréquents avec count.","APIStatsTitle":"Endpoints statistiques","APIStoreDesc":"Achetez une nouvelle clé API avec un nombre fixe de requêtes. Chaque clé est indépendante, sans renouvellement automatique ni recharge possible.","APIStoreEyebrow":"API de messagerie temporaire abordable","APIStoreTitle":"Acheter une clé API à paiement unique","APIStripeNote":"Le paiement est sécurisé par Stripe.","APISubdomainsAccess":"Les clés API acceptent uniquement les domaines publics. Les domaines privés et réservés aux membres GPTMail, y compris leurs sous-domaines, sont exclus.","APISubdomainsDiscover":"Consultez le catalogue public : subdomains contient le domaine de base (domain), le support MX générique (wildcard) et les sous-domaines configurés (children).","APISubdomainsGenerate":"Dans POST /api/generate-email, domain reçoit le sous-domaine complet et prefix le nom avant @. Remplacez example.com par un domaine public compatible du catalogue.","APISubdomainsRead":"Pour lire ou supprimer les messages, utilisez l’adresse complète. Sans domain, seul le domaine de base est choisi au hasard. Un sous-domaine indépendant reste utilisable par son nom complet.","APISubdomainsRules":"wildcard=true permet un préfixe comme mail.example.com ; sinon, choisissez un nom dans children. Les MX du nom choisi doivent être valides ; un enregistrement DNS existant peut remplacer le joker.","APISubdomainsTitle":"Utiliser les sous-domaines publics","APITestKeyLabel":"Clé de test","APITestKeyNotice":"ct-test est une clé partagée à quota limité pour essayer les exemples. Son utilisation et son quota restant sont communs à tous et consultables via le point de terminaison des quotas. Utilisez une clé achetée en production.","APITestKeyTitle":"Clé de test partagée","APITitle":"Documentation API","APIToggleKeyVisibility":"Afficher ou masquer la clé API","APIUnlimitedValueNote":"Dans les champs de quota, une limite de 0 et un reste de -1 signifient illimité. Une clé achetée à paiement unique a normalement un total_limit positif.","APIUsageChargeNotice":"Quota : chaque requête authentifiée vers une API protégée consomme immédiatement 1 requête. Générer une adresse, consulter une boîte même vide, lire un message, télécharger une pièce jointe, supprimer ou vider des messages et consulter les statistiques sont comptabilisés. Chaque interrogation compte séparément. Vérifier le quota restant et les opérations liées à l’achat ne consomment pas de quota.","APIUseCaseAttachmentsDesc":"Examinez le contenu des messages et téléchargez les pièces jointes pour tester les e-mails transactionnels envoyés par votre application.","APIUseCaseAttachmentsTitle":"Contrôle des e-mails et des pièces jointes","APIUseCaseCIDesc":"Utilisez des requêtes HTTP et des réponses JSON dans vos scripts de test pour vérifier la réception des e-mails lors des mises en production et des tests de non-régression.","APIUseCaseCITitle":"CI/CD et tests de non-régression","APIUseCaseSignupDesc":"Créez une adresse temporaire pour tester votre propre application. Lisez les messages de vérification et extrayez les liens ou les codes de votre boîte de réception de test.","APIUseCaseSignupTitle":"Tests d’inscription et de vérification","APIUseCasesTitle":"Intégrez les contrôles d’e-mails à vos processus","APIYes":"Oui"};
+            const lang = document.documentElement.lang || 'en';
+            const plansState = document.getElementById('api-plans-state');
+            const plansGrid = document.getElementById('api-plans-grid');
+            const purchasePanel = document.getElementById('api-purchase-result');
+            const purchaseTitle = document.getElementById('api-purchase-title');
+            const purchaseDescription = document.getElementById('api-purchase-description');
+            const purchaseKeyWrap = document.getElementById('api-purchase-key-wrap');
+            const purchaseKey = document.getElementById('api-purchase-key');
+            const purchaseCopyButton = document.getElementById('api-purchase-copy-btn');
+            const docsCopyButton = document.getElementById('api-copy-docs-button');
+            const quotaForm = document.getElementById('api-quota-form');
+            const quotaInput = document.getElementById('api-quota-key');
+            const quotaSubmit = document.getElementById('api-quota-submit');
+            const quotaMessage = document.getElementById('api-quota-message');
+            const quotaResult = document.getElementById('api-quota-result');
+
+            const text = (key, fallback = '') => copy[key] || fallback;
+            const formatNumber = value => new Intl.NumberFormat(lang).format(value);
+            const formatPrice = (minorAmount, currency) => {
+                const code = String(currency).toUpperCase();
+                
+                const zeroDecimal = ['BIF', 'CLP', 'DJF', 'GNF', 'JPY', 'KMF', 'KRW', 'MGA', 'PYG', 'RWF', 'VND', 'VUV', 'XAF', 'XOF', 'XPF'];
+                const threeDecimal = ['BHD', 'JOD', 'KWD', 'OMR', 'TND'];
+                const digits = zeroDecimal.includes(code) ? 0 : (threeDecimal.includes(code) ? 3 : 2);
+                const amount = minorAmount / Math.pow(10, digits);
+                try {
+                    return new Intl.NumberFormat(lang, { style: 'currency', currency: code, currencyDisplay: 'code' }).format(amount);
+                } catch (_) {
+                    return `${code} ${amount.toFixed(digits)}`;
+                }
+            };
+
+            async function writeClipboard(value) {
+                if (navigator.clipboard && window.isSecureContext) {
+                    try {
+                        await navigator.clipboard.writeText(value);
+                        return;
+                    } catch (_) {
+                        
+                        
+                    }
+                }
+                const area = document.createElement('textarea');
+                area.value = value;
+                area.setAttribute('readonly', '');
+                area.setAttribute('aria-hidden', 'true');
+                area.style.position = 'fixed';
+                area.style.top = '0';
+                area.style.left = '0';
+                area.style.opacity = '0';
+                const previousFocus = document.activeElement;
+                document.body.appendChild(area);
+                try {
+                    area.select();
+                    if (!document.execCommand('copy')) throw new Error('Copy failed');
+                } finally {
+                    area.remove();
+                    previousFocus?.focus({ preventScroll: true });
+                }
+            }
+
+            const snippetCopyLabels = {
+                copy: "Copier",
+                copied: "Copié",
+                failed: "Échec de la copie"
+            };
+            document.querySelectorAll('.api-reference-card pre.code-block').forEach(pre => {
+                const shell = document.createElement('div');
+                shell.className = 'api-code-example';
+                const toolbar = document.createElement('div');
+                toolbar.className = 'api-code-toolbar';
+                const feedback = document.createElement('span');
+                feedback.className = 'api-copy-feedback';
+                feedback.setAttribute('role', 'status');
+                feedback.setAttribute('aria-live', 'polite');
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'ct-btn ct-btn-ghost api-utility-button api-code-copy-button';
+                const icon = docsCopyButton.querySelector('svg')?.cloneNode(true);
+                if (icon) button.appendChild(icon);
+                const label = document.createElement('span');
+                label.textContent = snippetCopyLabels.copy;
+                button.appendChild(label);
+                toolbar.append(feedback, button);
+                pre.before(shell);
+                shell.append(toolbar, pre);
+                button.addEventListener('click', async () => {
+                    const restoreFocus = document.activeElement === button;
+                    button.disabled = true;
+                    button.setAttribute('aria-busy', 'true');
+                    feedback.textContent = '';
+                    try {
+                        await writeClipboard(pre.textContent.trim());
+                        feedback.textContent = snippetCopyLabels.copied;
+                        feedback.dataset.state = 'success';
+                    } catch (_) {
+                        feedback.textContent = snippetCopyLabels.failed;
+                        feedback.dataset.state = 'error';
+                    } finally {
+                        button.disabled = false;
+                        button.setAttribute('aria-busy', 'false');
+                        if (restoreFocus && document.activeElement === document.body) button.focus({ preventScroll: true });
+                    }
+                });
+            });
+
+            function tableToMarkdown(table) {
+                const rows = Array.from(table.rows).map(row =>
+                    Array.from(row.cells).map(cell => cell.innerText.trim().replace(/\s+/g, ' ').replace(/\|/g, '\\|'))
+                );
+                if (!rows.length) return '';
+                const width = Math.max(...rows.map(row => row.length));
+                const normalize = row => Array.from({ length: width }, (_, index) => row[index] || '');
+                const output = [`| ${normalize(rows[0]).join(' | ')} |`, `| ${Array(width).fill('---').join(' | ')} |`];
+                rows.slice(1).forEach(row => output.push(`| ${normalize(row).join(' | ')} |`));
+                return output.join('\n');
+            }
+
+            function buildDocsMarkdown() {
+                const root = document.querySelector('.api-reference-card');
+                if (!root) return '';
+                const parts = [];
+                root.querySelectorAll('h2, h3, h4, h5, p, pre, table, .meta-pill, .api-endpoint-head').forEach(node => {
+                    if (node.closest('.api-doc-nav') || node.classList.contains('api-section-eyebrow')) return;
+                    const value = node.innerText.trim();
+                    if (!value) return;
+                    if (node.matches('h2')) parts.push(`# ${value}`);
+                    else if (node.matches('h3')) parts.push(`## ${value}`);
+                    else if (node.matches('h4')) parts.push(`### ${value}`);
+                    else if (node.matches('h5')) parts.push(`#### ${value}`);
+                    else if (node.matches('pre')) parts.push(`\`\`\`\n${node.textContent.trim()}\n\`\`\``);
+                    else if (node.matches('table')) parts.push(tableToMarkdown(node));
+                    else if (node.classList.contains('meta-pill')) {
+                        const label = node.querySelector('.pill-label')?.innerText.trim() || '';
+                        const code = node.querySelector('code')?.innerText.trim() || '';
+                        parts.push(`**${label}:** \`${code}\``);
+                    } else if (node.classList.contains('api-endpoint-head')) {
+                        parts.push(`**${value.replace(/\s+/g, ' ')}**`);
+                    } else {
+                        parts.push(value);
+                    }
+                });
+                return parts.join('\n\n').replace(/\n{3,}/g, '\n\n').trim();
+            }
+
+            function setPlansMessage(message, kind = '') {
+                plansState.textContent = message;
+                plansState.className = `api-inline-state ${kind}`.trim();
+            }
+
+            function createPlanCard(plan) {
+                const card = document.createElement('article');
+                card.className = `api-plan-card${plan.featured ? ' is-featured' : ''}`;
+                card.id = `api-plan-${plan.id}`;
+                const top = document.createElement('div');
+                top.className = 'api-plan-top';
+                const name = document.createElement('h3');
+                name.textContent = plan.name;
+                top.appendChild(name);
+                if (plan.featured) {
+                    const featured = document.createElement('span');
+                    featured.className = 'api-plan-featured';
+                    featured.textContent = text('APIPlanFeatured', 'Popular');
+                    top.appendChild(featured);
+                }
+                card.appendChild(top);
+                const price = document.createElement('div');
+                price.className = 'api-plan-price';
+                price.dir = 'ltr';
+                price.textContent = formatPrice(plan.unit_amount, plan.currency);
+                card.appendChild(price);
+                const quota = document.createElement('div');
+                quota.className = 'api-plan-quota';
+                const quotaValue = document.createElement('strong');
+                quotaValue.textContent = formatNumber(plan.quota);
+                const quotaLabel = document.createElement('span');
+                quotaLabel.textContent = text('APIPlanRequests', 'API requests');
+                quota.append(quotaValue, quotaLabel);
+                card.appendChild(quota);
+                const daily = document.createElement('p');
+                daily.className = 'api-plan-daily';
+                daily.textContent = plan.daily_limit > 0
+                    ? text('APIPlanDailyLimit', '%s requests per day').replace('%s', formatNumber(plan.daily_limit))
+                    : text('APIPlanDailyUnlimited', 'No daily cap');
+                card.appendChild(daily);
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = `ct-btn ${plan.featured ? 'ct-btn-primary' : 'ct-btn-outline'} api-plan-button`;
+                button.textContent = text('APIPlanBuy', 'Buy this key');
+                button.dataset.apiPlanId = plan.id;
+                card.appendChild(button);
+                return card;
+            }
+
+            plansGrid.addEventListener('click', event => {
+                const button = event.target.closest('button[data-api-plan-id]');
+                if (button && plansGrid.contains(button)) startCheckout(button.dataset.apiPlanId, button);
+            });
+
+            async function loadPlans() {
+                try {
+                    const response = await fetch('/api/billing/plans', { headers: { Accept: 'application/json' } });
+                    const payload = await response.json();
+                    const plans = payload && payload.success && payload.data ? payload.data.plans : [];
+                    if (!response.ok || !payload.success || !payload.data.enabled || !Array.isArray(plans) || plans.length === 0) {
+                        setPlansMessage(text('APIPlansUnavailable'), 'is-muted');
+                        return;
+                    }
+                    plansState.classList.add('is-hidden');
+                    plansGrid.replaceChildren(...plans.map(createPlanCard));
+                } catch (_) {
+                    setPlansMessage(text('APIPlansUnavailable'), 'is-error');
+                }
+            }
+
+            async function startCheckout(planID, button) {
+                const original = button.textContent;
+                button.disabled = true;
+                button.textContent = text('APICheckoutOpening', 'Opening secure checkout…');
+                try {
+                    const response = await fetch('/api/billing/checkout', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                        body: JSON.stringify({ plan_id: planID, lang })
+                    });
+                    const payload = await response.json();
+                    if (!response.ok || !payload.success || !payload.data.checkout_url) {
+                        throw new Error(text('APICheckoutFailed'));
+                    }
+                    window.location.assign(payload.data.checkout_url);
+                } catch (error) {
+                    setPlansMessage(text('APICheckoutFailed'), 'is-error');
+                    button.disabled = false;
+                    button.textContent = original;
+                }
+            }
+
+            function showPurchasePanel(state, data = {}) {
+                purchasePanel.classList.remove('is-hidden', 'is-success', 'is-error');
+                purchaseKeyWrap.classList.add('is-hidden');
+                if (state === 'fulfilled') {
+                    purchasePanel.classList.add('is-success');
+                    purchaseTitle.textContent = text('APIPurchaseSuccessTitle');
+                    purchaseDescription.textContent = text('APIPurchaseSuccessDesc');
+                    purchaseKey.textContent = data.api_key || '';
+                    purchaseKeyWrap.classList.remove('is-hidden');
+                } else if (state === 'failed' || state === 'expired') {
+                    purchasePanel.classList.add('is-error');
+                    purchaseTitle.textContent = text('APIPurchaseFailed');
+                    purchaseDescription.textContent = text('APIPurchaseFailed');
+                } else if (state === 'cancelled') {
+                    purchasePanel.classList.add('is-error');
+                    purchaseTitle.textContent = text('APICancelled');
+                    purchaseDescription.textContent = text('APICancelled');
+                } else {
+                    purchaseTitle.textContent = text('APIPurchasePendingTitle');
+                    purchaseDescription.textContent = text('APIPurchasePendingDesc');
+                }
+                purchasePanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+
+            async function checkPurchase(token, attempt = 0) {
+                showPurchasePanel('pending');
+                try {
+                    const response = await fetch('/api/billing/purchase-status', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                        body: JSON.stringify({ token })
+                    });
+                    const payload = await response.json();
+                    if (!response.ok || !payload.success) throw new Error(payload.error || 'Purchase lookup failed');
+                    const state = payload.data.status;
+                    showPurchasePanel(state, payload.data);
+                    if (state === 'pending' && attempt < 60) {
+                        window.setTimeout(() => checkPurchase(token, attempt + 1), 2000);
+                    }
+                } catch (_) {
+                    if (attempt < 10) {
+                        window.setTimeout(() => checkPurchase(token, attempt + 1), 2500);
+                    } else {
+                        showPurchasePanel('failed');
+                    }
+                }
+            }
+
+            purchaseCopyButton.addEventListener('click', async () => {
+                const value = purchaseKey.textContent;
+                if (!value) return;
+                try {
+                    await writeClipboard(value);
+                    purchaseCopyButton.textContent = text('APIPurchaseCopied');
+                } catch (_) {
+                    purchaseCopyButton.textContent = text('APICopyDocsFailed', 'Copy failed');
+                }
+            });
+
+            docsCopyButton.addEventListener('click', async () => {
+                const label = docsCopyButton.querySelector('span');
+                try {
+                    const documentation = buildDocsMarkdown();
+                    if (documentation.length < 1000 || !documentation.includes('https://cleantempmail.com/api')) {
+                        throw new Error('Documentation export is incomplete');
+                    }
+                    await writeClipboard(documentation);
+                    label.textContent = text('APICopyDocsCopied', 'Documentation copied');
+                } catch (_) {
+                    label.textContent = text('APICopyDocsFailed', 'Copy failed');
+                }
+            });
+
+            document.getElementById('api-quota-reveal').addEventListener('click', event => {
+                const reveal = quotaInput.type === 'password';
+                quotaInput.type = reveal ? 'text' : 'password';
+                event.currentTarget.setAttribute('aria-pressed', reveal ? 'true' : 'false');
+            });
+
+            function quotaValue(value) {
+                return value < 0 ? text('APIQuotaUnlimited', 'Unlimited') : formatNumber(value);
+            }
+
+            quotaForm.addEventListener('submit', async event => {
+                event.preventDefault();
+                const apiKey = quotaInput.value.trim();
+                if (!apiKey) return quotaInput.focus();
+                quotaSubmit.disabled = true;
+                quotaSubmit.textContent = text('APIQuotaChecking', 'Checking…');
+                quotaMessage.classList.add('is-hidden');
+                quotaResult.classList.add('is-hidden');
+                try {
+                    const response = await fetch('/api/api-key/usage', {
+                        method: 'POST',
+                        headers: { 'X-API-Key': apiKey, Accept: 'application/json' }
+                    });
+                    const payload = await response.json();
+                    if (!response.ok || !payload.success) throw new Error(text('APIQuotaInvalid'));
+                    const data = payload.data;
+                    document.getElementById('api-quota-masked-key').textContent = data.masked_key;
+                    const status = document.getElementById('api-quota-status');
+                    status.dataset.status = data.status;
+                    status.textContent = data.status === 'active'
+                        ? text('APIQuotaStatusActive')
+                        : data.status === 'exhausted'
+                            ? text('APIQuotaStatusExhausted')
+                            : text('APIQuotaStatusInactive');
+                    document.getElementById('api-quota-remaining').textContent = quotaValue(data.remaining_total);
+                    document.getElementById('api-quota-used').textContent = formatNumber(data.total_used);
+                    const dailyLimit = data.daily_limit === 0
+                        ? text('APIQuotaUnlimited', 'Unlimited')
+                        : formatNumber(data.daily_limit);
+                    document.getElementById('api-quota-today').textContent = `${formatNumber(data.used_today)} / ${dailyLimit}`;
+                    quotaResult.classList.remove('is-hidden');
+                } catch (error) {
+                    quotaMessage.textContent = text('APIQuotaInvalid');
+                    quotaMessage.className = 'api-inline-state is-error';
+                } finally {
+                    quotaSubmit.disabled = false;
+                    quotaSubmit.textContent = text('APIQuotaCheck');
+                }
+            });
+
+            const fragment = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+            const recoveryToken = fragment.get('purchase');
+            if (recoveryToken) {
+                document.querySelector('meta[name="robots"]')?.setAttribute('content', 'noindex, nofollow');
+                checkPurchase(recoveryToken);
+            }
+            else if (window.location.hash === '#purchase-cancelled') showPurchasePanel('cancelled');
+            if (!plansGrid.querySelector('[data-api-plan-id]')) loadPlans();
+        })();
+    </script>
+</body>
+
+</html>

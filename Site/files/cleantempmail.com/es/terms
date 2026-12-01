@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+
+<head>
+    
+<meta charset="UTF-8">
+<script>
+(function(){var t='corporate';try{var saved=localStorage.getItem('cleantempmail_theme');if(saved==='dark'||saved==='business')t='business'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Términos y Privacidad | CleanTempMail</title>
+<meta name="description" content="Información legal y política de privacidad">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Equipo CleanTempMail">
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanTempMail">
+<meta property="og:locale" content="es">
+<meta property="og:url" content="https://cleantempmail.com/es/terms">
+<meta property="og:title" content="Términos y Privacidad | CleanTempMail">
+<meta property="og:description" content="Información legal y política de privacidad">
+<meta property="og:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta property="og:image:alt" content="CleanTempMail temporary email service">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://cleantempmail.com/es/terms">
+<meta name="twitter:title" content="Términos y Privacidad | CleanTempMail">
+<meta name="twitter:description" content="Información legal y política de privacidad">
+<meta name="twitter:image" content="https://cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/og-image.png">
+<meta name="twitter:image:alt" content="CleanTempMail temporary email service">
+
+<link rel="canonical" href="https://cleantempmail.com/es/terms">
+
+<link rel="stylesheet" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/css/ui.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/apple-touch-icon.png">
+
+
+
+<link rel="alternate" hreflang="de" href="https://cleantempmail.com/de/terms" />
+
+<link rel="alternate" hreflang="en" href="https://cleantempmail.com/terms" />
+
+<link rel="alternate" hreflang="es" href="https://cleantempmail.com/es/terms" />
+
+<link rel="alternate" hreflang="fr" href="https://cleantempmail.com/fr/terms" />
+
+<link rel="alternate" hreflang="id" href="https://cleantempmail.com/id/terms" />
+
+<link rel="alternate" hreflang="nl" href="https://cleantempmail.com/nl/terms" />
+
+<link rel="alternate" hreflang="pt" href="https://cleantempmail.com/pt/terms" />
+
+<link rel="alternate" hreflang="ru" href="https://cleantempmail.com/ru/terms" />
+
+<link rel="alternate" hreflang="x-default" href="https://cleantempmail.com/terms" />
+
+
+
+</head>
+
+<body class="ct-page-shell ct-content-page page-terms">
+    
+
+<nav class="navbar ct-navbar">
+    <div class="ct-navbar-start">
+        <a href="/es/" class="logo gap-2 text-base-content">
+            <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="32" height="32" alt="CleanTempMail Logo" class="size-8">
+            <span>CleanTempMail</span>
+        </a>
+    </div>
+    <div class="ct-navbar-center nav-links">
+        <a href="/es/statistics" class="ct-btn ct-btn-ghost ct-btn-sm">Estadísticas</a>
+        <a href="/es/api" class="ct-btn ct-btn-ghost ct-btn-sm">API</a>
+        <a href="/es/domains" class="ct-btn ct-btn-ghost ct-btn-sm">Dominios</a>
+        <a href="/es/news" class="ct-btn ct-btn-ghost ct-btn-sm">Noticias</a>
+        <a href="/es/blog" class="ct-btn ct-btn-ghost ct-btn-sm">Blog (artículos)</a>
+        <a href="/es/apps" class="app-center-link ct-btn ct-btn-ghost ct-btn-sm">Centro de aplicaciones</a>
+    </div>
+    <div class="ct-navbar-end nav-actions">
+        <div class="lang-dropdown">
+            <button type="button" class="lang-dropbtn ct-btn ct-btn-outline ct-btn-sm" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+                <span id="langIcon">
+                    <svg class="icon-svg" viewBox="0 0 24 24" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.546-3.131 1.567-4.374M12 21L12 3" />
+                    </svg>
+                </span>
+                <span id="langText">EN</span>
+                <span class="arrow">▼</span>
+            </button>
+            <div class="lang-dropdown-content" id="langMenu" role="menu"></div>
+        </div>
+        <button class="theme-toggle ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" onclick="toggleTheme()" title="Cambiar entre aspecto claro y oscuro" aria-label="Cambiar entre aspecto claro y oscuro">
+            <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mobile-menu-btn ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Abrir menú" aria-expanded="false">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        </button>
+    </div>
+</nav>
+
+
+<div class="mobile-menu-overlay" onclick="toggleMobileMenu()"></div>
+
+
+<div class="mobile-menu">
+    <div class="mobile-menu-header">
+        <div class="mobile-menu-title">Menú</div>
+        <button class="mobile-menu-close ct-btn ct-btn-ghost ct-btn-circle" onclick="toggleMobileMenu()" aria-label="Cerrar menú">
+            <svg class="icon-svg icon-svg-lg" viewBox="0 0 24 24" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+    </div>
+    <div class="mobile-nav-links">
+        <a href="/es/">Inicio</a>
+        <a href="/es/statistics">Estadísticas</a>
+        <a href="/es/api">API</a>
+        <a href="/es/domains">Dominios</a>
+        <a href="/es/help">Ayuda</a>
+        <a href="/es/news">Noticias</a>
+        <a href="/es/blog">Blog (artículos)</a>
+        <a href="/es/apps">Centro de aplicaciones</a>
+        <div class="mobile-lang-menu">
+            <div class="mobile-lang-title">Idioma</div>
+            <div class="mobile-lang-grid" id="mobileLangMenu"></div>
+        </div>
+    </div>
+</div>
+
+    <header class="terms-hero ct-page-hero">
+        <h1 class="ct-display-title">Términos de Servicio</h1>
+        <p class="ct-lead">Información legal y política de privacidad</p>
+    </header>
+
+    <main class="terms-container ct-page-width public-page-content ct-reading-layout">
+        <nav class="ct-reading-nav" aria-label="Términos de Servicio">
+            <a href="#terms-1">1. Descripción del Servicio</a>
+            <a href="#terms-2">2. Cumplimiento y Ley Aplicable</a>
+            <a href="#terms-3">3. Obligaciones del Usuario</a>
+            <a href="#terms-4">4. Procesamiento de Datos y Privacidad</a>
+            <a href="#terms-ios">CleanTempMail para iOS y notificaciones push</a>
+            <a href="#terms-5">5. Residencia y Transferencia de Datos</a>
+            <a href="#terms-6">6. Derechos del Sujeto de Datos</a>
+            <a href="#terms-7">7. Limitación de Responsabilidad</a>
+            <a href="#terms-8">8. Cambios y Terminación</a>
+            <a href="#terms-9">9. Contáctenos</a>
+        </nav>
+        <div class="content-card ct-content-card ct-prose">
+            <h2 class="section-title" id="terms-1">1. Descripción del Servicio</h2>
+            <p class="section-content">CleanTempMail es un servicio de correo temporal para usuarios globales, diseñado para ayudar a desarrolladores, probadores e individuos a enviar y recibir correos no sensibles rápidamente. Al usar este servicio, acepta estos Términos y Política de Privacidad.</p>
+
+            <h2 class="section-title" id="terms-2">2. Cumplimiento y Ley Aplicable</h2>
+            <p class="section-content">Nos comprometemos a cumplir con las leyes y regulaciones internacionales aplicables, incluyendo pero no limitado a GDPR, CCPA, PIPEDA y otras leyes regionales de protección de datos. Usted es responsable de asegurar que su uso cumpla con las leyes de su jurisdicción.</p>
+
+            <h2 class="section-title" id="terms-3">3. Obligaciones del Usuario</h2>
+            <ul class="section-list">
+                <li>No use este servicio para actividades ilegales, acoso, spam, phishing o cualquier violación de derechos de terceros;</li>
+                <li>No intente atacar, escanear maliciosamente o dañar este servicio o los datos de otros usuarios;</li>
+                <li>Está prohibido transmitir contenido protegido por derechos de autor, secretos comerciales o otras leyes;</li>
+                <li>No intente eludir límites de velocidad, procesos de verificación o políticas de seguridad.</li>
+            </ul>
+
+            <h2 class="section-title" id="terms-4">4. Procesamiento de Datos y Privacidad</h2>
+            <p class="section-content">Solo procesamos los datos mínimos necesarios para proporcionar el servicio:</p>
+            <ul class="section-list">
+                <li>El contenido del correo se muestra al usuario y se elimina automáticamente dentro de 24 horas;</li>
+                <li>Los registros del sistema se usan solo para auditorías de seguridad y monitoreo de rendimiento, no para publicidad o rastreo de comportamiento personal;</li>
+                <li>No recopilamos activamente información de identificación personal (PII) ni vendemos datos de usuarios.</li>
+            </ul>
+
+            <h2 class="section-title" id="terms-ios">CleanTempMail para iOS y notificaciones push</h2>
+            <p class="section-content">Al usar la app CleanTempMail para iOS, solo tratamos la información necesaria para autenticar la instalación, mostrar el correo temporal y enviar notificaciones opcionales:</p>
+            <ul class="section-list">
+                <li>La app guarda en tu dispositivo el historial de direcciones temporales, el estado de lectura, la preferencia de notificaciones y las credenciales de instalación. El secreto de instalación está protegido por el llavero de iOS.</li>
+                <li>Nuestro servidor guarda un identificador aleatorio de instalación, un hash irreversible del secreto de autenticación, las direcciones temporales seleccionadas y unas pocas marcas de tiempo de seguridad. Estos registros no se vinculan a una cuenta CleanTempMail, porque la app no requiere ninguna.</li>
+                <li>Si activas las notificaciones, nuestro servidor guarda el token APNs del dispositivo, el entorno de notificaciones y el idioma de cada dirección suscrita. Al desactivarlas se eliminan esas suscripciones; las caducadas o inválidas también se eliminan automáticamente.</li>
+                <li>El servicio de notificaciones push de Apple recibe el token del dispositivo y un aviso genérico de correo nuevo en tu idioma con un identificador interno de mensaje. La notificación no contiene remitente, asunto ni cuerpo del correo.</li>
+                <li>CleanTempMail no usa estos datos para publicidad ni seguimiento entre apps, ni los vende. Puedes desactivar las notificaciones en la app y escribir a <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="394a4c4949564b4d795a555c58574d5c544954585055175a5654">[email&#160;protected]</a> para solicitar acceso o eliminación de datos.</li>
+            </ul>
+
+            <h2 class="section-title" id="terms-5">5. Residencia y Transferencia de Datos</h2>
+            <p class="section-content">Los servidores pueden estar alojados en diferentes países o regiones. Al usar este servicio, acepta que el contenido de su correo puede transferirse y almacenarse en estas regiones. Protegemos la seguridad de los datos mediante control de acceso, cifrado y auditoría.</p>
+
+            <h2 class="section-title" id="terms-6">6. Derechos del Sujeto de Datos</h2>
+            <p class="section-content">Si se encuentra en una región donde se aplica el GDPR, tiene derechos de acceso, corrección, eliminación, restricción del procesamiento y portabilidad de datos. Envíe solicitudes a través de los canales de contacto proporcionados en el sitio, y responderemos dentro de un plazo razonable.</p>
+
+            <h2 class="section-title" id="terms-7">7. Limitación de Responsabilidad</h2>
+            <p class="section-content">Este servicio se proporciona &#34;tal cual&#34;, sin garantías expresas o implícitas sobre las tasas de entrega de correo, disponibilidad o integridad de los datos. No somos responsables de pérdidas directas o indirectas causadas por el uso o la imposibilidad de usar este servicio.</p>
+
+            <h2 class="section-title" id="terms-8">8. Cambios y Terminación</h2>
+            <p class="section-content">Nos reservamos el derecho de actualizar esta política, ajustar funciones o terminar el servicio en cualquier momento, y publicaremos la última versión en esta página. El uso continuado constituye aceptación de los cambios. Si no acepta, deje de usar el servicio inmediatamente.</p>
+
+            <h2 class="section-title" id="terms-9">9. Contáctenos</h2>
+            <p class="section-content">
+                Para quejas, ejercicio de derechos de datos o más información de cumplimiento, envíe un correo electrónico a <a href="/cdn-cgi/l/email-protection#95e6e0e5e5fae7e1d5f6f9f0f4fbe1f0f8e5f8f4fcf9bbf6faf8" class="contact-link"><span class="__cf_email__" data-cfemail="3a494f4a4a55484e7a59565f5b544e5f574a575b535614595557">[email&#160;protected]</span></a>.
+            </p>
+        </div>
+
+        
+    </main>
+    
+<footer class="footer">
+    <div class="footer-shell">
+        <div class="footer-main">
+            <a href="/es/" class="footer-brand" aria-label="CleanTempMail · Inicio">
+                <img src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png" width="26" height="26" alt="" aria-hidden="true">
+                <span>CleanTempMail</span>
+            </a>
+
+            <nav class="footer-links" aria-label="Navegación del pie de página">
+                <a href="/es/api" class="footer-link">Precios API</a>
+                <a href="/es/help" class="footer-link">Ayuda</a>
+                <a href="/es/about" class="footer-link">Acerca</a>
+                <a href="/es/contact" class="footer-link">Contacto</a>
+                <a href="/es/terms" class="footer-link">Términos</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/cleantempmail" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="GitHub" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://apps.apple.com/app/cleantempmail/id6804115132" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="App para iOS · App Store" aria-label="App para iOS · App Store">
+                    <svg class="platform-app-store-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6.4 17.5 13.2 5.7M10.8 5.7l6.8 11.8M5.4 14.5h13.2" />
+                    </svg>
+                </a>
+                <a href="https://chrome.google.com/webstore/detail/ckdnbgkaiffdkkgfplbbicegcbakimdg" target="_blank" rel="noopener" class="social-icon ct-btn ct-btn-ghost ct-btn-circle ct-btn-sm" title="Extensión de Chrome" aria-label="Extensión de Chrome">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-3.952 6.848a12.014 12.014 0 0 0 9.752-5.666A11.986 11.986 0 0 0 24 12c0-.262-.015-.522-.035-.78H15.18a5.398 5.398 0 0 1 .093 1.416zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">&copy; 2026 CleanTempMail. Todos los derechos reservados.</div>
+            <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc"
+                data-businessunit-id="6938b689fde29e408a4d6345" data-style-height="52px" data-style-width="160px"
+                data-token="4fb4556a-9479-4897-a786-e44fb06d1dbc">
+                <a href="https://www.trustpilot.com/review/cleantempmail.com" target="_blank" rel="noopener">Trustpilot</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/js/main.js"></script>
+
+    <script>
+        (() => {
+            const links = Array.from(document.querySelectorAll('.ct-reading-nav a'));
+            function updateCurrentSection() {
+                const current = window.location.hash || links[0]?.hash;
+                links.forEach(link => {
+                    if (link.hash === current) link.setAttribute('aria-current', 'location');
+                    else link.removeAttribute('aria-current');
+                });
+            }
+            window.addEventListener('hashchange', updateCurrentSection);
+            updateCurrentSection();
+        })();
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Términos de Servicio",
+      "description": "Información legal y política de privacidad",
+      "author": {
+        "@type": "Organization",
+        "name": "CleanTempMail"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CleanTempMail",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https:\/\/cleantempmail.com/static/v7fe5fd788025b4af302120bf7e7013d931f6237c/img/logo.png"
+        }
+      },
+      "datePublished": "2023-10-01",
+      "dateModified": "2026-01-01"
+    }
+    </script>
+</body>
+
+</html>
